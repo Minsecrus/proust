@@ -1,0 +1,21 @@
+# Node & VitePress build outputs
+publish/site/node_modules/
+publish/site/docs/.vitepress/cache/
+publish/site/docs/.vitepress/dist/
+
+# LaTeX intermediate build files (keep .tex, .sty, and compiled .pdf)
+publish/latex/*.aux
+publish/latex/*.log
+publish/latex/*.out
+publish/latex/*.toc
+publish/latex/*.fls
+publish/latex/*.fdb_latexmk
+publish/latex/*.synctex.gz
+publish/latex/*_preview.*
+
+# Python & OS noise
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

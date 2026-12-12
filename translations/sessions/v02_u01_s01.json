@@ -1,0 +1,14 @@
+{
+  "session_id": "v02_u01_s01",
+  "unit_id": "v02_u01",
+  "chunk_ids": [
+    "v02_u01_k001",
+    "v02_u01_k002",
+    "v02_u01_k003",
+    "v02_u01_k004",
+    "v02_u01_k005",
+    "v02_u01_k006"
+  ],
+  "partial": false,
+  "status": "done"
+}

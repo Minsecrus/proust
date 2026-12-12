@@ -1,0 +1,425 @@
+{
+  "total_volumes": 7,
+  "total_units": 27,
+  "total_words": 1220850,
+  "total_chunks": 1643,
+  "total_sessions": 322,
+  "exact_align_units": 18,
+  "units": [
+    {
+      "unit_id": "v01_u01",
+      "vol_num": 1,
+      "vol_title": "第一卷 · 在斯万家那边",
+      "path_titles": [
+        "第一卷 · 在斯万家那边",
+        "第一部 贡布雷",
+        "一"
+      ],
+      "words": 18250,
+      "paragraphs": 49,
+      "chunks": 24,
+      "sessions": 5,
+      "exact_align": true,
+      "file": "corpus/vol01/v01_u01.json"
+    },
+    {
+      "unit_id": "v01_u02",
+      "vol_num": 1,
+      "vol_title": "第一卷 · 在斯万家那边",
+      "path_titles": [
+        "第一卷 · 在斯万家那边",
+        "第一部 贡布雷",
+        "二"
+      ],
+      "words": 55450,
+      "paragraphs": 321,
+      "chunks": 76,
+      "sessions": 15,
+      "exact_align": true,
+      "file": "corpus/vol01/v01_u02.json"
+    },
+    {
+      "unit_id": "v01_u03",
+      "vol_num": 1,
+      "vol_title": "第一卷 · 在斯万家那边",
+      "path_titles": [
+        "第一卷 · 在斯万家那边",
+        "第二部 斯万之恋"
+      ],
+      "words": 77103,
+      "paragraphs": 587,
+      "chunks": 104,
+      "sessions": 19,
+      "exact_align": true,
+      "file": "corpus/vol01/v01_u03.json"
+    },
+    {
+      "unit_id": "v01_u04",
+      "vol_num": 1,
+      "vol_title": "第一卷 · 在斯万家那边",
+      "path_titles": [
+        "第一卷 · 在斯万家那边",
+        "第三部 地名：那个名字"
+      ],
+      "words": 17744,
+      "paragraphs": 64,
+      "chunks": 25,
+      "sessions": 5,
+      "exact_align": true,
+      "file": "corpus/vol01/v01_u04.json"
+    },
+    {
+      "unit_id": "v02_u01",
+      "vol_num": 2,
+      "vol_title": "第二卷 · 在花季少女倩影下",
+      "path_titles": [
+        "第二卷 · 在花季少女倩影下",
+        "第一部 在斯万夫人身边"
+      ],
+      "words": 83868,
+      "paragraphs": 320,
+      "chunks": 110,
+      "sessions": 22,
+      "exact_align": true,
+      "file": "corpus/vol02/v02_u01.json"
+    },
+    {
+      "unit_id": "v02_u02",
+      "vol_num": 2,
+      "vol_title": "第二卷 · 在花季少女倩影下",
+      "path_titles": [
+        "第二卷 · 在花季少女倩影下",
+        "第二部 地名：那个地方"
+      ],
+      "words": 123464,
+      "paragraphs": 481,
+      "chunks": 166,
+      "sessions": 33,
+      "exact_align": true,
+      "file": "corpus/vol02/v02_u02.json"
+    },
+    {
+      "unit_id": "v03_u01",
+      "vol_num": 3,
+      "vol_title": "第三卷 · 盖尔芒特家那边",
+      "path_titles": [
+        "第三卷 · 盖尔芒特家那边",
+        "第一部"
+      ],
+      "words": 69494,
+      "paragraphs": 417,
+      "chunks": 94,
+      "sessions": 18,
+      "exact_align": true,
+      "file": "corpus/vol03/v03_u01.json"
+    },
+    {
+      "unit_id": "v03_u02",
+      "vol_num": 3,
+      "vol_title": "第三卷 · 盖尔芒特家那边",
+      "path_titles": [
+        "第三卷 · 盖尔芒特家那边",
+        "第二部"
+      ],
+      "words": 50555,
+      "paragraphs": 480,
+      "chunks": 67,
+      "sessions": 13,
+      "exact_align": true,
+      "file": "corpus/vol03/v03_u02.json"
+    },
+    {
+      "unit_id": "v03_u03",
+      "vol_num": 3,
+      "vol_title": "第三卷 · 盖尔芒特家那边",
+      "path_titles": [
+        "第三卷 · 盖尔芒特家那边",
+        "第二部",
+        "第一章 外祖母的病"
+      ],
+      "words": 12666,
+      "paragraphs": 94,
+      "chunks": 17,
+      "sessions": 4,
+      "exact_align": false,
+      "file": "corpus/vol03/v03_u03.json"
+    },
+    {
+      "unit_id": "v03_u04",
+      "vol_num": 3,
+      "vol_title": "第三卷 · 盖尔芒特家那边",
+      "path_titles": [
+        "第三卷 · 盖尔芒特家那边",
+        "第二部",
+        "第二章 阿尔贝蒂娜的来访"
+      ],
+      "words": 14538,
+      "paragraphs": 116,
+      "chunks": 22,
+      "sessions": 4,
+      "exact_align": false,
+      "file": "corpus/vol03/v03_u04.json"
+    },
+    {
+      "unit_id": "v03_u05",
+      "vol_num": 3,
+      "vol_title": "第三卷 · 盖尔芒特家那边",
+      "path_titles": [
+        "第三卷 · 盖尔芒特家那边",
+        "第三部"
+      ],
+      "words": 82561,
+      "paragraphs": 508,
+      "chunks": 110,
+      "sessions": 21,
+      "exact_align": true,
+      "file": "corpus/vol03/v03_u05.json"
+    },
+    {
+      "unit_id": "v04_u01",
+      "vol_num": 4,
+      "vol_title": "第四卷 · 索多玛与蛾摩拉",
+      "path_titles": [
+        "第四卷 · 索多玛与蛾摩拉",
+        "第一部 “男—女人”的初现"
+      ],
+      "words": 12433,
+      "paragraphs": 22,
+      "chunks": 16,
+      "sessions": 4,
+      "exact_align": false,
+      "file": "corpus/vol04/v04_u01.json"
+    },
+    {
+      "unit_id": "v04_u02",
+      "vol_num": 4,
+      "vol_title": "第四卷 · 索多玛与蛾摩拉",
+      "path_titles": [
+        "第四卷 · 索多玛与蛾摩拉",
+        "第二部",
+        "第一章 社交界的夏吕斯"
+      ],
+      "words": 46449,
+      "paragraphs": 180,
+      "chunks": 64,
+      "sessions": 12,
+      "exact_align": false,
+      "file": "corpus/vol04/v04_u02.json"
+    },
+    {
+      "unit_id": "v04_u03",
+      "vol_num": 4,
+      "vol_title": "第四卷 · 索多玛与蛾摩拉",
+      "path_titles": [
+        "第四卷 · 索多玛与蛾摩拉",
+        "第二部",
+        "第一章 社交界的夏吕斯",
+        "心灵的间歇"
+      ],
+      "words": 12304,
+      "paragraphs": 26,
+      "chunks": 17,
+      "sessions": 4,
+      "exact_align": true,
+      "file": "corpus/vol04/v04_u03.json"
+    },
+    {
+      "unit_id": "v04_u04",
+      "vol_num": 4,
+      "vol_title": "第四卷 · 索多玛与蛾摩拉",
+      "path_titles": [
+        "第四卷 · 索多玛与蛾摩拉",
+        "第二部",
+        "第二章 阿尔贝蒂娜的谜团"
+      ],
+      "words": 78173,
+      "paragraphs": 138,
+      "chunks": 102,
+      "sessions": 20,
+      "exact_align": true,
+      "file": "corpus/vol04/v04_u04.json"
+    },
+    {
+      "unit_id": "v04_u05",
+      "vol_num": 4,
+      "vol_title": "第四卷 · 索多玛与蛾摩拉",
+      "path_titles": [
+        "第四卷 · 索多玛与蛾摩拉",
+        "第二部",
+        "第三章 夏吕斯的忧伤"
+      ],
+      "words": 53105,
+      "paragraphs": 68,
+      "chunks": 75,
+      "sessions": 14,
+      "exact_align": false,
+      "file": "corpus/vol04/v04_u05.json"
+    },
+    {
+      "unit_id": "v04_u06",
+      "vol_num": 4,
+      "vol_title": "第四卷 · 索多玛与蛾摩拉",
+      "path_titles": [
+        "第四卷 · 索多玛与蛾摩拉",
+        "第二部",
+        "第四章 对阿尔贝蒂娜的态度骤变"
+      ],
+      "words": 7449,
+      "paragraphs": 5,
+      "chunks": 10,
+      "sessions": 2,
+      "exact_align": false,
+      "file": "corpus/vol04/v04_u06.json"
+    },
+    {
+      "unit_id": "v05_u01",
+      "vol_num": 5,
+      "vol_title": "第五卷 · 女囚",
+      "path_titles": [
+        "第五卷 · 女囚",
+        "第一章 与阿尔贝蒂娜的共同生活"
+      ],
+      "words": 72436,
+      "paragraphs": 267,
+      "chunks": 97,
+      "sessions": 19,
+      "exact_align": false,
+      "file": "corpus/vol05/v05_u01.json"
+    },
+    {
+      "unit_id": "v05_u02",
+      "vol_num": 5,
+      "vol_title": "第五卷 · 女囚",
+      "path_titles": [
+        "第五卷 · 女囚",
+        "第二章 维尔迪兰夫妇与夏吕斯先生决裂"
+      ],
+      "words": 52183,
+      "paragraphs": 69,
+      "chunks": 70,
+      "sessions": 13,
+      "exact_align": false,
+      "file": "corpus/vol05/v05_u02.json"
+    },
+    {
+      "unit_id": "v05_u03",
+      "vol_num": 5,
+      "vol_title": "第五卷 · 女囚",
+      "path_titles": [
+        "第五卷 · 女囚",
+        "第三章 阿尔贝蒂娜的失踪"
+      ],
+      "words": 34763,
+      "paragraphs": 57,
+      "chunks": 48,
+      "sessions": 9,
+      "exact_align": false,
+      "file": "corpus/vol05/v05_u03.json"
+    },
+    {
+      "unit_id": "v06_u01",
+      "vol_num": 6,
+      "vol_title": "第六卷 · 失踪的阿尔贝蒂娜",
+      "path_titles": [
+        "第六卷 · 失踪的阿尔贝蒂娜",
+        "第一章 悲伤与遗忘"
+      ],
+      "words": 54845,
+      "paragraphs": 112,
+      "chunks": 72,
+      "sessions": 14,
+      "exact_align": true,
+      "file": "corpus/vol06/v06_u01.json"
+    },
+    {
+      "unit_id": "v06_u02",
+      "vol_num": 6,
+      "vol_title": "第六卷 · 失踪的阿尔贝蒂娜",
+      "path_titles": [
+        "第六卷 · 失踪的阿尔贝蒂娜",
+        "第二章 福什维尔小姐"
+      ],
+      "words": 25804,
+      "paragraphs": 69,
+      "chunks": 33,
+      "sessions": 7,
+      "exact_align": true,
+      "file": "corpus/vol06/v06_u02.json"
+    },
+    {
+      "unit_id": "v06_u03",
+      "vol_num": 6,
+      "vol_title": "第六卷 · 失踪的阿尔贝蒂娜",
+      "path_titles": [
+        "第六卷 · 失踪的阿尔贝蒂娜",
+        "第三章 威尼斯小住"
+      ],
+      "words": 10725,
+      "paragraphs": 68,
+      "chunks": 15,
+      "sessions": 3,
+      "exact_align": true,
+      "file": "corpus/vol06/v06_u03.json"
+    },
+    {
+      "unit_id": "v06_u04",
+      "vol_num": 6,
+      "vol_title": "第六卷 · 失踪的阿尔贝蒂娜",
+      "path_titles": [
+        "第六卷 · 失踪的阿尔贝蒂娜",
+        "第四章 罗贝尔·德·圣卢的新面貌"
+      ],
+      "words": 14794,
+      "paragraphs": 23,
+      "chunks": 20,
+      "sessions": 4,
+      "exact_align": true,
+      "file": "corpus/vol06/v06_u04.json"
+    },
+    {
+      "unit_id": "v07_u01",
+      "vol_num": 7,
+      "vol_title": "第七卷 · 重现的时光",
+      "path_titles": [
+        "第七卷 · 重现的时光",
+        "第一章 坦松维尔"
+      ],
+      "words": 10601,
+      "paragraphs": 27,
+      "chunks": 14,
+      "sessions": 3,
+      "exact_align": true,
+      "file": "corpus/vol07/v07_u01.json"
+    },
+    {
+      "unit_id": "v07_u02",
+      "vol_num": 7,
+      "vol_title": "第七卷 · 重现的时光",
+      "path_titles": [
+        "第七卷 · 重现的时光",
+        "第二章 战争期间的夏吕斯先生"
+      ],
+      "words": 50846,
+      "paragraphs": 63,
+      "chunks": 67,
+      "sessions": 13,
+      "exact_align": true,
+      "file": "corpus/vol07/v07_u02.json"
+    },
+    {
+      "unit_id": "v07_u03",
+      "vol_num": 7,
+      "vol_title": "第七卷 · 重现的时光",
+      "path_titles": [
+        "第七卷 · 重现的时光",
+        "第三章 盖尔芒特亲王妃家的日间聚会"
+      ],
+      "words": 78247,
+      "paragraphs": 160,
+      "chunks": 108,
+      "sessions": 22,
+      "exact_align": true,
+      "file": "corpus/vol07/v07_u03.json"
+    }
+  ]
+}

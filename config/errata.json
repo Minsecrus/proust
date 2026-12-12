@@ -1,0 +1,607 @@
+{
+  "description": "Verified textual errata & philological watchpoints comparing BeQ (Gallimard 1946-47) against Proust manuscripts & critical editions (Clarac-Ferré 1954, Tadié 1987-89, Proust correspondence, BeQ editorial notes). Every entry in verified_in_corpus is verified verbatim against corpus/vol02..vol07.",
+  "verified_in_corpus": [
+    {
+      "unit_id": "v02_u02",
+      "pid": "v02_u02_p0365",
+      "volume": "第二卷 · 在花季少女倩影下（第二部）",
+      "match_substring": "tout un tableau silencieux comme ceux",
+      "beq_1946_text": "tout un tableau silencieux comme ceux que les peintres, pour tromper le gros des visiteurs, revêtent d'une toile décente",
+      "critical_reading": "tout un tableau licencieux",
+      "source": "Marcel Proust letter to Gaston Gallimard (1919 Goncourt edition misprint; Proustonomics / Livre de Poche / Pléiade)",
+      "translation_note": "1919年初版百年误印：silencieux（无声的）实为 licencieux（香艳/淫靡的春宫画），后文‘画家用体面的画遮盖以瞒过普通参观者’由此才逻辑自洽，务必按‘香艳/放荡/淫靡的画作’译出。"
+    },
+    {
+      "unit_id": "v03_u01",
+      "pid": "v03_u01_p0296",
+      "volume": "第三卷 · 盖尔芒特那边（第一部）",
+      "match_substring": "comme un vieux troupier ; j'ai le tort de mettre du cœur",
+      "beq_1946_text": "On doit me considérer dans votre groupe comme un vieux troupier ; j'ai le tort de mettre du cœur dans ce que j'écris",
+      "critical_reading": "comme un vieux pompier",
+      "source": "Thierry Laget (Tadié Pléiade editorial team) manuscript collation",
+      "translation_note": "手稿辨字误读：原文应为 vieux pompier（老派学院派/老古董），被误排作 vieux troupier（老兵）。此处按‘老古董/老派学院派’译出（注：卷一《斯万之恋》福什维尔自称 vieux troupier 属正常原文，不在勘误之列）。"
+    },
+    {
+      "unit_id": "v03_u03",
+      "pid": "v03_u03_p0031",
+      "volume": "第三卷 · 盖尔芒特那边（第二部·第一章）",
+      "match_substring": "Voilà une petite cornée que je serais bien aise de revoir",
+      "beq_1946_text": "Voilà une petite cornée que je serais bien aise de revoir.",
+      "critical_reading": "un petit cornet (鼻甲；原文保留 cornée 笔误/口误)",
+      "source": "Pléiade critical commentary (nasal specialist examination scene)",
+      "translation_note": "鼻科医生正在检查全家人的鼻子，原文作 cornée（字面眼角膜）实指鼻腔的鼻甲（cornet，可能系笔误或讽刺庸医口误），切勿生硬译成‘眼睛角膜’，宜按鼻腔内的‘小鼻甲/鼻骨突起’处理并保留庸医故作高深的讽刺语气。"
+    },
+    {
+      "unit_id": "v03_u05",
+      "pid": "v03_u05_p0025",
+      "volume": "第三卷 · 盖尔芒特那边（第三部）",
+      "match_substring": "des cloches de Martainville",
+      "beq_1946_text": "des cloches de Martainville",
+      "critical_reading": "des clochers de Martinville",
+      "source": "Internal consistency & critical editions",
+      "translation_note": "拼写与漏字双重误印：cloches（钟）实为 clochers（钟楼），Martainville 统一作马丁维尔，译为‘马丁维尔的钟楼’。"
+    },
+    {
+      "unit_id": "v04_u05",
+      "pid": "v04_u05_p0045.1",
+      "volume": "第四卷 · 所多玛和蛾摩拉（第二部·第三章）",
+      "match_substring": "γυωθι σεαυτου",
+      "beq_1946_text": "γυωθι σεαυτου, disait Socrate.",
+      "critical_reading": "γνῶθι σεαυτόν (gnōthi seauton)",
+      "source": "BeQ Greek OCR corruption (υ misread for ν)",
+      "translation_note": "底本希腊文 OCR 误拼（γυωθι σεαυτου），实为苏格拉底名言 γνῶθι σεαυτόν（“认识你自己”），按此准确译出。"
+    },
+    {
+      "unit_id": "v05_u01",
+      "pid": "v05_u01_p0060",
+      "volume": "第五卷 · 女囚（第一章）",
+      "match_substring": "Mais la robe ne n'empêchait pas de penser",
+      "beq_1946_text": "Mais la robe ne n'empêchait pas de penser à la femme.",
+      "critical_reading": "Mais la robe ne m'empêchait pas de penser à la femme.",
+      "source": "Obvious 1946-47/BeQ misprint (n' for m')",
+      "translation_note": "底本排印错字：ne n'empêchait 实为 ne m'empêchait（并不妨碍我想起那个女人）。"
+    },
+    {
+      "unit_id": "v05_u01",
+      "pid": "v05_u01_p0065",
+      "volume": "第五卷 · 女囚（第一章）",
+      "match_substring": "C'est l'... i Eon l... b... frère à Robert",
+      "beq_1946_text": "C'est l'... i Eon l... b... frère à Robert ... je vous avais pris pour un englische",
+      "critical_reading": "人物刻意吞字与布列塔尼乡音（非 OCR 残缺）",
+      "source": "Intentional Proustian speech rendering (le petit Léon, le beau-frère à Robert / anglais)",
+      "translation_note": "此处非 OCR 残缺：前者摹拟盖尔芒特公爵夫人从喉咙含糊吞字（实为“小莱昂，罗贝尔的妹夫”），后者摹拟布列塔尼农民乡音（把 anglais 念作 englische），中文须呈现含糊吞音与乡音趣味。"
+    },
+    {
+      "unit_id": "v05_u01",
+      "pid": "v05_u01_p0075",
+      "volume": "第五卷 · 女囚（第一章）",
+      "match_substring": "Ma ière duiesse, répondit Bréauté",
+      "beq_1946_text": "« Ma ière duiesse, répondit Bréauté",
+      "critical_reading": "人物刻意错音（Ma chère duchesse 的吐字滑稽感，非排印错）",
+      "source": "Intentional Proustian speech comedy",
+      "translation_note": "注意此处非错字，而是布雷奥泰发不清 ch 音、把“我亲爱的公爵夫人”念歪的喜剧效果，请在中文里体现含糊错音感。"
+    },
+    {
+      "unit_id": "v05_u01",
+      "pid": "v05_u01_p0077",
+      "volume": "第五卷 · 女囚（第一章）",
+      "match_substring": "j'écrirai à Mme de Warwick ou à Mme Malborough",
+      "beq_1946_text": "j'écrirai à Mme de Warwick ou à Mme Malborough pour tâcher d'en retrouver de pareils.",
+      "critical_reading": "Mme Marlborough（马尔伯勒夫人）",
+      "source": "1954 & 1988 Pléiade correction (dropped first 'r')",
+      "translation_note": "底本漏印字母 r（Malborough 实为 Marlborough），指英国马尔伯勒公爵夫人，译作“马尔伯勒夫人”。"
+    },
+    {
+      "unit_id": "v05_u01",
+      "pid": "v05_u01_p0266",
+      "volume": "第五卷 · 女囚（第一章）",
+      "match_substring": "ses deux charmantes grand'tantes, Mmes de Fezensac et de Bellery",
+      "beq_1946_text": "pour aller voir non loin de là ses deux charmantes grand'tantes, Mmes de Fezensac et de Bellery",
+      "critical_reading": "Mmes de Fezensac et de Balleroy（费藏萨克夫人与巴勒鲁瓦夫人）",
+      "source": "1954 Clarac-Ferré & 1988 Tadié Pléiade correction",
+      "translation_note": "手稿辨字误印：Bellery 实为法国贵族姓氏 Balleroy，请译作“巴勒鲁瓦夫人”（勿按误印音译为“贝勒里”）；同段膳食总管把 pissotière 错听错念成 pistière 则属刻意语言喜剧，须保留错音对照。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0007",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "ce que le poète appelle à bon droit : *grande spatium mortalis œvi*",
+      "beq_1946_text": "Il y a pourtant de cela jusqu'à la mort de Swann ce que le poète appelle à bon droit : *grande spatium mortalis œvi*.",
+      "critical_reading": "grande spatium mortalis ævi（塔西佗《阿格里科拉传》：凡人一生中好大一段岁月）",
+      "source": "BeQ/1946-47 ligature misprint (œ for æ) & Pléiade critical reading",
+      "translation_note": "拉丁词 œvi 系 ævi（aevi，“一生/寿命”）连字排印讹误，意为“凡人一生中好大一段岁月”。布里肖把史家塔西佗误称“诗人”（le poète）属刻意讽刺其学究气，照译“诗人”勿改。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0032.4",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "princesse Yourbeletief",
+      "beq_1946_text": "à côté de la ravissante princesse Yourbeletief, servir de vieille fée Carabosse",
+      "critical_reading": "princesse Yourbeletieff（尤尔别列捷夫亲王妃）",
+      "source": "1954 & 1988 Pléiade spelling normalization (matches Vol 4 Yourbeletieff)",
+      "translation_note": "拼写脱漏末字母 f：本段多处 Yourbeletief 即卷四之 Yourbeletieff，统一译作“尤尔别列捷夫亲王妃”。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0042",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "Le violoncelliste dominait l'instrument",
+      "beq_1946_text": "Le violoncelliste ... il se penchait sur sa contrebasse",
+      "critical_reading": "遗稿原文混称大提琴手（violoncelliste）与低音提琴（contrebasse）",
+      "source": "Posthumous manuscript state (Pléiade preserved / noted)",
+      "translation_note": "遗稿著名细节：同段先写大提琴手把琴夹在双膝间，后文仍指同一人却写作低音提琴（contrebasse），勿误解为另起一位乐手，保持指代连贯即可。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0048.3",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "les noms connus de toutes de personnes que, pour des raisons variées",
+      "beq_1946_text": "dans lesquels figureraient les noms connus de toutes de personnes que, pour des raisons variées, on ne tient pas à recevoir",
+      "critical_reading": "les noms, connus de tous, de personnes que...（同段下句 Mme Mortemart 实为 Mme de Mortemart）",
+      "source": "1954 & 1988 Pléiade correction (1946-47 misprinted tous as toutes and dropped commas)",
+      "translation_note": "严重句法排印错：connus de toutes de personnes 实为 connus de tous, de personnes（“那些人人皆知其名、而出于种种缘故人们不愿接待之人的姓名”），切勿误译作“各种各样的人”。下句 Mme Mortemart 即莫特马尔夫人（漏印 de）。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0050.4",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "donner l'idée de la rue Montalivet il y a vingt-cinq ans.",
+      "beq_1946_text": "cela du moins peut, à la rigueur, vous donner l'idée de la rue Montalivet il y a vingt-cinq ans. »",
+      "critical_reading": "...de la rue Montalivet, il y a vingt-cinq ans, grande mortalis aevi spatium.",
+      "source": "1954 Clarac-Ferré Pléiade manuscript restoration",
+      "translation_note": "1946–47 底本此处略去七星本所补布里肖再引塔西佗的拉丁短语 grande mortalis aevi spatium，照底本准确译出即可（勿强行扩写）。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0053",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "*Carus Amicus Mussexus,*",
+      "beq_1946_text": "*Carus Amicus Mussexus,*",
+      "critical_reading": "Carus Amicus Mussaeus,（亲爱的友人穆塞厄斯，指拉穆赛侯爵 La Moussaye）",
+      "source": "1954 & 1988 Pléiade correction (17th-century macaronic song)",
+      "translation_note": "手稿辨字误读：Mussexus 实为拉穆赛侯爵（La Moussaye）的拉丁戏称 Mussaeus（x 误认 ae），请译作“亲爱的友人穆塞厄斯”。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0054",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "*Ah ! Deus bonus quod tempus*",
+      "beq_1946_text": "*Ah ! Deus bonus quod tempus*",
+      "critical_reading": "Ah ! Deus bonus ! quod tempus !",
+      "source": "1954 & 1988 Pléiade punctuation restoration",
+      "translation_note": "拉丁诗行断句陷阱：七星本断作 Ah ! Deus bonus ! quod tempus !，bonus 修饰 Deus（“啊！慈悲的上帝！这是什么鬼天气！”），切勿把 bonus 误配 tempus 错译成“多好的天气”（下文紧接“我们将葬身雨中”）。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0062.1",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "les lettres de Madame, les hommes ne l'appelaient que « Putain »",
+      "beq_1946_text": "d'après les lettres de Madame, les hommes ne l'appelaient que « Putain »",
+      "critical_reading": "高危代词指代：l' 回指前句圣西门笔下的于克塞尔元帅（maréchal d'Huxelles），非奥尔良公爵夫人",
+      "source": "Historical & contextual syntax verification (Correspondance de Madame Palatine)",
+      "translation_note": "极易指代误译：宾语代词 l' 指的是前句所提于克塞尔元帅（男性），而非写信的奥尔良公爵夫人（Madame），意为“据奥尔良公爵夫人的书信说，男人们都直呼他（元帅）为‘婊子/娼妇’”。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0065",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "probablement celui de Mlle d'Oléron",
+      "beq_1946_text": "qu'elle prendrait un des titres dont il disposait, probablement celui de Mlle d'Oléron",
+      "critical_reading": "Mlle d'Oloron（奥洛龙小姐）",
+      "source": "1954 & 1988 Pléiade correction (matches all 8 occurrences in Vols 6–7: Mlle d'Oloron)",
+      "translation_note": "高危跨卷译名分裂：朱皮安外甥女获封爵号在卷六、卷七均作 Mlle d'Oloron，本处底本误混为 Oléron，请务必统一校译为“奥洛龙小姐”。"
+    },
+    {
+      "unit_id": "v05_u02",
+      "pid": "v05_u02_p0069.1",
+      "volume": "第五卷 · 女囚（第二章）",
+      "match_substring": "Mais tu dis « chez lui! ; cet imbécile",
+      "beq_1946_text": "Mais tu dis « chez lui! ; cet imbécile a gardé un appartement trop cher",
+      "critical_reading": "Mais tu dis « chez lui » ; cet imbécile...",
+      "source": "BeQ OCR punctuation misprint ('!' for closing guillemet '»')",
+      "translation_note": "底本 OCR 标点错：「« chez lui! ;」实为「« chez lui » ;」（“可你说‘在他家里’；这蠢货还租着一套太贵的公寓……”），勿将引语范围误延至后句。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0006.1",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "je n'avais jamais pu m'attendre à autre chose. « M'ennuyer ?",
+      "beq_1946_text": "(Il est vrai qu'elle ne me disait pas que cela l'ennuyait... il me sembla que je n'avais jamais pu m'attendre à autre chose. « M'ennuyer ?",
+      "critical_reading": "...il me sembla que je n'avais jamais pu m'attendre à autre chose.) « M'ennuyer ?",
+      "source": "1954 & 1988 Pléiade correction (BeQ/1946-47 dropped closing parenthesis)",
+      "translation_note": "底本漏印闭括号：叙述者的括号内心插叙止于 m'attendre à autre chose.，随后的 « M'ennuyer ? ... » 回到阿尔贝蒂娜发火的直接引语，译文务必在此处闭合括号。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0010.1",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "pour que j'aille me faire casser...",
+      "beq_1946_text": "pour que j'aille me faire casser...",
+      "critical_reading": "阿尔贝蒂娜脱口即捂嘴的粗俗性隐语残句（完整俚语 se faire casser le pot）",
+      "source": "Proustian lexicology & Pléiade commentary",
+      "translation_note": "关键语境提示：阿尔贝蒂娜脱口又戛然而止的是极粗俗的法国性俚语 se faire casser le pot（下文叙述者从 casser 倒推回 me faire casser 才惊骇悟出），切勿直译成日常“砸东西”，宜用带粗俗暗示的截断表达并衔接后文推敲。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0025",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "la rencontre d'Albertine et de Mlle Verdurin",
+      "beq_1946_text": "la rencontre d'Albertine et de Mlle Verdurin que m'avait révélée Andrée",
+      "critical_reading": "Mlle Vinteuil（凡特伊小姐）",
+      "source": "Posthumous slip/misreading (Mme Verdurin has no daughter; refers to Andrée's revelation about Mlle Vinteuil)",
+      "translation_note": "遗稿著名人物笔误：维尔迪兰夫妇并无女儿，此处结合前后文实指安德蕾透露的阿尔贝蒂娜与凡特伊小姐（Mlle Vinteuil）之会面，按‘凡特伊小姐’校译。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0028.1",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "des merveilles que Roelliers avait faites pour Mme du Barry",
+      "beq_1946_text": "des merveilles que Roelliers avait faites pour Mme du Barry",
+      "critical_reading": "Roettiers（雅克-尼古拉·罗埃蒂耶，18世纪法国著名金银匠）",
+      "source": "1954 & 1987 Pléiade correction",
+      "translation_note": "手稿辨字误读：Roelliers 实为18世纪为杜巴里夫人制作银器的著名金银匠 Roettiers（罗埃蒂耶），请译作‘罗埃蒂耶’。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0028.2",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "des décors de Sert, de Bakst et de Benoist",
+      "beq_1946_text": "À la façon des décors de Sert, de Bakst et de Benoist, qui, à ce moment, évoquaient dans les ballets russes",
+      "critical_reading": "Sert, de Bakst et de Benois（俄国芭蕾舞团舞美大师亚历山大·伯努瓦 Alexandre Benois）",
+      "source": "1954 & 1988 Pléiade correction of historical proper name",
+      "translation_note": "历史人名误拼：Benoist 实为俄国芭蕾舞团著名舞美设计师亚历山大·伯努瓦（Alexandre Benois），统一译作“伯努瓦”。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0034.1",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "le clocher où l'abbé Barnès s'occupe d'astrologie",
+      "beq_1946_text": "le clocher où l'abbé Barnès s'occupe d'astrologie",
+      "critical_reading": "l'abbé Blanès（布拉内斯神父）",
+      "source": "1954 & 1987 Pléiade correction (Stendhal, La Chartreuse de Parme)",
+      "translation_note": "手稿/排印误读：司汤达《帕尔马修道院》中在钟楼研究占星术的是布拉内斯神父（l'abbé Blanès），非 Barnès，请译作‘布拉内斯神父’。"
+    },
+    {
+      "unit_id": "v05_u03",
+      "pid": "v05_u03_p0034.1",
+      "volume": "第五卷 · 女囚（第三章）",
+      "match_substring": "Nastasia Philipovna insulte les parents de Vania",
+      "beq_1946_text": "Nastasia Philipovna insulte les parents de Vania",
+      "critical_reading": "les parents de Gania（加尼亚的父母）",
+      "source": "1987 Pléiade correction (Dostoevsky, The Idiot — Gania Ivolgin, matching Proust's own next reference)",
+      "translation_note": "遗稿拼写误读：陀思妥耶夫斯基《白痴》中娜斯塔霞·菲利波芙娜登门羞辱的是加尼亚（Gania·伊沃尔金）的父母，非 Vania（万尼亚），请统一译作‘加尼亚的父母’。"
+    },
+    {
+      "unit_id": "v06_u01",
+      "pid": "v06_u01_p0047.2",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第一章）",
+      "match_substring": "qu'un inconnu. va nous laisser une fortune",
+      "beq_1946_text": "à nous persuader qu'un inconnu. va nous laisser une fortune",
+      "critical_reading": "qu'un inconnu va nous laisser une fortune",
+      "source": "BeQ stray mid-sentence period",
+      "translation_note": "底本句中多余句点：inconnu. 后不断句，实为完整从句“某个陌生人会给我们留下一笔财产”。"
+    },
+    {
+      "unit_id": "v06_u01",
+      "pid": "v06_u01_p0056",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第一章）",
+      "match_substring": "que produisirent. en moi les deux premières lignes",
+      "beq_1946_text": "de la souffrance que produisirent. en moi les deux premières lignes du télégramme",
+      "critical_reading": "que produisirent en moi les deux premières lignes",
+      "source": "BeQ stray mid-sentence period",
+      "translation_note": "底本句中多余句点：produisirent. 后不断句，连读作“电报头两行在我心中引发的痛苦”。"
+    },
+    {
+      "unit_id": "v06_u01",
+      "pid": "v06_u01_p0089",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第一章）",
+      "match_substring": "(ah ! tu me mets aux anges)",
+      "beq_1946_text": "(ah ! tu me mets aux anges)",
+      "critical_reading": "艾梅书信刻意把引号与括号用反（非排版错误）",
+      "source": "Intentional Proustian characterization",
+      "translation_note": "注意此处非排印错误：原文明确写艾梅写信时总把引号画成括号、把括号打成引号（引语反入括号，旁白反入引号），译文务必保留这一标点错置，切勿“纠错”改回。"
+    },
+    {
+      "unit_id": "v06_u02",
+      "pid": "v06_u02_p0006",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第二章）",
+      "match_substring": "que l'oubli continuait à faire en moi des progrès que le souvenir d'Albertine ne m'était plus cruel",
+      "beq_1946_text": "tandis que la raison véritable était au contraire que l'oubli continuait à faire en moi des progrès que le souvenir d'Albertine ne m'était plus cruel, c'est-à-dire avait changé ;",
+      "critical_reading": "que l'oubli continuait à faire en moi des progrès, que le souvenir d'Albertine ne m'était plus cruel",
+      "source": "BeQ dropped comma (restored in 1925 / Pléiade)",
+      "translation_note": "底本在 des progrès 后漏印逗号，此处为并列解释“真正的原因”的两个表语从句（“是遗忘继续在我心里进展，是阿尔贝蒂娜的记忆已不再令我痛苦”），切勿误作修饰 progrès 的关系从句。"
+    },
+    {
+      "unit_id": "v06_u02",
+      "pid": "v06_u02_p0033",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第二章）",
+      "match_substring": "Le duc fit chercher le *Figaro* et se rendit qu'à l'évidence",
+      "beq_1946_text": "Le duc fit chercher le *Figaro* et se rendit qu'à l'évidence, comme si, jusque-là, il y eût eu plutôt chance que j'eusse fait erreur",
+      "critical_reading": "Le duc fit chercher le *Figaro* et ne se rendit qu'à l'évidence",
+      "source": "1946-47 / BeQ dropped negation ne (restored in critical editions / Pléiade)",
+      "translation_note": "底本漏印否定词 ne：原文应为 et ne se rendit qu'à l'évidence（“直到亲眼见到铁证才肯信服/才算认账”），须译出“才……”的限制语气。"
+    },
+    {
+      "unit_id": "v06_u02",
+      "pid": "v06_u02_p0040",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第二章）",
+      "match_substring": "le marquis du Lau d'Ollemans",
+      "beq_1946_text": "il trouvait qu'il était le marquis du Lau d'Ollemans ... un marquis d'Ollemans ... M. d'Ollemans",
+      "critical_reading": "marquis du Lau d'Allemans / M. d'Allemans（佩里戈尔名门迪洛·阿勒曼侯爵，亦见圣西蒙《回忆录》原文）",
+      "source": "Saint-Simon Mémoires verbatim text & Pléiade critical apparatus",
+      "translation_note": "历史人名及圣西蒙引文拼误：本段三处 d'Ollemans 实为 d'Allemans（阿勒曼），请统一按“阿勒曼”译出。"
+    },
+    {
+      "unit_id": "v06_u02",
+      "pid": "v06_u02_p0066.1",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第二章）",
+      "match_substring": "Peut-être était-elle contre moi",
+      "beq_1946_text": "Peut-être était-elle contre moi, je ne savais pour quelle raison",
+      "critical_reading": "Peut-être était-elle irritée contre moi",
+      "source": "BeQ editorial note & Pléiade critical editions (dropped adjective irritée)",
+      "translation_note": "1946–47 底本漏印一词：原文应为 Peut-être était-elle irritée contre moi（也许她正对我恼火/心怀不满，我不知缘由），请补足‘恼火/不满’之意。"
+    },
+    {
+      "unit_id": "v06_u03",
+      "pid": "v06_u03_p0060",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第三章）",
+      "match_substring": "qui ne manquent pas de volter devant les saints",
+      "beq_1946_text": "et qui ne manquent pas de volter devant les saints quand ceux-ci se promènent",
+      "critical_reading": "qui ne manquent pas de voltiger devant les saints",
+      "source": "1925 / 1946-47 vs Pléiade critical citations",
+      "translation_note": "底本印作罕见词 volter（学界校本多作 voltiger），此处写帕多瓦乔托壁画中如鸟雀与飞行员般灵动的天使，请按“在圣徒面前盘旋翻飞/轻捷飞舞”译出。"
+    },
+    {
+      "unit_id": "v06_u04",
+      "pid": "v06_u04_p0007.2",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第四章）",
+      "match_substring": "marquise de Saint-Loup (et bientôt après, comme on le verra, duchesse de Guermantes)",
+      "beq_1946_text": "marquise de Saint-Loup (et bientôt après, comme on le verra, duchesse de Guermantes)",
+      "critical_reading": "遗稿残留的未兑现早期构想（忠实原文，勿擅改爵位）",
+      "source": "Posthumous manuscript state (preserved in Pléiade)",
+      "translation_note": "著名遗稿残留：此处三度预叙吉尔贝特不久将成为“盖尔芒特公爵夫人”，虽与卷七情节不同，属作者遗稿原貌，请忠实照译，切勿擅改爵位。"
+    },
+    {
+      "unit_id": "v06_u04",
+      "pid": "v06_u04_p0015.1",
+      "volume": "第六卷 · 失踪的阿尔贝蒂娜（第四章）",
+      "match_substring": "le mariage de la fille de Jupien",
+      "beq_1946_text": "le mariage de la fille de Jupien",
+      "critical_reading": "遗稿早期称谓残留（前文称 nièce de Jupien，七星本亦保留原文）",
+      "source": "Posthumous manuscript state (preserved in Pléiade)",
+      "translation_note": "遗稿痕迹：本章前文均称朱皮安的外甥女（nièce），此处回落为早期稿的 fille（女儿），七星版亦照留，忠实译作“朱皮安的女儿/朱皮安家的姑娘”即可，勿判误印。"
+    },
+    {
+      "unit_id": "v07_u01",
+      "pid": "v07_u01_p0022.1",
+      "volume": "第七卷 · 重现的时光（第一章）",
+      "match_substring": "portrait de la famille Collard",
+      "beq_1946_text": "l'admirable portrait qu'Elstir a fait pour elle, le portrait de la famille Collard, portrait donné par elle au Luxembourg",
+      "critical_reading": "le portrait de la famille Cottard（《科塔尔一家》画像）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (handwriting tt misread as ll)",
+      "translation_note": "1927/BeQ 手稿辨字误读：Collard 实为 Cottard（科塔尔），即埃尔斯蒂尔为维尔迪兰夫人所绘的《科塔尔一家》群像，请译作“《科塔尔一家》”（勿译作“科拉尔”）。"
+    },
+    {
+      "unit_id": "v07_u01",
+      "pid": "v07_u01_p0022.2",
+      "volume": "第七卷 · 重现的时光（第一章）",
+      "match_substring": "Mme d'Hayfeld",
+      "beq_1946_text": "de Mme de Beausergent sa tante, de Mme de Beausergent depuis Mme d'Hayfeld, la sœur de la marquise de Villeparisis",
+      "critical_reading": "Mme d'Hatzfeldt（哈茨费尔特夫人）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade",
+      "translation_note": "1927/BeQ 手稿辨字误读：Hayfeld 实为 Hatzfeldt（哈茨费尔特夫人），请译作“哈茨费尔特夫人”。"
+    },
+    {
+      "unit_id": "v07_u01",
+      "pid": "v07_u01_p0026",
+      "volume": "第七卷 · 重现的时光（第一章）",
+      "match_substring": "par Cotte ou Chaplin",
+      "beq_1946_text": "dans le portrait de la princesse de Sagan ou de la comtesse de la Rochefoucauld par Cotte ou Chaplin ?",
+      "critical_reading": "par Cot ou Chaplin（皮埃尔-奥古斯特·科特或夏尔·夏普兰）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade",
+      "translation_note": "历史人名拼误：Cotte 实为19世纪法国学院派肖像画家 Pierre-Auguste Cot（科特），与之并列者为同代肖像画家 Charles Chaplin（夏普兰，非喜剧演员卓别林），译作“科特或夏普兰”。"
+    },
+    {
+      "unit_id": "v07_u02",
+      "pid": "v07_u02_p0009",
+      "volume": "第七卷 · 重现的时光（第二章）",
+      "match_substring": "M. de Bréauté ou de Charlus : « Qui ? Bebel de Bréauté, Mémé de Charlus ? »",
+      "beq_1946_text": "quand on parlait de M. de Bréauté ou de Charlus : « Qui ? Bebel de Bréauté, Mémé de Charlus ? »",
+      "critical_reading": "MM. de Bréauté, d'Agrigente ou de Charlus : « Qui ? Babal de Bréauté, Grigri, Mémé de Charlus ? »",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (misread nickname & dropped Agrigente/Grigri)",
+      "translation_note": "1927/BeQ 双重错漏：Bebel 实为布雷奥泰昵称 Babal（巴巴尔，绝非“倍倍尔”），且漏印阿格里真托亲王及其昵称“格里格里”（Grigri）。请按校勘定本译作“布雷奥泰先生、阿格里真托亲王或夏吕斯先生”及“谁？布雷奥泰家的巴巴尔、格里格里、夏吕斯家的梅梅？”。"
+    },
+    {
+      "unit_id": "v07_u02",
+      "pid": "v07_u02_p0023",
+      "volume": "第七卷 · 重现的时光（第二章）",
+      "match_substring": "(voir Bidou du 2 juillet 1918)",
+      "beq_1946_text": "(voir Bidou du 2 juillet 1918)",
+      "critical_reading": "遗稿未消化之作者备忘（七星本亦保留，勿擅删）",
+      "source": "Posthumous manuscript state",
+      "translation_note": "遗稿著名接缝：此处括号内系普鲁斯特留在稿纸上的查证备忘（参看1918年7月2日比杜的战报），照实译出并保留括号即可，切勿擅自删去或修改年份。"
+    },
+    {
+      "unit_id": "v07_u02",
+      "pid": "v07_u02_p0043",
+      "volume": "第七卷 · 重现的时光（第二章）",
+      "match_substring": "le recul contre l'omoplate du « 76 »",
+      "beq_1946_text": "comme jadis, quand je faisais mon service militaire, le recul contre l'omoplate du « 76 »",
+      "critical_reading": "第76步兵团步枪抵肩后坐力（非“75毫米野战炮”误印）",
+      "source": "Pléiade critical verification (Proust's 76e régiment d'infanterie)",
+      "translation_note": "注意此处绝非“75炮”误印：普鲁斯特当年服役于第76步兵团，此处写的是步枪抵肩射击时的后坐力（带着76团番号记忆），请忠实保留“76”的提法，勿私改成“75炮”。"
+    },
+    {
+      "unit_id": "v07_u02",
+      "pid": "v07_u02_p0058",
+      "volume": "第七卷 · 重现的时光（第二章）",
+      "match_substring": "le lit de bois qui était dans la chambre 43",
+      "beq_1946_text": "le lit de bois qui était dans la chambre 43 et le remplacer par un lit de fer",
+      "critical_reading": "遗稿原生笔误（前文施鞭室为 14 bis，七星本亦保留 43）",
+      "source": "Posthumous manuscript state (preserved in Pléiade)",
+      "translation_note": "遗稿著名笔误：前文写叙述者开的是43号房、受鞭室为顶楼14号附室，此处作者笔误仍作“43号房间”，七星本原样保留，请忠实译作“43号房间”，勿擅改。"
+    },
+    {
+      "unit_id": "v07_u02",
+      "pid": "v07_u02_p0059.1",
+      "volume": "第七卷 · 重现的时光（第二章）",
+      "match_substring": "une plus grande enverjure",
+      "beq_1946_text": "une nouvelle attaque d'une plus grande enverjure que toutes les autres",
+      "critical_reading": "人物刻意错读（膳食总管把 envergure 念成 enverjure，非底本误印）",
+      "source": "Intentional Proustian malapropism",
+      "translation_note": "注意此处非排印错误，而是膳食总管附庸风雅把 envergure（规模）误念为 enverjure 的人物语言笑点，请在中文里巧妙体现错音/错字感，勿改写成普通‘规模’。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0041.1",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "le déchaînement de la vie spirituelle",
+      "beq_1946_text": "les pensées que je n'avais cessé d'enchaîner dans la bibliothèque, car je sentais que le déchaînement de la vie spirituelle était assez fort en moi maintenant",
+      "critical_reading": "le déclenchement de la vie spirituelle（精神生活的启动/触发）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (famous 1927 misreading)",
+      "translation_note": "著名手稿辨字误读：受前句 enchaîner 视觉干扰，1927 版将 déclenchement 误读作 déchaînement。请按“精神生活的启动/触发”译出（勿译作“肆虐/狂暴倾泻”）。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0041.2",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "ce petit Lezensac",
+      "beq_1946_text": "Je ne sais ce que ce petit Lezensac avait mis sur sa figure",
+      "critical_reading": "ce petit Fézensac（小费藏萨克）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (handwritten F misread as L)",
+      "translation_note": "1927/BeQ 手稿误读：Lezensac 实为 Fézensac，与前卷统一译作“费藏萨克”。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0075",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "la marquise de Sebran",
+      "beq_1946_text": "et quand entra la marquise de Sebran, qui était alors la dame où menait si difficilement le plus haut échelon social",
+      "critical_reading": "la marquise de Sabran（萨布朗侯爵夫人）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade",
+      "translation_note": "1927/BeQ 排印误拼：Sebran 实为 Sabran，与卷三统一译作“萨布朗侯爵夫人”（勿译作“塞布兰”）。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0086.1",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "Marie Sosthènes",
+      "beq_1946_text": "Est-ce même la peine d'inviter Marie Sosthènes ? ... entrait Marie Sosthènes ...（同段共4处）",
+      "critical_reading": "Oriane（奥丽娅娜，即盖尔芒特公爵夫人）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade",
+      "translation_note": "遗稿未统一试名：本段连出4次的 Marie Sosthènes 实为盖尔芒特公爵夫人的早期全名残留，七星版统一复原为 Oriane（奥丽娅娜），请统一校译作“奥丽娅娜”。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0086.1",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "comte de Furcy",
+      "beq_1946_text": "Or, cette Américaine était mariée au comte de Furcy ... Encore Mme de Furcy",
+      "critical_reading": "comte de Farcy / Mme de Farcy（法尔西伯爵 / 法尔西夫人）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (handwriting a misread as u)",
+      "translation_note": "1927/BeQ 手稿误读：本段两处 Furcy（伯爵与夫人）实为 Farcy，请统一译作“法尔西伯爵 / 法尔西夫人”（勿译作“菲尔西”）。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0086.2",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "une Valintonais",
+      "beq_1946_text": "ni Mme de Cambremer Méséglise, ni la plus jeune une Valintonais.",
+      "critical_reading": "une Valentinois（瓦朗蒂努瓦家小姐）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade",
+      "translation_note": "1927/BeQ 元音错位排印错：Valintonais 实为法国贵族爵号 Valentinois，请译作“瓦朗蒂努瓦”。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0101",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "quelle mugichienne vous êtes !",
+      "beq_1946_text": "« Ah ! quelle mugichienne vous êtes ! »",
+      "critical_reading": "人物刻意口音喜剧（假牙漏风把 musicienne 念成 mugichienne）",
+      "source": "Intentional Proustian comedy",
+      "translation_note": "非错字：盖尔芒特亲王妃因年迈假牙漏风把 musicienne（音乐家/懂音乐的人）念歪了，请在中文里巧妙传达大舌头/漏风口音感。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0103",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "Boilleau-l'Évêque",
+      "beq_1946_text": "Kout-l'émir, comme nous disons Vaux-le-Vicomte et Boilleau-l'Évêque, aurait dit le curé de Combray",
+      "critical_reading": "Bailleau-l'Évêque（巴约莱韦克，贡布雷周边实有村镇）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade",
+      "translation_note": "1927/BeQ 地名误印：Boilleau-l'Évêque 实为贡布雷周边村镇 Bailleau-l'Évêque（与前卷 Bailleau-le-Pin 同源），请译作“巴约莱韦克”（勿译作“布瓦洛莱韦克”）。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0103",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "bien avant le général Townsend, aux temps des Khalifes",
+      "beq_1946_text": "pour s'embarquer ou débarquer, bien avant le général Townsend, aux temps des Khalifes, Simbad le Marin.",
+      "critical_reading": "bien avant le général Townshend et le général Gorringe, aux temps des Khalifes",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (dropped 'h' and 'et le général Gorringe')",
+      "translation_note": "1927/BeQ 拼写与漏词双重错漏：实指1916年库特围城战的两位英军将领汤森德将军（Townshend）与援军统帅戈林奇将军（et le général Gorringe，底本漏印），请补全译作“早在汤森德将军与戈林奇将军之前，远在哈里发时代”。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0114",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "Mme de Monrienval",
+      "beq_1946_text": "Quand elle eut fini celle-ci, *les Deux Pigeons*, Mme de Monrienval s'approcha de Mme de Saint-Loup",
+      "critical_reading": "Mme de Morienval（莫里安瓦尔夫人）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade / same-paragraph self-confirmation",
+      "translation_note": "排印多字：Monrienval 多排一字母 n，本段下文复作 Morienval，统一译作“莫里安瓦尔夫人”。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0116",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "à cent pics au-dessus de Rachel",
+      "beq_1946_text": "de même la Berma était, comme on dit, à cent pics au-dessus de Rachel",
+      "critical_reading": "à cent piques au-dessus de Rachel（法语习语：远胜拉谢尔、高出不知多少等次）",
+      "source": "Clarac-Ferré 1954 & Tadié 1989 Pléiade (homophone misprint pics for piques)",
+      "translation_note": "1927/BeQ 同音误印：法语固定习语为 être à cent piques au-dessus de qqn（喻远超某人、高出百个等次），被误排作 pics（山峰）。切勿望文生义译成“高出一百座山峰”。"
+    },
+    {
+      "unit_id": "v07_u03",
+      "pid": "v07_u03_p0135.2",
+      "volume": "第七卷 · 重现的时光（第三章）",
+      "match_substring": "Je vous ferai déjeuner seule avec elle.",
+      "beq_1946_text": "Je vous ferai déjeuner seule avec elle. Alors vous verrez l'être que c'est.",
+      "critical_reading": "Je vous ferai déjeuner seul avec elle.（我安排您单独跟她吃顿午饭）",
+      "source": "Critical editions (gender agreement misprint seule for seul)",
+      "translation_note": "排印性数错字：此处为盖尔芒特公爵夫人对男性叙述者所说，seule 实为阳性 seul（指叙述者），意为“我安排您单独和她（拉谢尔）共进午餐”。"
+    },
+    {
+      "unit_id": "v02_u02 / v03_u05 / v05_u01 / v05_u02 / v05_u03",
+      "pid": "multiple",
+      "volume": "卷二、卷三、卷五（共8处）",
+      "match_substring": "Martainville",
+      "beq_1946_text": "Martainville",
+      "critical_reading": "Martinville（马丁维尔）",
+      "source": "Cross-volume spelling normalization",
+      "translation_note": "全书统一译作‘马丁维尔’，消除卷一与后卷译名分裂。"
+    }
+  ],
+  "structural_watchpoints": [
+    {
+      "scope": "v04_u03（第四卷 · 心灵的间歇）",
+      "note": "早期打字稿遗漏手稿副词 succinctement 等微处，整体文意通顺，照底本准确传达即可。"
+    },
+    {
+      "scope": "v05_u01–u03（第五卷 · 女囚 · 刻意语音喜剧与遗稿细节）",
+      "note": "卷内多处为刻意语言喜剧，勿擅自改顺：贵族读音（Tarn→Tar、Fitz-James→Fitt-jam、Jehan）、莫雷尔粗骂（grand pied de grue）、弗朗索瓦丝生造词（charlatante/perfidité/catéchismer）、萨尼埃特古旧搭配（surveiller à）、莫特马尔夫人把小提琴手混称 Frank；此外维米尔“一小块黄色墙面”（un petit pan de mur jaune）、连体姐妹 Rosita et Doodica、叙述者偶被称作 Marcel、以及 p0039 的 Segreff 均为权威版照留原文，忠实译出即可。"
+    },
+    {
+      "scope": "v06_u01–u03（第六卷 · 失踪的阿尔贝蒂娜 · 前三章结构特征）",
+      "note": "① 第一章阿尔贝蒂娜亡后收到生前所写两封信为刻意时间倒置；② 第二章门房/圣卢的四重近音误拼（Déporcheville/Éporcheville/de l'Orgeville → Forcheville）与吉尔贝特改读 Svann 为刻意修辞，勿统一；③ 第三章《威尼斯小住》沿用 1925/1946–47 底本，不含 1954/1989 七星版据笔记补入的圣马可洗礼堂与卡尔帕乔画作大段，属版本结构差异而非漏扫。"
+    },
+    {
+      "scope": "v06_u04（第六卷 · 第四章）",
+      "note": "① 开篇 le père Swann（老斯万先生，夏尔·斯万之父）谈及 le mariage de son fils（夏尔·斯万当年婚事），非指吉尔贝特；② 提及“读者当知奥黛特是朱皮安表妹”、古瓷瓶单复数前后略异，均系遗稿原生状态，照实译出；③ 莫泽尔大娘德语腔（Ponchour Mezieurs）与布洛克怪腔英语（laift）须保留喜剧口音。"
+    },
+    {
+      "scope": "v07_u01–u03（第七卷 · 重现的时光 · 遗稿结构与口音细节）",
+      "note": "① 贝尔玛子女前后分作 son fils et sa belle-fille 与 la fille de la Berma et son gendre；② 图书馆顿悟段先后混称汤匙（cuiller）与餐叉（fourchette）；③ v07_u03_p0137 写 Swann avait aimé la sœur de Legrandin；④ 贡古尔戏仿段 Tching-Hon、夏吕斯讽刺谐音 Frau Bosch、弗朗索瓦丝 Bbboches、四叠 K 的 KKKKultur 均系原貌或刻意修辞，各自忠实原文即可。"
+    }
+  ]
+}

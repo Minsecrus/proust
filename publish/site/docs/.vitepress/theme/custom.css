@@ -1,0 +1,115 @@
+/* Literary book-reading typography for À la recherche du temps perdu */
+:root {
+  --vp-font-family-base: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --vp-c-bg: #fbf9f4;
+  --vp-c-bg-alt: #f4efe6;
+  --vp-c-bg-soft: #f2ede3;
+  --vp-c-text-1: #23201c;
+  --vp-c-text-2: #5b544b;
+  --vp-c-brand-1: #7b4b2a;
+  --vp-c-brand-2: #925c37;
+  --vp-c-brand-3: #633b20;
+  --vp-c-divider: #e4dccf;
+}
+
+.dark {
+  --vp-c-bg: #191816;
+  --vp-c-bg-alt: #211f1c;
+  --vp-c-bg-soft: #262320;
+  --vp-c-text-1: #e5dfd5;
+  --vp-c-text-2: #a89f92;
+  --vp-c-brand-1: #d4a373;
+  --vp-c-brand-2: #e0b589;
+  --vp-c-brand-3: #bc8a58;
+  --vp-c-divider: #332f2a;
+}
+
+/* Narrow, comfortable literary reading column */
+.VPDoc .content-container {
+  max-width: 740px !important;
+}
+
+.novel-header {
+  text-align: center;
+  margin: 0.6rem 0 2.4rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.novel-header .novel-vol {
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  color: var(--vp-c-text-2);
+  margin-bottom: 0.4rem;
+}
+
+.novel-header h1 {
+  font-size: 1.85rem !important;
+  line-height: 1.35 !important;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  margin: 0 !important;
+  border: none !important;
+}
+
+.novel-header .novel-sub {
+  font-size: 1.05rem;
+  color: var(--vp-c-brand-1);
+  margin-top: 0.45rem;
+  letter-spacing: 0.1em;
+}
+
+.novel-header .novel-meta {
+  font-size: 0.82rem;
+  color: var(--vp-c-text-2);
+  margin-top: 0.7rem;
+}
+
+.novel-body p {
+  font-size: 1.08rem;
+  line-height: 1.98;
+  text-indent: 2em;
+  text-align: justify;
+  margin: 0 0 0.85em;
+  letter-spacing: 0.015em;
+}
+
+.novel-body em {
+  font-family: "LXGW WenKai", "STKaiti", "KaiTi", "Kaiti SC", "Libertinus Serif", Georgia, serif;
+  font-style: italic;
+}
+
+.novel-body .proust-verse {
+  margin: 1.35rem 0 1.45rem 2.2rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--vp-c-divider);
+  font-family: "LXGW WenKai", "STKaiti", "KaiTi", "Kaiti SC", serif;
+  font-size: 1.03rem;
+  line-height: 1.85;
+  color: var(--vp-c-text-1);
+}
+
+.novel-body .proust-verse p {
+  text-indent: 0;
+  margin: 0.12rem 0;
+}
+
+.novel-body .proust-subtitle {
+  text-align: center;
+  text-indent: 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--vp-c-brand-1);
+  margin: 1.8rem 0 1rem;
+  letter-spacing: 0.08em;
+}
+
+.novel-body .scene-break {
+  text-align: center;
+  text-indent: 0;
+  color: var(--vp-c-text-2);
+  margin: 2rem 0;
+  letter-spacing: 0.8em;
+  font-size: 0.9rem;
+  user-select: none;
+}
