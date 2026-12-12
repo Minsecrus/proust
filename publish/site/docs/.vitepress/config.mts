@@ -73,8 +73,7 @@ export default defineConfig({
     sidebarMenuLabel: '全书目录',
     darkModeSwitchLabel: '外观主题',
     footer: {
-      message: '基于 BeQ 公版法文底本与七星校勘补丁译成 · CC BY-NC-SA 4.0 非商业开源',
-      copyright: '更新于 2026-12-12'
+      message: 'CC BY-NC-SA 4.0'
     }
   }
 })

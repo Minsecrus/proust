@@ -357,15 +357,15 @@ def export_site(include_partial: bool = False) -> None:
 
         pct = 100.0 * v_done / max(1, v_total)
         if v_done == v_total:
-            status_badge = f"已完稿（{v_chars:,} 字）"
+            status_badge = "已完稿"
         elif v_done > 0:
-            status_badge = f"翻译中（{v_done}/{v_total} 块 · {pct:.0f}%）"
+            status_badge = "翻译中"
         else:
-            status_badge = "待开译"
+            status_badge = "待译"
 
         vol_link = f"[{meta['zh_num']} · {meta['zh_title']}]({v_items[0]['link']})" if v_items else f"{meta['zh_num']} · {meta['zh_title']}"
         pdf_file = DOCS_DIR / "public" / "pdfs" / f"vol{v:02d}.pdf"
-        pdf_col = f'<a href="./pdfs/vol{v:02d}.pdf" target="_blank" rel="noopener">下载 PDF</a>' if pdf_file.exists() else "—"
+        pdf_col = f'<a href="./pdfs/vol{v:02d}.pdf" target="_blank" rel="noopener">下载</a>' if pdf_file.exists() else "—"
         vol_progress_rows.append(f"| {vol_link} | *{meta['fr_title']}* | {status_badge} | {pdf_col} |")
 
         if v_items:
@@ -422,19 +422,17 @@ export default defineConfig({{
     sidebarMenuLabel: '全书目录',
     darkModeSwitchLabel: '外观主题',
     footer: {{
-      message: '基于 BeQ 公版法文底本与七星校勘补丁译成 · CC BY-NC-SA 4.0 非商业开源',
-      copyright: '更新于 {date.today().isoformat()}'
+      message: 'CC BY-NC-SA 4.0'
     }}
   }}
 }})
 """
     (DOCS_DIR / ".vitepress" / "config.mts").write_text(config_ts, encoding="utf-8")
 
-    # Write homepage docs/index.md
-    overall_pct = 100.0 * total_done_chunks / max(1, total_all_chunks)
+    # Write homepage docs/index.md (ultra-clean literary book index, zero SaaS fluff)
     omnibus_pdf = DOCS_DIR / "public" / "pdfs" / "proust_complete.pdf"
     omnibus_action = (
-        "\n    - theme: alt\n      text: 下载全七卷合订本 PDF\n      link: /pdfs/proust_complete.pdf\n      target: _blank"
+        "\n    - theme: alt\n      text: 全七卷 PDF\n      link: /pdfs/proust_complete.pdf\n      target: _blank"
         if omnibus_pdf.exists()
         else ""
     )
@@ -444,29 +442,14 @@ layout: home
 hero:
   name: 追忆似水年华
   text: À la recherche du temps perdu
-  tagline: 马塞尔·普鲁斯特全七卷中文文学译本 —— 清朗、克制、信实，保留长句张力与人物声口
+  tagline: 马塞尔·普鲁斯特 著
   actions:
     - theme: brand
-      text: 开始阅读第一卷
+      text: 开始阅读
       link: {first_link}{omnibus_action}
-    - theme: alt
-      text: 译本与校勘说明
-      link: /about
-
-features:
-  - title: 公版底本 × 学术校勘
-    details: 以 BeQ 整理的 Gallimard 1946–47 法文全本为底，并内置 58 条对照七星文库与手稿的逐段校勘补丁，重点护航后三卷遗作。
-  - title: 三道工序文学品控
-    details: 场景连续多轮初译、后置静默三源语义复核、整场出声朗读润色，兼顾法语长句呼吸与地道汉语语感。
-  - title: 同源双排版开源
-    details: 由结构化 JSON 译文一键导出印刷级 XeLaTeX PDF 与 VitePress 在线阅读站，遵循 CC BY-NC-SA 4.0 非商业共享。
 ---
 
-## 全七卷译本目录与实时进度
-
-当前全书总推进：**{total_done_chunks} / {total_all_chunks} 块（{overall_pct:.1f}%）**；本站点已发布完稿章节 **{published_units} 节**（共 **{total_published_chars:,} 字**）。
-
-| 卷次 | 法文原名 | 状态 | 双栏 PDF |
+| 卷次 | 法文原名 | 状态 | PDF |
 | :--- | :--- | :--- | :--- |
 {chr(10).join(vol_progress_rows)}
 """
