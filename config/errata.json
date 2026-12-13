@@ -572,6 +572,36 @@
       "translation_note": "排印性数错字：此处为盖尔芒特公爵夫人对男性叙述者所说，seule 实为阳性 seul（指叙述者），意为“我安排您单独和她（拉谢尔）共进午餐”。"
     },
     {
+      "unit_id": "v02_u01",
+      "pid": "v02_u01_p0278.1",
+      "volume": "第二卷 · 在花季少女倩影下（第一部）",
+      "match_substring": "Les choses que chez une honnête femme on voit",
+      "beq_1946_text": "Les choses que chez une honnête femme on voit",
+      "critical_reading": "Les choses que chez une honnête femme on ne voit pas",
+      "source": "Clarac-Ferré 1954 & Tadié 1988 Pléiade (1946-47/BeQ dropped negation ne...pas)",
+      "translation_note": "1946–47/BeQ 底本漏印否定词（on voit 实为 on ne voit pas），与下文“为男人褪衣”“晨衣和睡裙”“隐秘的奢华”逻辑反置，务必译作“在正派女人身上看不见的那些东西”。"
+    },
+    {
+      "unit_id": "v05_u01",
+      "pid": "v05_u01_p0263",
+      "volume": "第五卷 · 女囚（第一章）",
+      "match_substring": "ni pour l'artiste cultivé à ce qu'il se croie obligé",
+      "beq_1946_text": "ni pour l'artiste cultivé à ce qu'il se croie obligé de recommencer vingt fois un morceau",
+      "critical_reading": "ni pour l'artiste athée（无神论艺术家）",
+      "source": "Clarac-Ferré 1954 & Tadié 1988 Pléiade (famous 1923/1946-47 handwriting misreading in Bergotte's death passage)",
+      "translation_note": "贝尔戈特之死名段著名手稿辨字误读：cultivé 实为 athée（无神论艺术家），紧承前文“宗教教义无法证明灵魂存续”，按“无神论艺术家”校译。"
+    },
+    {
+      "unit_id": "v07_u01",
+      "pid": "v07_u01_p0021",
+      "volume": "第七卷 · 重现的时光（第一章）",
+      "match_substring": "dans un merveilleux plat Tching-Hon",
+      "beq_1946_text": "de voir apporter cette barbue dans un merveilleux plat Tching-Hon",
+      "critical_reading": "plat Tching-Hoa（明成化瓷盘）",
+      "source": "Tadié 1989 Pléiade editorial note (19th-century French spelling Tching-Hoa misprinted as Tching-Hon)",
+      "translation_note": "1927/BeQ 手稿辨字误印：Tching-Hon 实为 19 世纪法语明代“成化”年号拼法 Tching-Hoa，与同段“雍正瓷盘”（Yung-Tsching）并举，统一译作“成化瓷盘”。"
+    },
+    {
       "unit_id": "v02_u02 / v03_u05 / v05_u01 / v05_u02 / v05_u03",
       "pid": "multiple",
       "volume": "卷二、卷三、卷五（共8处）",
