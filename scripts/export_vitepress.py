@@ -231,9 +231,9 @@ def render_unit_page(
     paras: list[dict[str, Any]],
 ) -> str:
     vol_label = path_titles[0]
-    main_title = " · ".join(path_titles[1:]) if len(path_titles) > 1 else vol_label
+    main_title = " ".join(path_titles[1:]) if len(path_titles) > 1 else vol_label
     heading_main = path_titles[1] if len(path_titles) > 1 else vol_label
-    heading_sub = " · ".join(path_titles[2:]) if len(path_titles) > 2 else ""
+    heading_sub = " ".join(path_titles[2:]) if len(path_titles) > 2 else ""
 
     out: list[str] = [
         "---",
@@ -327,7 +327,7 @@ def export_site(include_partial: bool = False) -> None:
                 continue
 
             path_titles = titles_map.get(uid, u["path_titles"])
-            label = " · ".join(path_titles[1:]) if len(path_titles) > 1 else uid
+            label = " ".join(path_titles[1:]) if len(path_titles) > 1 else uid
             if done < total:
                 label += f"（{done}/{total}）"
 
@@ -342,7 +342,7 @@ def export_site(include_partial: bool = False) -> None:
             total_published_chars += sum(len(p["text"]) for p in paras)
             published_units += 1
 
-        vol_link = f"[{meta['zh_num']} · {meta['zh_title']}]({v_items[0]['link']})" if v_items else f"{meta['zh_num']} · {meta['zh_title']}"
+        vol_link = f"[{meta['zh_num']} {meta['zh_title']}]({v_items[0]['link']})" if v_items else f"{meta['zh_num']} {meta['zh_title']}"
         pdf_file = DOCS_DIR / "public" / "pdfs" / f"vol{v:02d}.pdf"
         pdf_col = f'<a href="./pdfs/vol{v:02d}.pdf" target="_blank" rel="noopener">下载</a>' if pdf_file.exists() else "—"
         vol_rows.append(f"| {vol_link} | *{meta['fr_title']}* | {pdf_col} |")
@@ -350,7 +350,7 @@ def export_site(include_partial: bool = False) -> None:
         if v_items:
             sidebar.append(
                 {
-                    "text": f"{meta['zh_num']} · {meta['zh_title']}",
+                    "text": f"{meta['zh_num']} {meta['zh_title']}",
                     "collapsed": v > 1,
                     "items": v_items,
                 }

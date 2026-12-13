@@ -20,15 +20,15 @@ export default defineConfig({
 ],
     sidebar: [
     {
-        "text": "第一卷 · 在斯万家那边",
+        "text": "第一卷 在斯万家那边",
         "collapsed": false,
         "items": [
             {
-                "text": "第一部 贡布雷 · 一",
+                "text": "第一部 贡布雷 一",
                 "link": "/vol01/v01_u01"
             },
             {
-                "text": "第一部 贡布雷 · 二",
+                "text": "第一部 贡布雷 二",
                 "link": "/vol01/v01_u02"
             },
             {
@@ -42,7 +42,7 @@ export default defineConfig({
         ]
     },
     {
-        "text": "第二卷 · 在花季少女倩影下",
+        "text": "第二卷 在花季少女倩影下",
         "collapsed": true,
         "items": [
             {
@@ -56,7 +56,7 @@ export default defineConfig({
         ]
     },
     {
-        "text": "第三卷 · 盖尔芒特那边",
+        "text": "第三卷 盖尔芒特那边",
         "collapsed": true,
         "items": [
             {
@@ -68,11 +68,11 @@ export default defineConfig({
                 "link": "/vol03/v03_u02"
             },
             {
-                "text": "第二部 · 第一章",
+                "text": "第二部 第一章",
                 "link": "/vol03/v03_u03"
             },
             {
-                "text": "第二部 · 第二章",
+                "text": "第二部 第二章",
                 "link": "/vol03/v03_u04"
             },
             {
@@ -82,7 +82,7 @@ export default defineConfig({
         ]
     },
     {
-        "text": "第四卷 · 所多玛和蛾摩拉",
+        "text": "第四卷 所多玛和蛾摩拉",
         "collapsed": true,
         "items": [
             {
@@ -90,29 +90,29 @@ export default defineConfig({
                 "link": "/vol04/v04_u01"
             },
             {
-                "text": "第二部 · 第一章",
+                "text": "第二部 第一章",
                 "link": "/vol04/v04_u02"
             },
             {
-                "text": "第二部 · 第一章 · 心灵的间歇",
+                "text": "第二部 第一章 心灵的间歇",
                 "link": "/vol04/v04_u03"
             },
             {
-                "text": "第二部 · 第二章",
+                "text": "第二部 第二章",
                 "link": "/vol04/v04_u04"
             },
             {
-                "text": "第二部 · 第三章",
+                "text": "第二部 第三章",
                 "link": "/vol04/v04_u05"
             },
             {
-                "text": "第二部 · 第四章",
+                "text": "第二部 第四章",
                 "link": "/vol04/v04_u06"
             }
         ]
     },
     {
-        "text": "第五卷 · 女囚",
+        "text": "第五卷 女囚",
         "collapsed": true,
         "items": [
             {
@@ -130,7 +130,7 @@ export default defineConfig({
         ]
     },
     {
-        "text": "第六卷 · 失踪的阿尔贝蒂娜",
+        "text": "第六卷 失踪的阿尔贝蒂娜",
         "collapsed": true,
         "items": [
             {
@@ -152,7 +152,7 @@ export default defineConfig({
         ]
     },
     {
-        "text": "第七卷 · 重现的时光",
+        "text": "第七卷 重现的时光",
         "collapsed": true,
         "items": [
             {
@@ -174,19 +174,19 @@ export default defineConfig({
         "collapsed": false,
         "items": [
             {
-                "text": "附录一 · 主要人物志与称谓演变",
+                "text": "附录一 主要人物志与称谓演变",
                 "link": "/appendix/characters"
             },
             {
-                "text": "附录二 · 人物关系图谱",
+                "text": "附录二 人物关系图谱",
                 "link": "/appendix/graphs"
             },
             {
-                "text": "附录三 · 全书实体名称索引",
+                "text": "附录三 全书实体名称索引",
                 "link": "/appendix/entities"
             },
             {
-                "text": "附录四 · 叙事结构与时间线索",
+                "text": "附录四 叙事结构与时间线索",
                 "link": "/appendix/timeline"
             }
         ]

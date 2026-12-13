@@ -148,8 +148,7 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
     number = {},
     format = \centering\Large\bfseries\color{PrimaryInk},
     beforeskip = 4pt,
-    afterskip = 9pt,
-    aftertitle = {\par\vspace{3pt}{\color{RuleGray}\rule{32mm}{0.45pt}}\par},
+    afterskip = 10pt,
     pagestyle = plain,
   },
   section = {
@@ -166,7 +165,7 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
   },
 }
 
-% --- 双面书眉与页脚（与《超级数学》一致的极简细线） ---
+% --- 双面书眉与页脚（无横线极简文学版式） ---
 \newcommand{\proustvolheader}{}
 \newcommand{\proustpartheader}{}
 
@@ -180,8 +179,7 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
     \fancyhead[R]{\small\color{MutedText}\proustpartheader}%
   \fi
   \fancyfoot[C]{\footnotesize\color{MutedText}—\;\thepage\;—}%
-  \renewcommand{\headrulewidth}{0.4pt}%
-  \renewcommand{\headrule}{\vskip -1pt{\color{RuleGray}\hrule height \headrulewidth width \headwidth}\vskip-\headrulewidth}%
+  \renewcommand{\headrulewidth}{0pt}%
   \renewcommand{\footrulewidth}{0pt}%
 }
 \pagestyle{fancy}
@@ -229,29 +227,25 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
   \vspace{4.5pt}%
 }
 
-% --- 极简扉页（无封面，标题 + 目录合一页，次页直入正文） ---
+% --- 极简扉页（无封面、无分割横线：书名 + 卷名 + 著译归组 + 目录） ---
 \newcommand{\proustfrontpage}[3]{%
   % #1=第一卷, #2=在斯万家那边, #3=Du côté de chez Swann
   \onecolumn
   \thispagestyle{empty}%
   \begingroup
   \centering
-  \vspace*{16mm}
-  {\normalsize\color{MutedText}马塞尔·普鲁斯特\quad 著\par}
-  \vspace{4mm}
+  \vspace*{14mm}
   {\fontsize{26}{32}\selectfont\bfseries\color{InkMain}追忆似水年华\par}
   \vspace{2mm}
   {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
-  \vspace{3.5mm}
-  {\normalsize\color{MutedText}Minsecrus\quad 译\par}
-  \vspace{7mm}
-  {\color{RuleGray}\rule{42mm}{0.45pt}\par}
-  \vspace{7mm}
+  \vspace{6.5mm}
   {\large\bfseries\color{AccentWarm}#1\par}
-  \vspace{2.5mm}
-  {\fontsize{20}{25}\selectfont\bfseries\color{PrimaryInk}#2\par}
+  \vspace{2mm}
+  {\fontsize{19}{24}\selectfont\bfseries\color{PrimaryInk}#2\par}
   \vspace{1.5mm}
   {\normalsize\itshape\color{MutedText}#3\par}
+  \vspace{6.5mm}
+  {\small\color{MutedText}马塞尔·普鲁斯特\hspace{0.35em}著\qquad Minsecrus\hspace{0.35em}译\par}
   \endgroup
   \vspace{14mm}
   \begin{center}
@@ -347,6 +341,15 @@ def format_heading_title(raw: str) -> str:
     return escape_latex(raw.strip())
 
 
+def format_header_title(raw: str) -> str:
+    # Keep visible spacing in running headers (xeCJK swallows plain ASCII spaces between CJK chars)
+    m = re.match(r"^(第[一二三四五六七八九十]+[卷部章]|附录[一二三四五六七八九十]+)\s+(.+)$", raw.strip())
+    if m:
+        p1, p2 = escape_latex(m.group(1)), escape_latex(m.group(2))
+        return rf"{p1}\quad {p2}"
+    return escape_latex(raw.strip())
+
+
 def export_volume(vol_num: int, allow_partial: bool = False, compact: bool = True) -> Path | None:
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     titles_map = json.loads(TITLES_PATH.read_text(encoding="utf-8")).get("units", {})
@@ -374,7 +377,7 @@ def export_volume(vol_num: int, allow_partial: bool = False, compact: bool = Tru
 
     meta = VOL_META[vol_num]
     today_str = date.today().isoformat()
-    vol_header = f"{meta['zh_num']} · {meta['zh_title']}"
+    vol_header_tex = rf"{escape_latex(meta['zh_num'])}\quad {escape_latex(meta['zh_title'])}"
     total_chars = sum(len(p["text"]) for _, _, ps in unit_payloads for p in ps)
     total_paras = sum(len(ps) for _, _, ps in unit_payloads)
     stats_str = f"约 {total_chars / 10000:.1f} 万字"
@@ -387,8 +390,8 @@ def export_volume(vol_num: int, allow_partial: bool = False, compact: bool = Tru
         rf"\documentclass[UTF8,fontset=none,{col_opt}openany,punct=kaiming]{{ctexbook}}",
         r"\usepackage{proust_style}",
         "",
-        rf"\hypersetup{{pdftitle={{追忆似水年华 · {meta['zh_num']} {meta['zh_title']}}},pdfauthor={{马塞尔·普鲁斯特 著，Minsecrus 译}}}}",
-        rf"\renewcommand{{\proustvolheader}}{{{escape_latex(vol_header)}}}",
+        rf"\hypersetup{{pdftitle={{追忆似水年华 {meta['zh_num']} {meta['zh_title']}}},pdfauthor={{马塞尔·普鲁斯特 著，Minsecrus 译}}}}",
+        rf"\renewcommand{{\proustvolheader}}{{{vol_header_tex}}}",
         "",
         r"\begin{document}",
         rf"\proustfrontpage{{{escape_latex(meta['zh_num'])}}}{{{escape_latex(meta['zh_title'])}}}{{{escape_latex(meta['fr_title'])}}}",
@@ -405,7 +408,7 @@ def export_volume(vol_num: int, allow_partial: bool = False, compact: bool = Tru
         l3 = sub_titles[2] if len(sub_titles) >= 3 else None
 
         if l1 and l1 != last_l1:
-            lines.append(rf"\renewcommand{{\proustpartheader}}{{{escape_latex(l1)}}}")
+            lines.append(rf"\renewcommand{{\proustpartheader}}{{{format_header_title(l1)}}}")
             lines.append(rf"\chapter{{{format_heading_title(l1)}}}")
             lines.append("")
             last_l1 = l1

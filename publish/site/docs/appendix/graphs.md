@@ -1,9 +1,9 @@
 ---
-title: "附录二 · 人物关系图谱"
+title: "附录二 人物关系图谱"
 pageClass: appendix-wide
 ---
 
-# 附录二 · 人物关系图谱
+# 附录二 人物关系图谱
 
 <div class="proust-graph-legend"><span class="proust-legend-item"><svg width="28" height="10"><line x1="1" y1="5" x2="27" y2="5" class="pg-edge pg-edge-blood"/></svg><span>血缘 / 家族亲属</span></span><span class="proust-legend-item"><svg width="28" height="10"><line x1="1" y1="5" x2="27" y2="5" class="pg-edge pg-edge-marriage-outer"/><line x1="1" y1="5" x2="27" y2="5" class="pg-edge pg-edge-marriage-inner"/></svg><span>婚姻 / 联姻</span></span><span class="proust-legend-item"><svg width="28" height="10"><line x1="1" y1="5" x2="27" y2="5" class="pg-edge pg-edge-love"/></svg><span>爱情 / 情妇 / 情感牵绊</span></span><span class="proust-legend-item"><svg width="28" height="10"><line x1="1" y1="5" x2="27" y2="5" class="pg-edge pg-edge-social"/></svg><span>挚友 / 沙龙 / 社交关联</span></span><span class="proust-legend-item"><svg width="28" height="10"><line x1="1" y1="5" x2="27" y2="5" class="pg-edge pg-edge-art"/></svg><span>艺术 / 精神启示</span></span></div>
 

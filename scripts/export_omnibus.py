@@ -43,23 +43,19 @@ OMNIBUS_EXT_STY = r"""
   \gdef\@proustvolzh{#2}%
   \gdef\@proustvolfr{#3}%
   \global\@proustpendingvoltrue
-  \renewcommand{\proustvolheader}{#1 · #2}%
+  \renewcommand{\proustvolheader}{#1\quad #2}%
 }
 
 \newcommand{\proust@rendervolbanner}{%
   \begingroup
   \centering
-  \vspace*{2pt}%
-  {\color{PrimaryInk}\rule{\textwidth}{1.2pt}\par}%
-  \vspace{6pt}%
+  \vspace*{6pt}%
   {\small\bfseries\color{AccentWarm}\@proustvolnum\par}%
-  \vspace{2pt}%
+  \vspace{2.5pt}%
   {\fontsize{18}{22}\selectfont\bfseries\color{PrimaryInk}\@proustvolzh\par}%
   \vspace{1.5pt}%
   {\small\itshape\color{MutedText}\@proustvolfr\par}%
-  \vspace{6pt}%
-  {\color{RuleGray}\rule{\textwidth}{0.45pt}\par}%
-  \vspace{8pt}%
+  \vspace{11pt}%
   \endgroup
 }
 
@@ -83,29 +79,27 @@ OMNIBUS_EXT_STY = r"""
   }%
 }
 
-% 合订本总扉页（极简无封面：总书名 + 双栏总目录，次页直入第一卷）
+% 合订本总扉页（极简无封面、无分割横线：总书名 + 著译归组 + 双栏总目录，次页直入第一卷）
 \newcommand{\proustomnibusfront}[1]{%
-  % #1 = 副题（如“全七卷合订本”）
+  % #1 = 可选副题（全本留空不印）
   \onecolumn
   \thispagestyle{empty}%
   \begingroup
   \centering
-  \vspace*{10mm}
-  {\normalsize\color{MutedText}马塞尔·普鲁斯特\quad 著\par}
-  \vspace{3mm}
+  \vspace*{12mm}
   {\fontsize{28}{34}\selectfont\bfseries\color{InkMain}追忆似水年华\par}
-  \vspace{2mm}
-  {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
-  \vspace{3mm}
-  {\normalsize\color{MutedText}Minsecrus\quad 译\par}
-  \vspace{5mm}
-  {\color{RuleGray}\rule{44mm}{0.45pt}\par}
-  \vspace{4.5mm}
-  {\normalsize\bfseries\color{AccentWarm}#1\par}
-  \endgroup
-  \vspace{7mm}
-  {\centering\small\bfseries\color{PrimaryInk}总\quad 目\quad 录\par}
   \vspace{2.5mm}
+  {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
+  \vspace{6mm}
+  {\small\color{MutedText}马塞尔·普鲁斯特\hspace{0.35em}著\qquad Minsecrus\hspace{0.35em}译\par}
+  \if\relax\detokenize{#1}\relax\else
+    \vspace{4mm}
+    {\normalsize\bfseries\color{AccentWarm}#1\par}
+  \fi
+  \endgroup
+  \vspace{11mm}
+  {\centering\small\bfseries\color{PrimaryInk}总\quad 目\quad 录\par}
+  \vspace{3.5mm}
   \begingroup
   \setlength{\parindent}{0pt}%
   \footnotesize
@@ -177,7 +171,7 @@ def export_omnibus(
     total_chars = sum(len(p["text"]) for _, units in included_vols for _, _, ps in units for p in ps)
     total_paras = sum(len(ps) for _, units in included_vols for _, _, ps in units)
     if len(included_vols) == 7 and not include_partial:
-        subtitle = "全七卷合订本"
+        subtitle = ""
     else:
         v_nums = "、".join(f"第{v}卷" for v, _ in included_vols)
         subtitle = f"阶段合订本（{v_nums}）"
@@ -192,7 +186,7 @@ def export_omnibus(
         r"\usepackage{proust_omnibus}",
         r"\usepackage{proust_appendix}",
         "",
-        r"\hypersetup{pdftitle={追忆似水年华（全七卷合订本）},pdfauthor={马塞尔·普鲁斯特 著，Minsecrus 译}}",
+        r"\hypersetup{pdftitle={追忆似水年华},pdfauthor={马塞尔·普鲁斯特 著，Minsecrus 译}}",
         "",
         r"\begin{document}",
         rf"\proustomnibusfront{{{el.escape_latex(subtitle)}}}",
@@ -216,7 +210,7 @@ def export_omnibus(
             l3 = sub_titles[2] if len(sub_titles) >= 3 else None
 
             if l1 and l1 != last_l1:
-                lines.append(rf"\renewcommand{{\proustpartheader}}{{{el.escape_latex(l1)}}}")
+                lines.append(rf"\renewcommand{{\proustpartheader}}{{{el.format_header_title(l1)}}}")
                 lines.append(rf"\chapter{{{el.format_heading_title(l1)}}}")
                 lines.append("")
                 last_l1 = l1

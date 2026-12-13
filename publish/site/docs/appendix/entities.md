@@ -1,9 +1,9 @@
 ---
-title: "附录三 · 全书分类实体名称索引"
+title: "附录三 全书分类实体名称索引"
 pageClass: appendix-wide
 ---
 
-# 附录三 · 全书分类实体名称索引
+# 附录三 全书分类实体名称索引
 
 ## 一、虚构人物与家族 {#fictional_person}
 

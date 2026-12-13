@@ -102,8 +102,7 @@
     number = {},
     format = \centering\Large\bfseries\color{PrimaryInk},
     beforeskip = 4pt,
-    afterskip = 9pt,
-    aftertitle = {\par\vspace{3pt}{\color{RuleGray}\rule{32mm}{0.45pt}}\par},
+    afterskip = 10pt,
     pagestyle = plain,
   },
   section = {
@@ -120,7 +119,7 @@
   },
 }
 
-% --- 双面书眉与页脚（与《超级数学》一致的极简细线） ---
+% --- 双面书眉与页脚（无横线极简文学版式） ---
 \newcommand{\proustvolheader}{}
 \newcommand{\proustpartheader}{}
 
@@ -134,8 +133,7 @@
     \fancyhead[R]{\small\color{MutedText}\proustpartheader}%
   \fi
   \fancyfoot[C]{\footnotesize\color{MutedText}—\;\thepage\;—}%
-  \renewcommand{\headrulewidth}{0.4pt}%
-  \renewcommand{\headrule}{\vskip -1pt{\color{RuleGray}\hrule height \headrulewidth width \headwidth}\vskip-\headrulewidth}%
+  \renewcommand{\headrulewidth}{0pt}%
   \renewcommand{\footrulewidth}{0pt}%
 }
 \pagestyle{fancy}
@@ -183,29 +181,25 @@
   \vspace{4.5pt}%
 }
 
-% --- 极简扉页（无封面，标题 + 目录合一页，次页直入正文） ---
+% --- 极简扉页（无封面、无分割横线：书名 + 卷名 + 著译归组 + 目录） ---
 \newcommand{\proustfrontpage}[3]{%
   % #1=第一卷, #2=在斯万家那边, #3=Du côté de chez Swann
   \onecolumn
   \thispagestyle{empty}%
   \begingroup
   \centering
-  \vspace*{16mm}
-  {\normalsize\color{MutedText}马塞尔·普鲁斯特\quad 著\par}
-  \vspace{4mm}
+  \vspace*{14mm}
   {\fontsize{26}{32}\selectfont\bfseries\color{InkMain}追忆似水年华\par}
   \vspace{2mm}
   {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
-  \vspace{3.5mm}
-  {\normalsize\color{MutedText}Minsecrus\quad 译\par}
-  \vspace{7mm}
-  {\color{RuleGray}\rule{42mm}{0.45pt}\par}
-  \vspace{7mm}
+  \vspace{6.5mm}
   {\large\bfseries\color{AccentWarm}#1\par}
-  \vspace{2.5mm}
-  {\fontsize{20}{25}\selectfont\bfseries\color{PrimaryInk}#2\par}
+  \vspace{2mm}
+  {\fontsize{19}{24}\selectfont\bfseries\color{PrimaryInk}#2\par}
   \vspace{1.5mm}
   {\normalsize\itshape\color{MutedText}#3\par}
+  \vspace{6.5mm}
+  {\small\color{MutedText}马塞尔·普鲁斯特\hspace{0.35em}著\qquad Minsecrus\hspace{0.35em}译\par}
   \endgroup
   \vspace{14mm}
   \begin{center}

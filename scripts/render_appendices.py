@@ -585,11 +585,11 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
         ch = cfgs["characters"]
         out = [
             "---",
-            f'title: {json.dumps("附录一 · " + ch["title"], ensure_ascii=False)}',
+            f'title: {json.dumps("附录一 " + ch["title"], ensure_ascii=False)}',
             "pageClass: appendix-wide",
             "---",
             "",
-            f"# 附录一 · {ch['title']}",
+            f"# 附录一 {ch['title']}",
             "",
             "## 称谓与爵位演变速查",
             "",
@@ -624,7 +624,7 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
                 out.append("</div>")
             out.append("")
         (app_dir / "characters.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-        sidebar_items.append({"text": "附录一 · 主要人物志与称谓演变", "link": "/appendix/characters"})
+        sidebar_items.append({"text": "附录一 主要人物志与称谓演变", "link": "/appendix/characters"})
 
     # 2. Graphs
     if "graphs" in cfgs:
@@ -647,11 +647,11 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
 
         out = [
             "---",
-            f'title: {json.dumps("附录二 · " + gr["title"], ensure_ascii=False)}',
+            f'title: {json.dumps("附录二 " + gr["title"], ensure_ascii=False)}',
             "pageClass: appendix-wide",
             "---",
             "",
-            f"# 附录二 · {gr['title']}",
+            f"# 附录二 {gr['title']}",
             "",
             f'<div class="proust-graph-legend">{legend_html}</div>',
             "",
@@ -665,18 +665,18 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             out.append("</div>")
             out.append("")
         (app_dir / "graphs.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-        sidebar_items.append({"text": "附录二 · 人物关系图谱", "link": "/appendix/graphs"})
+        sidebar_items.append({"text": "附录二 人物关系图谱", "link": "/appendix/graphs"})
 
     # 3. Entities (full empirical index)
     if "entities" in cfgs:
         en = cfgs["entities"]
         out = [
             "---",
-            f'title: {json.dumps("附录三 · " + en["title"], ensure_ascii=False)}',
+            f'title: {json.dumps("附录三 " + en["title"], ensure_ascii=False)}',
             "pageClass: appendix-wide",
             "---",
             "",
-            f"# 附录三 · {en['title']}",
+            f"# 附录三 {en['title']}",
             "",
         ]
         for cat in en["categories"]:
@@ -704,18 +704,18 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             out.append("</div>")
             out.append("")
         (app_dir / "entities.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-        sidebar_items.append({"text": "附录三 · 全书实体名称索引", "link": "/appendix/entities"})
+        sidebar_items.append({"text": "附录三 全书实体名称索引", "link": "/appendix/entities"})
 
     # 4. Timeline
     if "timeline" in cfgs:
         tl = cfgs["timeline"]
         out = [
             "---",
-            f'title: {json.dumps("附录四 · " + tl["title"], ensure_ascii=False)}',
+            f'title: {json.dumps("附录四 " + tl["title"], ensure_ascii=False)}',
             "pageClass: appendix-wide",
             "---",
             "",
-            f"# 附录四 · {tl['title']}",
+            f"# 附录四 {tl['title']}",
             "",
             "## 一、七卷叙事结构与篇幅总览",
             "",
@@ -723,7 +723,7 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             "| :--- | :--- | :--- | :--- | :--- |",
         ]
         for v in tl["volumes"]:
-            title_cell = f"**{v['zh_num']} · {v['zh_title']}**<br>*{v['fr_title']}*"
+            title_cell = f"**{v['zh_num']} {v['zh_title']}**<br>*{v['fr_title']}*"
             len_cell = f"约 {v['zh_chars'] / 10000:.1f} 万字<br>（{len(v['units'])} 单元）"
             stage_cell = f"{v['stage']}<br><small>空间：{v['spaces']}</small>"
             out.append(
@@ -756,7 +756,7 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             )
         out.append("")
         (app_dir / "timeline.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-        sidebar_items.append({"text": "附录四 · 叙事结构与时间线索", "link": "/appendix/timeline"})
+        sidebar_items.append({"text": "附录四 叙事结构与时间线索", "link": "/appendix/timeline"})
 
     return sidebar_items
 
@@ -839,7 +839,7 @@ def render_latex_appendices(compact: bool = True) -> list[str]:
         ch = cfgs["characters"]
         lines.extend([
             r"\onecolumn",
-            r"\renewcommand{\proustpartheader}{附录一 · 主要人物志与称谓演变表}",
+            r"\renewcommand{\proustpartheader}{附录一\quad 主要人物志与称谓演变表}",
             r"\chapter{附录一\texorpdfstring{\quad}{ }主要人物志与称谓演变表}",
             rf"\proustappnote{{{escape_latex(ch['spoiler_note'])}}}",
             "",
@@ -896,7 +896,7 @@ def render_latex_appendices(compact: bool = True) -> list[str]:
         gr = cfgs["graphs"]
         lines.extend([
             r"\onecolumn",
-            r"\renewcommand{\proustpartheader}{附录二 · 人物关系图谱}",
+            r"\renewcommand{\proustpartheader}{附录二\quad 人物关系图谱}",
             r"\chapter{附录二\texorpdfstring{\quad}{ }人物关系图谱}",
             "",
             # Legend bar
@@ -941,7 +941,7 @@ def render_latex_appendices(compact: bool = True) -> list[str]:
         total_entries = sum(len(cat["entries"]) for cat in en["categories"])
         lines.extend([
             r"\onecolumn",
-            r"\renewcommand{\proustpartheader}{附录三 · 全书分类实体名称索引}",
+            r"\renewcommand{\proustpartheader}{附录三\quad 全书分类实体名称索引}",
             r"\chapter{附录三\texorpdfstring{\quad}{ }全书分类实体名称索引}",
             rf"\proustappnote{{{escape_latex(en['intro'])} 共实证收录 {total_entries:,} 条规范实体。}}",
             "",
@@ -975,7 +975,7 @@ def render_latex_appendices(compact: bool = True) -> list[str]:
         total_fr = sum(v["fr_words"] for v in tl["volumes"])
         lines.extend([
             r"\onecolumn",
-            r"\renewcommand{\proustpartheader}{附录四 · 全书叙事结构与时间线索总览}",
+            r"\renewcommand{\proustpartheader}{附录四\quad 全书叙事结构与时间线索总览}",
             r"\chapter{附录四\texorpdfstring{\quad}{ }全书叙事结构与时间线索总览}",
             rf"\proustappnote{{全书七卷二十七单元，法文底本共 {total_fr:,} 词，中文译本全稿 {total_zh:,} 字。}}",
             "",
@@ -996,7 +996,7 @@ def render_latex_appendices(compact: bool = True) -> list[str]:
         ])
         for v in tl["volumes"]:
             t_col = (
-                f"{escape_latex(v['zh_num'])}·{escape_latex(v['zh_title'])}"
+                rf"{escape_latex(v['zh_num'])}\quad {escape_latex(v['zh_title'])}"
                 rf"\newline{{\normalfont\fontsize{{6.4}}{{8}}\selectfont\itshape\color{{MutedText}}{escape_latex(v['fr_title'])}}}"
             )
             pub_tex = escape_latex(v["pub_year"]).replace("（", r"\newline（")
@@ -1049,8 +1049,9 @@ def render_latex_appendices(compact: bool = True) -> list[str]:
             r"\endfoot",
         ])
         for m in tl["involuntary_memories"]:
+            vol_tex = escape_latex(m["vol"]).replace(" ", r"\enskip ")
             lines.append(
-                f"{m['order']} & {escape_latex(m['vol'])} & {escape_latex(m['trigger'])} & "
+                f"{m['order']} & {vol_tex} & {escape_latex(m['trigger'])} & "
                 f"{escape_latex(m['recalled'])} & {escape_latex(m['significance'])} \\\\"
             )
         lines.extend([
