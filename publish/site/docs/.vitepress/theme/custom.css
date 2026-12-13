@@ -59,12 +59,6 @@
   letter-spacing: 0.1em;
 }
 
-.novel-header .novel-meta {
-  font-size: 0.82rem;
-  color: var(--vp-c-text-2);
-  margin-top: 0.7rem;
-}
-
 .novel-body p {
   font-size: 1.08rem;
   line-height: 1.98;
@@ -113,4 +107,212 @@
   letter-spacing: 0.8em;
   font-size: 0.9rem;
   user-select: none;
+}
+
+/* Appendices & literary relationship diagrams */
+.appendix-wide .content-container {
+  max-width: 980px !important;
+}
+
+.appendix-note {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--vp-c-text-2);
+  border-left: 2px solid var(--vp-c-brand-1);
+  padding: 0.45rem 0.95rem;
+  margin: 1rem 0 1.6rem;
+  background: var(--vp-c-bg-soft);
+  border-radius: 0 4px 4px 0;
+}
+
+.appendix-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0 1.8rem;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+
+.appendix-toc a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.char-card {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.char-card:last-child {
+  border-bottom: none;
+}
+
+.char-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.7rem;
+  margin-bottom: 0.28rem;
+}
+
+.char-zh {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.char-fr {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--vp-c-text-2);
+}
+
+.char-vols {
+  font-size: 0.78rem;
+  color: var(--vp-c-brand-1);
+  padding: 0.05rem 0.42rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  background: var(--vp-c-bg-soft);
+}
+
+.char-aliases {
+  font-size: 0.85rem;
+  color: var(--vp-c-text-2);
+  margin-bottom: 0.22rem;
+}
+
+.char-bio {
+  font-size: 0.96rem;
+  line-height: 1.82;
+  margin: 0;
+  text-align: justify;
+}
+
+/* SVG Relationship Graphs (auto light/dark mode) */
+.proust-graph-wrap {
+  margin: 1.4rem 0 2.4rem;
+  padding: 0.9rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  overflow-x: auto;
+}
+
+.proust-graph-caption {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+  margin: 0.7rem 0.2rem 0.1rem;
+}
+
+.proust-graph-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+  align-items: center;
+  padding: 0.6rem 0.95rem;
+  margin: 0.8rem 0 1.4rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+  font-size: 0.86rem;
+  color: var(--vp-c-text-2);
+}
+
+.proust-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.proust-graph {
+  width: 100%;
+  min-width: 720px;
+  height: auto;
+  display: block;
+  font-family: var(--vp-font-family-base);
+}
+
+.pg-zone-warm { fill: rgba(123, 75, 42, 0.055); stroke: rgba(123, 75, 42, 0.28); stroke-width: 1; }
+.pg-zone-cool { fill: rgba(28, 44, 68, 0.048); stroke: rgba(28, 44, 68, 0.26); stroke-width: 1; }
+.pg-zone-neutral { fill: rgba(120, 114, 104, 0.045); stroke: var(--vp-c-divider); stroke-width: 1; }
+.dark .pg-zone-warm { fill: rgba(212, 163, 115, 0.07); stroke: rgba(212, 163, 115, 0.32); }
+.dark .pg-zone-cool { fill: rgba(125, 162, 206, 0.08); stroke: rgba(125, 162, 206, 0.30); }
+
+.pg-zone-title { font-size: 11px; font-weight: 600; fill: var(--vp-c-text-2); letter-spacing: 0.04em; }
+
+.pg-node { stroke-width: 1.2; }
+.pg-node-focal { fill: #eef2f7; stroke: #1c2c44; stroke-width: 1.9; }
+.pg-node-accent { fill: #f7efe7; stroke: #7b4b2a; stroke-width: 1.75; }
+.pg-node-guermantes { fill: #f3f6fa; stroke: #3b5375; }
+.pg-node-swann { fill: #faf3ec; stroke: #94623c; }
+.pg-node-core { fill: var(--vp-c-bg); stroke: #2f4361; stroke-width: 1.35; }
+.pg-node-art { fill: #f1f5f1; stroke: #4b6b58; }
+.pg-node-minor { fill: var(--vp-c-bg); stroke: var(--vp-c-divider); }
+
+.dark .pg-node-focal { fill: #243041; stroke: #9dbbe0; }
+.dark .pg-node-accent { fill: #33271e; stroke: #d4a373; }
+.dark .pg-node-guermantes { fill: #1f2630; stroke: #7b9bc2; }
+.dark .pg-node-swann { fill: #2b231c; stroke: #c49364; }
+.dark .pg-node-core { fill: #22201d; stroke: #9ab3d4; }
+.dark .pg-node-art { fill: #1f2923; stroke: #84ad94; }
+.dark .pg-node-minor { fill: #201e1b; stroke: #464038; }
+
+.pg-node-title { font-size: 12px; font-weight: 600; fill: var(--vp-c-text-1); }
+.pg-node-sub { font-size: 9.6px; fill: var(--vp-c-text-2); }
+
+.pg-edge { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.pg-edge-blood { stroke: #1c2c44; stroke-width: 1.6; }
+.pg-edge-marriage-outer { stroke: #8a5430; stroke-width: 3.6; }
+.pg-edge-marriage-inner { stroke: var(--vp-c-bg); stroke-width: 1.4; }
+.pg-edge-love { stroke: #9c5b32; stroke-width: 1.5; stroke-dasharray: 5 3.5; }
+.pg-edge-social { stroke: #767c85; stroke-width: 1.4; stroke-dasharray: 2.2 3; }
+.pg-edge-art { stroke: #466954; stroke-width: 1.55; stroke-dasharray: 6 2.5 1.8 2.5; }
+
+.dark .pg-edge-blood { stroke: #9ab6db; }
+.dark .pg-edge-marriage-outer { stroke: #d4a373; }
+.dark .pg-edge-love { stroke: #e0ad7d; }
+.dark .pg-edge-social { stroke: #9b958b; }
+.dark .pg-edge-art { stroke: #87b397; }
+
+.pg-edge-label-bg { fill: var(--vp-c-bg); fill-opacity: 0.92; }
+.pg-edge-label { font-size: 10px; font-weight: 500; }
+.pg-edge-label-blood { fill: #1c2c44; }
+.pg-edge-label-marriage { fill: #7b4b2a; }
+.pg-edge-label-love { fill: #8c4f28; }
+.pg-edge-label-social { fill: var(--vp-c-text-2); }
+.pg-edge-label-art { fill: #3f614d; }
+
+.dark .pg-edge-label-blood { fill: #aec6e6; }
+.dark .pg-edge-label-marriage { fill: #e0b589; }
+.dark .pg-edge-label-love { fill: #e3b283; }
+.dark .pg-edge-label-art { fill: #94bfa4; }
+
+/* Entity index compact tables */
+.entity-table-wrap table {
+  display: table;
+  width: 100%;
+  font-size: 0.91rem;
+  line-height: 1.62;
+}
+.entity-table-wrap th {
+  white-space: nowrap;
+}
+.entity-table-wrap td:nth-child(1) {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.entity-table-wrap td:nth-child(2) {
+  font-style: italic;
+  color: var(--vp-c-text-2);
+}
+.entity-table-wrap td:nth-child(3) {
+  white-space: nowrap;
+  font-size: 0.84rem;
+  color: var(--vp-c-brand-1);
 }

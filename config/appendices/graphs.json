@@ -1,0 +1,159 @@
+{
+  "title": "人物关系图谱",
+  "subtitle": "三幅专题矢量关系图（与全七卷合订本 TikZ 图谱同源生成）",
+  "legend": [
+    {"style": "blood", "label": "血缘 / 家族亲属"},
+    {"style": "marriage", "label": "婚姻 / 联姻"},
+    {"style": "love", "label": "爱情 / 情妇 / 情感牵绊"},
+    {"style": "social", "label": "挚友 / 沙龙 / 社交关联"},
+    {"style": "art", "label": "艺术 / 精神启示"}
+  ],
+  "diagrams": [
+    {
+      "id": "core_two_ways",
+      "title": "图一：全书核心脉络与“两条路”汇合图",
+      "caption": "以贡布雷童年“梅塞格利丝（斯万家）那边”与“盖尔芒特那边”为左右两翼，经由叙述者与巴尔贝克爱恋中轴，最终在卷七借圣卢与吉尔贝特之女——圣卢小姐——完成两路汇合。",
+      "width": 960,
+      "height": 630,
+      "zones": [
+        {"x": 16, "y": 20, "w": 296, "h": 484, "title": "左翼 · 梅塞格利丝 / 斯万家那边", "tone": "warm"},
+        {"x": 348, "y": 20, "w": 264, "h": 484, "title": "中轴 · 叙述者与巴尔贝克线", "tone": "neutral"},
+        {"x": 648, "y": 20, "w": 296, "h": 484, "title": "右翼 · 盖尔芒特那边", "tone": "cool"}
+      ],
+      "nodes": [
+        {"id": "swann", "x": 188, "y": 98, "w": 206, "h": 48, "title": "夏尔·斯万", "sub": "鉴赏家 · 叙述者精神前影", "kind": "swann"},
+        {"id": "odette", "x": 188, "y": 214, "w": 206, "h": 48, "title": "奥黛特·德·克雷西", "sub": "斯万夫人 → 福什维尔夫人", "kind": "swann"},
+        {"id": "gilberte", "x": 188, "y": 334, "w": 206, "h": 48, "title": "吉尔贝特·斯万", "sub": "福什维尔小姐 → 圣卢夫人", "kind": "swann"},
+        {"id": "vinteuil", "x": 188, "y": 460, "w": 206, "h": 48, "title": "凡特伊父女", "sub": "蒙舒凡 · 小乐句与七重奏", "kind": "art"},
+
+        {"id": "family", "x": 480, "y": 92, "w": 224, "h": 48, "title": "叙述者家族", "sub": "外祖母 · 母亲 · 莱奥妮姑妈 · 弗朗索瓦丝", "kind": "core"},
+        {"id": "narrator", "x": 480, "y": 212, "w": 214, "h": 52, "title": "叙述者（“我”）", "sub": "贡布雷 → 巴黎 → 巴尔贝克 → 威尼斯", "kind": "focal"},
+        {"id": "albertine", "x": 480, "y": 334, "w": 214, "h": 48, "title": "阿尔贝蒂娜·西蒙内", "sub": "巴尔贝克少女 · 同居与坠马亡", "kind": "core"},
+        {"id": "andree", "x": 480, "y": 460, "w": 214, "h": 44, "title": "安德蕾 ＆ 博纳唐夫人", "sub": "少女帮密友 / 姑母监护人", "kind": "minor"},
+
+        {"id": "duchess", "x": 796, "y": 98, "w": 216, "h": 48, "title": "盖尔芒特公爵夫妇", "sub": "巴赞 ＆ 奥丽娅娜（原洛姆亲王妃）", "kind": "guermantes"},
+        {"id": "charlus", "x": 796, "y": 214, "w": 216, "h": 48, "title": "夏吕斯男爵（帕拉梅德）", "sub": "公爵亲弟 · “所多玛”悲剧核心", "kind": "guermantes"},
+        {"id": "saintloup", "x": 796, "y": 334, "w": 216, "h": 48, "title": "罗贝尔·德·圣卢", "sub": "夏吕斯外甥 · 挚友 · 一战阵亡", "kind": "guermantes"},
+        {"id": "artists", "x": 796, "y": 460, "w": 216, "h": 48, "title": "埃尔斯蒂尔 ＆ 贝尔戈特", "sub": "绘画与文学精神导师", "kind": "art"},
+
+        {"id": "mlle_sl", "x": 480, "y": 588, "w": 310, "h": 48, "title": "圣卢小姐（Mlle de Saint-Loup）", "sub": "卷七登场 · “斯万家”与“盖尔芒特”两条路终成合流", "kind": "accent"}
+      ],
+      "edges": [
+        {"from": "swann", "to": "odette", "style": "marriage", "label": "斯万之恋·婚娶", "label_xy": [188, 156]},
+        {"from": "odette", "to": "gilberte", "style": "blood", "label": "母女", "label_xy": [188, 274]},
+        {"from": "swann", "to": "family", "style": "social", "label": "贡布雷世交", "label_xy": [330, 80]},
+        {"from": "family", "to": "narrator", "style": "blood", "label": "至亲", "label_xy": [480, 151]},
+        {"from": "gilberte", "to": "narrator", "style": "love", "label": "初恋", "waypoints": [[291, 322], [330, 224], [373, 224]], "label_xy": [330, 266]},
+        {"from": "narrator", "to": "albertine", "style": "love", "label": "热恋与囚禁", "label_xy": [480, 274]},
+        {"from": "albertine", "to": "andree", "style": "social", "label": "密友与猜疑", "label_xy": [480, 398]},
+        {"from": "duchess", "to": "charlus", "style": "blood", "label": "兄弟", "label_xy": [796, 156]},
+        {"from": "charlus", "to": "saintloup", "style": "blood", "label": "舅甥", "label_xy": [796, 274]},
+        {"from": "narrator", "to": "duchess", "style": "social", "label": "仰慕与幻灭", "waypoints": [[587, 198], [630, 110], [688, 110]], "label_xy": [632, 146]},
+        {"from": "narrator", "to": "saintloup", "style": "social", "label": "巴尔贝克挚友", "waypoints": [[587, 224], [630, 322], [688, 322]], "label_xy": [634, 274]},
+        {"from": "vinteuil", "to": "swann", "style": "art", "label": "小乐句", "waypoints": [[85, 460], [50, 460], [50, 98], [85, 98]], "label_xy": [50, 274]},
+        {"from": "artists", "to": "albertine", "style": "art", "label": "画室引荐", "waypoints": [[688, 456], [622, 456], [622, 344], [587, 344]], "label_xy": [622, 404]},
+        {"from": "gilberte", "to": "saintloup", "style": "marriage", "label": "卷六联姻（两路汇合）", "waypoints": [[291, 350], [326, 350], [326, 526], [666, 526], [666, 350], [688, 350]], "label_xy": [480, 526]},
+        {"from": "mlle_sl", "to": "mlle_sl", "style": "blood", "label": "生女", "waypoints": [[480, 526], [480, 564]], "label_xy": [508, 547]}
+      ]
+    },
+    {
+      "id": "guermantes_tree",
+      "title": "图二：盖尔芒特家族谱系与爵位演变图",
+      "caption": "理清盖尔芒特公爵支、亲王支与姑祖母、外甥间的亲缘与爵位归属，并标示卷七维尔迪兰夫人跃居新亲王妃、朱皮安外甥女赐号奥洛龙小姐等社交逆转。",
+      "width": 960,
+      "height": 640,
+      "zones": [
+        {"x": 16, "y": 16, "w": 928, "h": 110, "title": "长辈世代与显贵世交", "tone": "neutral"},
+        {"x": 16, "y": 156, "w": 640, "h": 468, "title": "盖尔芒特公爵支", "tone": "cool"},
+        {"x": 698, "y": 156, "w": 246, "h": 468, "title": "盖尔芒特亲王支与爵位易主", "tone": "warm"}
+      ],
+      "nodes": [
+        {"id": "villeparisis", "x": 198, "y": 82, "w": 244, "h": 48, "title": "维尔巴里西斯侯爵夫人", "sub": "公爵与夏吕斯之姑母 · 诺尔普瓦挚爱", "kind": "guermantes"},
+        {"id": "parme", "x": 506, "y": 82, "w": 208, "h": 48, "title": "帕尔马亲王妃", "sub": "欧洲王室 · 盖尔芒特世交", "kind": "minor"},
+        {"id": "courvoisier", "x": 798, "y": 82, "w": 218, "h": 48, "title": "库尔瓦西耶家族", "sub": "守旧姻亲旁支 · 与公爵支对立", "kind": "minor"},
+
+        {"id": "duc", "x": 120, "y": 244, "w": 174, "h": 50, "title": "盖尔芒特公爵（巴赞）", "sub": "原洛姆亲王 · 家族长兄", "kind": "guermantes"},
+        {"id": "duchess", "x": 344, "y": 244, "w": 174, "h": 50, "title": "盖尔芒特公爵夫人", "sub": "奥丽娅娜 · 原洛姆亲王妃", "kind": "focal"},
+        {"id": "charlus", "x": 552, "y": 244, "w": 174, "h": 50, "title": "夏吕斯男爵（帕拉梅德）", "sub": "巴赞亲弟 · 堂弟为亲王", "kind": "guermantes"},
+
+        {"id": "odette_late", "x": 120, "y": 382, "w": 174, "h": 48, "title": "福什维尔夫人（奥黛特）", "sub": "卷七成公爵晚年情妇", "kind": "swann"},
+        {"id": "marsantes", "x": 344, "y": 382, "w": 174, "h": 48, "title": "马桑特伯爵夫人", "sub": "公爵与夏吕斯之妹 · 圣卢母", "kind": "guermantes"},
+        {"id": "jupien_niece", "x": 552, "y": 382, "w": 174, "h": 48, "title": "奥洛龙小姐", "sub": "朱皮安外甥女 · 夏吕斯养女", "kind": "minor"},
+
+        {"id": "gilberte_g2", "x": 120, "y": 502, "w": 174, "h": 48, "title": "吉尔贝特（福什维尔小姐）", "sub": "斯万之女 · 嫁作圣卢夫人", "kind": "swann"},
+        {"id": "saintloup_g2", "x": 344, "y": 502, "w": 174, "h": 48, "title": "罗贝尔·德·圣卢", "sub": "马桑特之子 · 卷七阵亡", "kind": "guermantes"},
+        {"id": "cambremer_jr", "x": 552, "y": 502, "w": 174, "h": 48, "title": "莱奥诺尔·德·康布勒梅尔", "sub": "勒格朗丹外甥 · 少侯爵", "kind": "minor"},
+        {"id": "mlle_sl_g2", "x": 232, "y": 590, "w": 224, "h": 42, "title": "圣卢小姐", "sub": "圣卢与吉尔贝特之女（卷七）", "kind": "accent"},
+
+        {"id": "prince", "x": 802, "y": 244, "w": 184, "h": 50, "title": "盖尔芒特亲王（吉尔贝）", "sub": "公爵堂弟 · 战后破产", "kind": "guermantes"},
+        {"id": "old_princesse", "x": 802, "y": 382, "w": 184, "h": 48, "title": "旧盖尔芒特亲王妃", "sub": "巴伐利亚出身 · 暗恋夏吕斯 · 卒", "kind": "minor"},
+        {"id": "verdurin_new", "x": 802, "y": 512, "w": 184, "h": 54, "title": "新盖尔芒特亲王妃", "sub": "原维尔迪兰夫人 → 迪拉斯公爵夫人", "kind": "accent"}
+      ],
+      "edges": [
+        {"from": "villeparisis", "to": "duc", "style": "blood", "label": "姑侄", "waypoints": [[198, 106], [198, 192], [120, 192], [120, 219]], "label_xy": [198, 140]},
+        {"from": "duc", "to": "duchess", "style": "marriage", "label": "夫妻·表亲", "label_xy": [232, 206]},
+        {"from": "duc", "to": "charlus", "style": "blood", "label": "亲兄弟", "waypoints": [[120, 219], [120, 192], [552, 192], [552, 219]], "label_xy": [430, 180]},
+        {"from": "charlus", "to": "marsantes", "style": "blood", "label": "兄妹", "waypoints": [[500, 269], [500, 320], [344, 320], [344, 358]], "label_xy": [428, 310]},
+        {"from": "duc", "to": "odette_late", "style": "love", "label": "晚年情妇", "label_xy": [120, 313]},
+        {"from": "odette_late", "to": "gilberte_g2", "style": "blood", "label": "母女", "label_xy": [120, 442]},
+        {"from": "marsantes", "to": "saintloup_g2", "style": "blood", "label": "母子", "label_xy": [344, 442]},
+        {"from": "gilberte_g2", "to": "saintloup_g2", "style": "marriage", "label": "卷六联姻", "label_xy": [232, 488]},
+        {"from": "mlle_sl_g2", "to": "mlle_sl_g2", "style": "blood", "label": "生女", "waypoints": [[232, 502], [232, 569]], "label_xy": [260, 540]},
+        {"from": "charlus", "to": "jupien_niece", "style": "social", "label": "收为养女·赐号", "label_xy": [552, 313]},
+        {"from": "jupien_niece", "to": "cambremer_jr", "style": "marriage", "label": "卷七联姻", "label_xy": [552, 442]},
+        {"from": "charlus", "to": "prince", "style": "blood", "label": "堂兄弟", "label_xy": [674, 228]},
+        {"from": "prince", "to": "old_princesse", "style": "marriage", "label": "原配（卒）", "label_xy": [802, 313]},
+        {"from": "prince", "to": "verdurin_new", "style": "marriage", "label": "卷七续弦", "waypoints": [[894, 244], [928, 244], [928, 512], [894, 512]], "label_xy": [890, 446]}
+      ]
+    },
+    {
+      "id": "verdurin_salon_web",
+      "title": "图三：维尔迪兰“小圈子”、巴尔贝克与艺术社交网",
+      "caption": "展现维尔迪兰资产阶级沙龙由排斥斯万到瓦解夏吕斯的权力轨迹，以及它与巴尔贝克海滨世界、四大艺术灯塔之间的纵横牵连。",
+      "width": 960,
+      "height": 635,
+      "zones": [
+        {"x": 14, "y": 18, "w": 292, "h": 602, "title": "维尔迪兰“小圈子”（巴黎 → 拉斯佩利埃）", "tone": "warm"},
+        {"x": 374, "y": 18, "w": 212, "h": 602, "title": "爱恨交锋与“所多玛”暗线", "tone": "neutral"},
+        {"x": 664, "y": 18, "w": 282, "h": 602, "title": "艺术灯塔与巴尔贝克少女帮", "tone": "cool"}
+      ],
+      "nodes": [
+        {"id": "verdurin_f", "x": 160, "y": 100, "w": 236, "h": 50, "title": "维尔迪兰夫人（西多妮）", "sub": "“老板娘” → 终为新盖尔芒特亲王妃", "kind": "focal"},
+        {"id": "verdurin_m", "x": 160, "y": 216, "w": 216, "h": 46, "title": "维尔迪兰先生", "sub": "沙龙男主人 · 暗助旧友 · 战时卒", "kind": "swann"},
+        {"id": "cottard", "x": 88, "y": 342, "w": 134, "h": 48, "title": "科塔尔大夫夫妇", "sub": "名医 · 忠实信徒", "kind": "minor"},
+        {"id": "brichot", "x": 232, "y": 342, "w": 134, "h": 48, "title": "布里肖教授", "sub": "索邦学究 · 词源考据", "kind": "minor"},
+        {"id": "saniette", "x": 88, "y": 466, "w": 134, "h": 48, "title": "萨尼埃特", "sub": "腼腆学者 · 福什维尔内兄", "kind": "minor"},
+        {"id": "cambremer", "x": 232, "y": 466, "w": 134, "h": 48, "title": "康布勒梅尔一家", "sub": "拉斯佩利埃房东·姻亲", "kind": "minor"},
+        {"id": "sherbatoff_ski", "x": 160, "y": 574, "w": 252, "h": 42, "title": "谢尔巴托夫亲王妃 ＆ 斯基", "sub": "“模范信徒” / 波兰雕塑家", "kind": "minor"},
+
+        {"id": "odette_s", "x": 480, "y": 100, "w": 188, "h": 50, "title": "奥黛特 ＆ 夏尔·斯万", "sub": "昔日座上客 · 卷一遭排挤", "kind": "swann"},
+        {"id": "forcheville", "x": 480, "y": 216, "w": 188, "h": 46, "title": "福什维尔伯爵", "sub": "情敌新宠 · 卷六娶奥黛特", "kind": "swann"},
+        {"id": "morel", "x": 480, "y": 342, "w": 188, "h": 48, "title": "夏尔·莫雷尔（夏利）", "sub": "天才小提琴手 · 忘恩攀附", "kind": "accent"},
+        {"id": "charlus_s", "x": 480, "y": 460, "w": 188, "h": 48, "title": "夏吕斯男爵", "sub": "庇护莫雷尔 · 卷五遭逐", "kind": "guermantes"},
+        {"id": "jupien", "x": 480, "y": 574, "w": 188, "h": 42, "title": "朱皮安", "sub": "背心裁缝 · 旅店掌柜 · 忠心看护", "kind": "minor"},
+
+        {"id": "elstir_s", "x": 782, "y": 100, "w": 216, "h": 50, "title": "埃尔斯蒂尔（昔日“比施”）", "sub": "出走“小圈子” · 巴尔贝克大画家", "kind": "art"},
+        {"id": "vinteuil_s", "x": 782, "y": 216, "w": 216, "h": 48, "title": "凡特伊 ＆ 小姐女友", "sub": "《奏鸣曲》小乐句 / 整理《七重奏》", "kind": "art"},
+        {"id": "girls", "x": 782, "y": 342, "w": 216, "h": 48, "title": "巴尔贝克“花季少女”", "sub": "阿尔贝蒂娜·安德蕾·吉赛尔·罗丝蒙德", "kind": "core"},
+        {"id": "bergotte_berma", "x": 782, "y": 460, "w": 216, "h": 48, "title": "贝尔戈特 ＆ 贝尔玛", "sub": "文坛泰斗（卷五卒）/ 悲剧名伶（卷七衰）", "kind": "art"},
+        {"id": "rachel", "x": 782, "y": 574, "w": 216, "h": 42, "title": "拉谢尔", "sub": "圣卢旧情人 · 卷七称霸舞台", "kind": "minor"}
+      ],
+      "edges": [
+        {"from": "verdurin_f", "to": "verdurin_m", "style": "marriage", "label": "夫妻", "label_xy": [160, 158]},
+        {"from": "verdurin_m", "to": "cottard", "style": "social", "label": "常客", "waypoints": [[132, 239], [132, 282], [88, 282], [88, 318]], "label_xy": [88, 274]},
+        {"from": "verdurin_m", "to": "brichot", "style": "social", "label": "常客", "waypoints": [[188, 239], [188, 282], [232, 282], [232, 318]], "label_xy": [232, 274]},
+        {"from": "cottard", "to": "saniette", "style": "social", "label": "同圈", "label_xy": [88, 404]},
+        {"from": "brichot", "to": "cambremer", "style": "social", "label": "诺曼底宴饮", "label_xy": [232, 404]},
+        {"from": "verdurin_f", "to": "odette_s", "style": "social", "label": "排挤斯万", "label_xy": [340, 86]},
+        {"from": "odette_s", "to": "forcheville", "style": "marriage", "label": "外遇→改嫁", "label_xy": [480, 158]},
+        {"from": "verdurin_f", "to": "morel", "style": "social", "label": "挑拨决裂", "waypoints": [[278, 118], [340, 118], [340, 342], [386, 342]], "label_xy": [340, 278]},
+        {"from": "morel", "to": "charlus_s", "style": "love", "label": "庇护与背叛", "label_xy": [480, 401]},
+        {"from": "charlus_s", "to": "jupien", "style": "social", "label": "同谋与照护", "label_xy": [480, 518]},
+        {"from": "odette_s", "to": "elstir_s", "style": "art", "label": "绘其肖像", "label_xy": [624, 86]},
+        {"from": "morel", "to": "vinteuil_s", "style": "art", "label": "首演七重奏", "waypoints": [[574, 330], [624, 330], [624, 224], [674, 224]], "label_xy": [624, 278]},
+        {"from": "elstir_s", "to": "girls", "style": "social", "label": "画室引荐", "waypoints": [[890, 100], [924, 100], [924, 342], [890, 342]], "label_xy": [914, 278]},
+        {"from": "bergotte_berma", "to": "rachel", "style": "art", "label": "舞台更替", "label_xy": [782, 518]}
+      ]
+    }
+  ]
+}

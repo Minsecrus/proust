@@ -4,7 +4,7 @@ Export translated Proust volumes from single-source-of-truth JSON chunks
 into a complete VitePress literary reading site under publish/site/.
 
 Fixes CommonMark CJK punctuation emphasis bugs by converting *...* to <em>...</em>,
-renders verse blocks and scene breaks cleanly, and generates live 7-volume progress.
+renders verse blocks and scene breaks cleanly, and generates the 7-volume reading site.
 
 Usage:
   python scripts/export_vitepress.py
@@ -16,13 +16,16 @@ import argparse
 import html
 import json
 import re
+import shutil
 import sys
-from datetime import date
 from pathlib import Path
 from typing import Any
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import render_appendices as ra  # noqa: E402
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = PROJECT_ROOT / "corpus" / "manifest.json"
@@ -121,12 +124,6 @@ CUSTOM_CSS = """/* Literary book-reading typography for À la recherche du temps
   color: var(--vp-c-brand-1);
   margin-top: 0.45rem;
   letter-spacing: 0.1em;
-}
-
-.novel-header .novel-meta {
-  font-size: 0.82rem;
-  color: var(--vp-c-text-2);
-  margin-top: 0.7rem;
 }
 
 .novel-body p {
@@ -232,15 +229,11 @@ def render_unit_page(
     vol_num: int,
     path_titles: list[str],
     paras: list[dict[str, Any]],
-    done: int,
-    total: int,
 ) -> str:
     vol_label = path_titles[0]
     main_title = " · ".join(path_titles[1:]) if len(path_titles) > 1 else vol_label
     heading_main = path_titles[1] if len(path_titles) > 1 else vol_label
     heading_sub = " · ".join(path_titles[2:]) if len(path_titles) > 2 else ""
-    char_count = sum(len(p["text"]) for p in paras)
-    status_note = f"全章完稿 · {char_count:,} 字" if done == total else f"连载更新中（{done}/{total} 块 · {char_count:,} 字）"
 
     out: list[str] = [
         "---",
@@ -256,7 +249,6 @@ def render_unit_page(
         out.append(f'  <div class="novel-sub">{html.escape(heading_sub)}</div>')
     out.extend(
         [
-            f'  <div class="novel-meta">{html.escape(status_note)}</div>',
             "</div>",
             "",
             '<div class="novel-body">',
@@ -301,19 +293,21 @@ def export_site(include_partial: bool = False) -> None:
 
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     (DOCS_DIR / ".vitepress" / "theme").mkdir(parents=True, exist_ok=True)
+    # Clear stale VitePress build cache so newly added/removed pages never hit manifest mismatch
+    shutil.rmtree(DOCS_DIR / ".vitepress" / "cache", ignore_errors=True)
 
     # Write package.json & theme files
     (SITE_DIR / "package.json").write_text(
         json.dumps(PACKAGE_JSON, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     (DOCS_DIR / ".vitepress" / "theme" / "index.ts").write_text(THEME_INDEX_TS, encoding="utf-8")
-    (DOCS_DIR / ".vitepress" / "theme" / "custom.css").write_text(CUSTOM_CSS, encoding="utf-8")
+    (DOCS_DIR / ".vitepress" / "theme" / "custom.css").write_text(
+        CUSTOM_CSS + "\n" + ra.APPENDIX_CSS.lstrip(), encoding="utf-8"
+    )
 
     # Collect per-volume units & write markdown pages
     sidebar: list[dict[str, Any]] = []
-    vol_progress_rows: list[str] = []
-    total_done_chunks = 0
-    total_all_chunks = 0
+    vol_rows: list[str] = []
     total_published_chars = 0
     published_units = 0
     first_link = "/about"
@@ -321,19 +315,12 @@ def export_site(include_partial: bool = False) -> None:
     for v in range(1, 8):
         v_units = [u for u in manifest["units"] if u["vol_num"] == v]
         meta = VOL_META[v]
-        v_done = 0
-        v_total = 0
-        v_chars = 0
         v_items: list[dict[str, str]] = []
         v_dir = DOCS_DIR / f"vol{v:02d}"
 
         for u in v_units:
             uid = u["unit_id"]
             paras, done, total = load_unit_data(u)
-            v_done += done
-            v_total += total
-            total_done_chunks += done
-            total_all_chunks += total
             if done == 0:
                 continue
             if done < total and not include_partial:
@@ -345,30 +332,20 @@ def export_site(include_partial: bool = False) -> None:
                 label += f"（{done}/{total}）"
 
             v_dir.mkdir(parents=True, exist_ok=True)
-            md_content = render_unit_page(uid, v, path_titles, paras, done, total)
+            md_content = render_unit_page(uid, v, path_titles, paras)
             (v_dir / f"{uid}.md").write_text(md_content, encoding="utf-8")
 
             link = f"/vol{v:02d}/{uid}"
             if first_link == "/about":
                 first_link = link
             v_items.append({"text": label, "link": link})
-            ch_chars = sum(len(p["text"]) for p in paras)
-            v_chars += ch_chars
-            total_published_chars += ch_chars
+            total_published_chars += sum(len(p["text"]) for p in paras)
             published_units += 1
-
-        pct = 100.0 * v_done / max(1, v_total)
-        if v_done == v_total:
-            status_badge = "已完稿"
-        elif v_done > 0:
-            status_badge = "翻译中"
-        else:
-            status_badge = "待译"
 
         vol_link = f"[{meta['zh_num']} · {meta['zh_title']}]({v_items[0]['link']})" if v_items else f"{meta['zh_num']} · {meta['zh_title']}"
         pdf_file = DOCS_DIR / "public" / "pdfs" / f"vol{v:02d}.pdf"
         pdf_col = f'<a href="./pdfs/vol{v:02d}.pdf" target="_blank" rel="noopener">下载</a>' if pdf_file.exists() else "—"
-        vol_progress_rows.append(f"| {vol_link} | *{meta['fr_title']}* | {status_badge} | {pdf_col} |")
+        vol_rows.append(f"| {vol_link} | *{meta['fr_title']}* | {pdf_col} |")
 
         if v_items:
             sidebar.append(
@@ -379,12 +356,22 @@ def export_site(include_partial: bool = False) -> None:
                 }
             )
 
+    # Render literary appendices (characters, graphs, entities, timeline)
+    appendix_items = ra.render_vitepress_appendices(DOCS_DIR)
+    if appendix_items:
+        sidebar.append(
+            {
+                "text": "全书附录",
+                "collapsed": False,
+                "items": appendix_items,
+            }
+        )
+
     # Write VitePress config.mts
-    nav = [
-        {"text": "首页", "link": "/"},
-        {"text": "第一卷 · 在斯万家那边", "link": first_link},
-        {"text": "关于译本", "link": "/about"},
-    ]
+    nav: list[dict[str, str]] = []
+    if appendix_items:
+        nav.append({"text": "全书附录", "link": appendix_items[0]["link"]})
+    nav.append({"text": "关于", "link": "/about"})
     config_ts = f"""import {{ defineConfig }} from 'vitepress'
 
 export default defineConfig({{
@@ -438,6 +425,11 @@ export default defineConfig({{
         if omnibus_pdf.exists()
         else ""
     )
+    appendix_index_line = ""
+    if appendix_items:
+        app_links = " · ".join(f"[{it['text'].split(' · ', 1)[-1]}]({it['link']})" for it in appendix_items)
+        appendix_index_line = f"\n**全书附录**：{app_links}\n"
+
     index_md = f"""---
 layout: home
 
@@ -451,15 +443,15 @@ hero:
       link: {first_link}{omnibus_action}
 ---
 
-| 卷次 | 法文原名 | 状态 | PDF |
-| :--- | :--- | :--- | :--- |
-{chr(10).join(vol_progress_rows)}
-"""
+| 卷次 | 法文原名 | PDF |
+| :--- | :--- | :--- |
+{chr(10).join(vol_rows)}
+{appendix_index_line}"""
     (DOCS_DIR / "index.md").write_text(index_md, encoding="utf-8")
 
     # Write docs/about.md
     about_md = """---
-title: 关于译本
+title: 关于本译本
 ---
 
 # 关于本译本

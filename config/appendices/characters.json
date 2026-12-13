@@ -1,0 +1,834 @@
+{
+  "title": "主要人物志与称谓演变表",
+  "subtitle": "虚构人物圈层谱系、爵位姓氏更迭与全书归宿",
+  "spoiler_note": "本附录涵盖《追忆似水年华》全七卷人物脉络与终卷结局；初次阅读者可按需检索，以免提前知晓人物婚姻与命运转折。",
+  "title_evolutions": [
+    {
+      "early": "洛姆亲王妃（奥丽娅娜）",
+      "later": "盖尔芒特公爵夫人",
+      "fr": "princesse des Laumes → duchesse de Guermantes (Oriane)",
+      "note": "卷一《斯万之恋》出场时丈夫尚未袭爵，故称洛姆亲王妃；卷三起丈夫袭承公爵爵位，遂称盖尔芒特公爵夫人。"
+    },
+    {
+      "early": "洛姆亲王（巴赞）",
+      "later": "盖尔芒特公爵",
+      "fr": "prince des Laumes (Basin) → duc de Guermantes",
+      "note": "奥丽娅娜之夫、夏吕斯男爵之兄；袭爵后为盖尔芒特家族公爵支家长。"
+    },
+    {
+      "early": "维尔迪兰夫人（“老板娘”西多妮）",
+      "later": "迪拉斯公爵夫人 → 盖尔芒特亲王妃（新）",
+      "fr": "Mme Verdurin → duchesse de Duras → princesse de Guermantes",
+      "note": "全书最剧烈的社交逆转：维尔迪兰先生战时去世后，她先嫁老迪拉斯公爵，两年后再嫁破产的盖尔芒特亲王，卷七成为新一任盖尔芒特亲王妃。"
+    },
+    {
+      "early": "盖尔芒特-巴伐利亚亲王妃（玛丽-吉尔贝 / 玛丽-埃德维希）",
+      "later": "旧盖尔芒特亲王妃（已故）",
+      "fr": "princesse de Guermantes-Bavière (Marie-Gilbert / Marie-Hedwige)",
+      "note": "盖尔芒特亲王原配，暗恋夏吕斯男爵；卷七前去世，其名号由维尔迪兰夫人续娶继承。"
+    },
+    {
+      "early": "粉衣女郎 / 萨克里邦小姐 / 奥黛特·德·克雷西",
+      "later": "斯万夫人 → 福什维尔夫人",
+      "fr": "dame en rose / Miss Sacripant / Odette de Crécy → Mme Swann → Mme de Forcheville",
+      "note": "早年交际花，曾为埃尔斯蒂尔模特；先嫁夏尔·斯万，斯万卒后改嫁福什维尔伯爵，卷七晚年成盖尔芒特公爵情妇。"
+    },
+    {
+      "early": "吉尔贝特·斯万（斯万小姐）",
+      "later": "福什维尔小姐 → 圣卢侯爵夫人（圣卢夫人）",
+      "fr": "Gilberte Swann → Mlle de Forcheville → marquise de Saint-Loup",
+      "note": "斯万与奥黛特之女；继父福什维尔收养后改随其姓（卷六），旋即嫁与罗贝尔·德·圣卢，由此步入盖尔芒特家族。"
+    },
+    {
+      "early": "夏吕斯男爵（帕拉梅德）",
+      "later": "夏吕斯先生 / 梅梅（家族昵称）",
+      "fr": "baron de Charlus / Palamède de Guermantes / Mémé",
+      "note": "盖尔芒特公爵亲弟、圣卢亲舅舅；原文按语境分别作 baron de Charlus（男爵）或 M. de Charlus（先生），皆指同一人。"
+    },
+    {
+      "early": "比施先生 / 蒂什先生",
+      "later": "埃尔斯蒂尔",
+      "fr": "M. Biche / Monsieur Tiche → Elstir",
+      "note": "卷一维尔迪兰沙龙里爱开粗俗玩笑的青年画家“比施”，即卷二起叙述者在巴尔贝克结识的隐世大师埃尔斯蒂尔。"
+    },
+    {
+      "early": "阿尔贝·布洛克",
+      "later": "雅克·杜·罗齐耶",
+      "fr": "Albert Bloch → Jacques du Rozier",
+      "note": "叙述者年少同窗；卷七已成颇有声望的剧作家与文人，改用英式贵族气笔名“雅克·杜·罗齐耶”出入亲王妃沙龙。"
+    },
+    {
+      "early": "朱皮安的外甥女",
+      "later": "奥洛龙小姐 → 莱奥诺尔·德·康布勒梅尔夫人",
+      "fr": "la nièce de Jupien → Mlle d'Oléron → Mme Léonor de Cambremer",
+      "note": "背心裁缝朱皮安的外甥女；夏吕斯男爵感念朱皮安，收其为养女并赐家族旧号“奥洛龙小姐”，卷七嫁与康布勒梅尔少侯爵，不久病逝。"
+    },
+    {
+      "early": "勒格朗丹的妹妹",
+      "later": "康布勒梅尔夫人（康布勒梅尔-勒格朗丹夫人）",
+      "fr": "Mlle Legrandin → Mme de Cambremer / Mme de Cambremer-Legrandin",
+      "note": "贡布雷势利工程师勒格朗丹之妹，嫁入诺曼底康布勒梅尔侯爵家；全书须与婆婆“康布勒梅尔侯爵太夫人”区分。"
+    },
+    {
+      "early": "“拉谢尔，当主……”",
+      "later": "拉谢尔（名演员）",
+      "fr": "« Rachel quand du Seigneur » → Rachel",
+      "note": "叙述者昔日在妓院以歌剧唱词戏称的犹太女子，竟成圣卢痴恋的情妇，卷七更跻身名演员之列、取代病危的贝尔玛。"
+    },
+    {
+      "early": "斯泰尔马里亚小姐（阿莉克丝）",
+      "later": "斯泰尔马里亚夫人",
+      "fr": "Mlle de Stermaria → Mme de Stermaria",
+      "note": "布列塔尼没落贵族之女，叙述者在巴尔贝克倾慕的少女；婚后仅三个月便离异，卷三赴约爽约成为叙述者一段未遂情缘。"
+    },
+    {
+      "early": "夏利（莫雷尔）",
+      "later": "夏尔·莫雷尔",
+      "fr": "Charlie → Charles Morel",
+      "note": "叔外祖父旧仆之子，天才小提琴手；夏吕斯与维尔迪兰圈子昵称其“夏利”，先后受夏吕斯与圣卢供养，战后竟成体面名流。"
+    },
+    {
+      "early": "圣卢与吉尔贝特之女",
+      "later": "圣卢小姐",
+      "fr": "Mlle de Saint-Loup",
+      "note": "卷七亲王妃午后聚会压轴登场的十六岁少女，兼具斯万与盖尔芒特两家血脉，象征童年“梅塞格利丝”与“盖尔芒特”两条散步之路的汇合。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "narrator_combray",
+      "title": "一、叙述者家族与贡布雷乡邻",
+      "members": [
+        {
+          "id": "narrator",
+          "zh": "叙述者（“我”）",
+          "fr": "le Narrateur (« Marcel »)",
+          "aliases": ["马塞尔（卷五偶一闪现的假借之名）"],
+          "fr_terms": [],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "全书第一人称讲述者。体弱敏感、自幼立志写作却长期沉溺于爱情、嫉妒与社交幻象；历经外祖母病逝、阿尔贝蒂娜出走身亡与一战沧桑后，在卷七盖尔芒特亲王妃家的午后聚会中由一连串不由自主的记忆顿悟文学天职，决意以一部大书重寻逝去的时间。"
+        },
+        {
+          "id": "grandmother",
+          "zh": "外祖母（巴蒂尔德）",
+          "fr": "la grand-mère (Bathilde / Mme Amédée)",
+          "aliases": ["巴蒂尔德", "阿梅代夫人"],
+          "fr_terms": ["Bathilde", "Mme Amédée"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "叙述者生命中最深沉纯粹的爱之源泉。性情清雅、酷爱自然与塞维涅夫人书简，痛恨矫饰与庸俗；卷二伴外孙赴巴尔贝克，卷三中风病逝，卷四在“心灵的间歇”中以迟到的剧痛再度活在叙述者记忆深处。"
+        },
+        {
+          "id": "mother",
+          "zh": "母亲",
+          "fr": "la mère (Maman)",
+          "aliases": ["妈妈"],
+          "fr_terms": [],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "温柔克制、严守家教，贡布雷“晚安吻”一幕的核心人物；外祖母逝后，她在神态、语调与嗜读塞维涅夫人书信上日益肖似母亲，卷六携叙述者同游威尼斯。"
+        },
+        {
+          "id": "father",
+          "zh": "父亲",
+          "fr": "le père",
+          "aliases": [],
+          "fr_terms": [],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "外交部高级官员，与诺尔普瓦侯爵交好。平日重视气象晴雨与体面规矩，但偶尔表现出出人意料的宽容（如晚安吻之夜准许母亲陪伴儿子）。"
+        },
+        {
+          "id": "tante_leonie",
+          "zh": "莱奥妮姑妈",
+          "fr": "tante Léonie",
+          "aliases": ["奥克塔夫夫人"],
+          "fr_terms": ["tante Léonie", "Léonie"],
+          "vols": [1, 2, 3, 5, 6, 7],
+          "bio": "贡布雷老宅女主人，姑祖母之女。守寡后常年卧病闭居，凭窗口窥察小城日常琐事，常以浸过椴花茶的玛德莱娜小蛋糕分予少年叙述者；其遗宅与遗产后由叙述者家承继，晚年叙述者的病榻习性与她隐隐叠合。"
+        },
+        {
+          "id": "grand_tante",
+          "zh": "姑祖母",
+          "fr": "la grand-tante",
+          "aliases": ["莱奥妮姑妈之母"],
+          "fr_terms": ["grand'tante"],
+          "vols": [1, 2, 3, 5, 7],
+          "bio": "叙述者外祖父的姐妹、莱奥妮姑妈之母，热心打探斯万社交行踪却总以为斯万不过寻常邻里；爱拿烈酒逗弄外祖母，后由母亲照料至终。"
+        },
+        {
+          "id": "grand_oncle",
+          "zh": "叔外祖父（阿道夫）",
+          "fr": "l'oncle Adolphe (le grand-oncle)",
+          "aliases": ["阿道夫叔公"],
+          "fr_terms": ["Adolphe", "grand-oncle"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "退伍军人，喜结交女演员与交际花。少年叙述者曾在巴黎寓所撞见其座上客“粉衣女郎”（即奥黛特），因不慎告知父母导致叔外祖父与全家绝交；其旧日贴身男仆之子正是日后的小提琴手莫雷尔。"
+        },
+        {
+          "id": "francoise",
+          "zh": "弗朗索瓦丝",
+          "fr": "Françoise",
+          "aliases": [],
+          "fr_terms": ["Françoise"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "原侍奉莱奥妮姑妈，后追随叙述者家定居巴黎直至卷七。厨艺精湛如艺术大师，恪守古老乡土礼法与严苛等级观，嘴上刻薄而对主家赤诚；全书唯一以缝补衣裳的本能理解叙述者“纸卷”手稿工作的老仆。"
+        },
+        {
+          "id": "legrandin",
+          "zh": "勒格朗丹",
+          "fr": "Legrandin",
+          "aliases": ["勒格朗丹先生"],
+          "fr_terms": ["Legrandin"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "贡布雷籍工程师兼业余文人。口头上猛烈抨击贵族势利，骨子里却极度渴慕上流社会，见到本地贵族便装作不认得叙述者一家；其妹嫁作康布勒梅尔侯爵夫人。卷七老去后神色灰败，面容竟酷似外甥莱奥诺尔。"
+        },
+        {
+          "id": "sazerat",
+          "zh": "萨泽拉夫人",
+          "fr": "Mme Sazerat",
+          "aliases": [],
+          "fr_terms": ["Sazerat", "Mme Sazerat"],
+          "vols": [1, 3, 5, 6, 7],
+          "bio": "贡布雷老派中产妇人，因父亲迷恋某位贵族女子而家道中落，却在卷六威尼斯旅行中淡然指认那位早已年迈的维尔巴里西斯侯爵夫人。"
+        },
+        {
+          "id": "eulalie",
+          "zh": "欧拉莉",
+          "fr": "Eulalie",
+          "aliases": [],
+          "fr_terms": ["Eulalie"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "微跛的退休女仆，每逢星期日探望莱奥妮姑妈以博取赏金，成为弗朗索瓦丝嫉恨与较劲的死敌。"
+        },
+        {
+          "id": "percepied",
+          "zh": "佩尔斯皮埃医生",
+          "fr": "le docteur Percepied",
+          "aliases": [],
+          "fr_terms": ["Percepied"],
+          "vols": [1, 4, 5, 7],
+          "bio": "贡布雷乡医，言语粗豪。卷一邀少年叙述者同乘马车，促成了“马丁维尔的钟楼”那段最早的文学试笔。"
+        },
+        {
+          "id": "theodore",
+          "zh": "戴奥多尔",
+          "fr": "Théodore",
+          "aliases": [],
+          "fr_terms": ["Théodore"],
+          "vols": [1, 3, 5, 6, 7],
+          "bio": "贡布雷卡缪杂货店跑腿伙计，容貌宛如圣伊莱尔教堂门楣上的天使雕像，后南迁并致信赞赏叙述者在《费加罗报》发表的文章。"
+        },
+        {
+          "id": "bloch",
+          "zh": "阿尔贝·布洛克",
+          "fr": "Albert Bloch",
+          "aliases": ["雅克·杜·罗齐耶"],
+          "fr_terms": ["Bloch", "Jacques du Rozier"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "叙述者少年同窗，出身犹太中产家庭，爱卖弄荷马史诗腔调，最早向叙述者引介作家贝尔戈特。德雷福斯事件中立场激进；卷七已成知名作家，改用化名“雅克·杜·罗齐耶”跻身巴黎名流沙龙。"
+        },
+        {
+          "id": "nissim_bernard",
+          "zh": "尼西姆·贝尔纳",
+          "fr": "Nissim Bernard",
+          "aliases": [],
+          "fr_terms": ["Nissim Bernard"],
+          "vols": [2, 3, 4, 5, 7],
+          "bio": "布洛克的富商舅舅，好虚荣吹嘘，却屡在巴尔贝克海滨大酒店闹出与年轻男侍者的桃色窘事。"
+        }
+      ]
+    },
+    {
+      "id": "swann_way",
+      "title": "二、斯万家与“斯万家那边”",
+      "members": [
+        {
+          "id": "swann",
+          "zh": "夏尔·斯万",
+          "fr": "Charles Swann",
+          "aliases": ["斯万先生"],
+          "fr_terms": ["Swann", "Charles Swann", "M. Swann"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "犹太裔证券经纪人之子、卓越艺术鉴赏家、赛马俱乐部会员及盖尔芒特公爵夫人挚友。卷一《斯万之恋》中因迷恋庸俗的交际花奥黛特而饱尝嫉妒煎熬，婚后逐渐退出旧日显贵圈层，研究维米尔的著作终身未竟；德雷福斯事件中回归犹太身份立场，卷三末向公爵夫妇道出绝症，卷四后病逝。其一生是叙述者爱情迷误与艺术未竟的前车之鉴。"
+        },
+        {
+          "id": "odette",
+          "zh": "奥黛特·德·克雷西",
+          "fr": "Odette de Crécy",
+          "aliases": ["粉衣女郎", "萨克里邦小姐", "斯万夫人", "福什维尔夫人"],
+          "fr_terms": ["Odette", "Odette de Crécy", "Mme Swann", "Mme de Forcheville", "Mme de Crécy"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "容貌肖似波提切利壁画《叶忒罗之女》的半上流社会女子，早年周旋于众多情人间，因嫁与斯万而渐次经营出风雅沙龙；斯万去世后改嫁福什维尔伯爵，凭借女儿联姻步步攀升。卷七年迈却容颜不衰如“消毒过的玫瑰”，成为盖尔芒特老公爵的专属情妇。"
+        },
+        {
+          "id": "gilberte",
+          "zh": "吉尔贝特·斯万",
+          "fr": "Gilberte Swann",
+          "aliases": ["斯万小姐", "福什维尔小姐", "圣卢侯爵夫人"],
+          "fr_terms": ["Gilberte", "Mlle Swann", "Mlle de Forcheville", "Mme de Saint-Loup"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "斯万与奥黛特之女，叙述者在贡布雷山楂篱前惊鸿一瞥、在香榭丽舍林荫道痴恋的初恋少女。继父福什维尔收养后易姓，卷六携巨额嫁妆嫁与罗贝尔·德·圣卢；婚后遭丈夫冷落却竭力维系坦松维尔庄园。卷七体态渐似其母，携女儿圣卢小姐亮相亲王妃聚会。"
+        },
+        {
+          "id": "forcheville",
+          "zh": "福什维尔伯爵",
+          "fr": "comte de Forcheville",
+          "aliases": ["福什维尔先生"],
+          "fr_terms": ["Forcheville", "M. de Forcheville"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "粗俗势利的贵族，萨尼埃特的妹夫。卷一借维尔迪兰夫人之力取代斯万成为奥黛特情人；斯万去世后娶奥黛特为妻，并收养吉尔贝特令其冠以福什维尔之姓。"
+        },
+        {
+          "id": "crecy",
+          "zh": "皮埃尔·德·克雷西伯爵",
+          "fr": "comte Pierre de Crécy",
+          "aliases": ["克雷西先生"],
+          "fr_terms": ["M. de Crécy", "comte de Crécy"],
+          "vols": [4, 6],
+          "bio": "破落贵族，奥黛特的离异前夫；在巴尔贝克靠奥黛特私下接济度日，谈吐温雅而精于美食鉴赏。"
+        }
+      ]
+    },
+    {
+      "id": "guermantes_faubourg",
+      "title": "三、盖尔芒特家族与圣日耳曼区旧贵族",
+      "members": [
+        {
+          "id": "duchess_guermantes",
+          "zh": "盖尔芒特公爵夫人（奥丽娅娜）",
+          "fr": "duchesse de Guermantes (Oriane)",
+          "aliases": ["洛姆亲王妃", "盖尔芒特夫人"],
+          "fr_terms": ["duchesse de Guermantes", "Mme de Guermantes", "Oriane", "princesse des Laumes"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "圣日耳曼区最耀眼的女主人，出身盖尔芒特同族，嫁与表兄巴赞。以所谓“盖尔芒特家的机智”闻名巴黎，曾是叙述者少年时代如彩绘玻璃般神圣的偶像；近距离结识后却暴露出冷漠、浅薄与对斯万临终病讯的敷衍（经典的“红鞋”一幕）。卷七因结交文人演员而在贵族圈中声望滑落。"
+        },
+        {
+          "id": "duc_guermantes",
+          "zh": "盖尔芒特公爵（巴赞）",
+          "fr": "duc de Guermantes (Basin)",
+          "aliases": ["洛姆亲王", "盖尔芒特先生"],
+          "fr_terms": ["duc de Guermantes", "M. de Guermantes", "Basin"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "奥丽娅娜之夫，体格魁梧、骄矜暴躁而风流成性，常年在外豢养情妇（如叙尔吉侯爵夫人等）却仍要维持路易十四式贵族礼仪。卷七年迈痛风，长年依附奥黛特（福什维尔夫人），沦为“风暴中的岩石”般的残骸。"
+        },
+        {
+          "id": "charlus",
+          "zh": "夏吕斯男爵（帕拉梅德）",
+          "fr": "baron de Charlus (Palamède de Guermantes)",
+          "aliases": ["夏吕斯先生", "梅梅"],
+          "fr_terms": ["Charlus", "M. de Charlus", "baron de Charlus", "Palamède"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "全书最雄奇悲剧的人物之一。盖尔芒特公爵之弟、圣卢之舅，博学多才、傲睨王侯而又暗藏同性欲望（“所多玛”的化身）。卷四起由背心裁缝朱皮安牵线，倾心庇护忘恩负义的小提琴手莫雷尔，卷五在维尔迪兰沙龙遭当众羞辱驱逐；一战期间因亲德言论众叛亲离，沦落朱皮安旅店寻求鞭笞，卷七中风衰朽如落魄李尔王，由朱皮安搀扶出行。"
+        },
+        {
+          "id": "prince_guermantes",
+          "zh": "盖尔芒特亲王（吉尔贝）",
+          "fr": "prince de Guermantes (Gilbert)",
+          "aliases": ["吉尔贝"],
+          "fr_terms": ["prince de Guermantes", "Gilbert"],
+          "vols": [1, 3, 4, 5, 6, 7],
+          "bio": "公爵的堂弟，比公爵更为刻板守旧。德雷福斯事件中起初顽固反犹，后因深查案情暗自转而相信德雷福斯无辜；一战后因在德国及奥地利投资破产，续娶富孀维尔迪兰夫人（原迪拉斯公爵夫人）。"
+        },
+        {
+          "id": "old_princesse_guermantes",
+          "zh": "盖尔芒特亲王妃（旧：巴伐利亚的玛丽-埃德维希）",
+          "fr": "princesse de Guermantes-Bavière (Marie-Gilbert / Marie-Hedwige)",
+          "aliases": ["海德维希亲王妃"],
+          "fr_terms": ["princesse de Guermantes", "princesse Hedwige", "Marie-Hedwige"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "盖尔芒特亲王原配，出身巴伐利亚王室，美貌庄重，暗恋夏吕斯男爵而终身压抑；曾秘密支持德雷福斯重审。逝世后其“盖尔芒特亲王妃”名位由维尔迪兰夫人承袭。"
+        },
+        {
+          "id": "saint_loup",
+          "zh": "罗贝尔·德·圣卢",
+          "fr": "Robert de Saint-Loup-en-Bray",
+          "aliases": ["圣卢侯爵", "罗贝尔"],
+          "fr_terms": ["Saint-Loup", "Robert de Saint-Loup", "Robert"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "马桑特伯爵夫人之子、夏吕斯男爵外甥，叙述者在巴尔贝克与栋西埃尔结识的至交。英俊敏锐、一度倾慕进步思想，早年痴恋女演员拉谢尔；卷六为家财迎娶吉尔贝特并生下圣卢小姐，同时显露出随舅父遗传的同性倾向（迷恋莫雷尔）。卷七主动请缨赴一战前线，为掩护部下英勇阵亡。"
+        },
+        {
+          "id": "mlle_saint_loup",
+          "zh": "圣卢小姐",
+          "fr": "Mlle de Saint-Loup",
+          "aliases": [],
+          "fr_terms": ["Mlle de Saint-Loup"],
+          "vols": [7],
+          "bio": "罗贝尔·德·圣卢与吉尔贝特之女。卷七终章压轴亮相，一身聚合斯万家与盖尔芒特家血脉，令叙述者恍然看见童年贡布雷两条遥不可及的散步之路在时间中终成合流。"
+        },
+        {
+          "id": "villeparisis",
+          "zh": "维尔巴里西斯侯爵夫人",
+          "fr": "marquise de Villeparisis",
+          "aliases": ["马德莱娜"],
+          "fr_terms": ["Villeparisis", "Mme de Villeparisis", "marquise de Villeparisis"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "外祖母的修道院同窗、盖尔芒特公爵与夏吕斯之姑母。早年因情史与文艺癖在旧贵族圈失势，晚年专心绘画与撰写回忆录，与旧情人诺尔普瓦侯爵相守至威尼斯。她是把叙述者引介给圣卢与盖尔芒特圈的关键桥梁。"
+        },
+        {
+          "id": "marsantes",
+          "zh": "马桑特伯爵夫人（玛丽-艾纳尔）",
+          "fr": "comtesse de Marsantes (Marie-Aynard)",
+          "aliases": ["艾纳尔夫人"],
+          "fr_terms": ["Marsantes", "Mme de Marsantes"],
+          "vols": [2, 3, 4, 6, 7],
+          "bio": "盖尔芒特公爵与夏吕斯之妹，艾纳尔·德·圣卢遗孀，罗贝尔·德·圣卢之母。极具世家城府，极力拆散儿子与拉谢尔并促成其与吉尔贝特的豪门联姻。"
+        },
+        {
+          "id": "parme",
+          "zh": "帕尔马亲王妃",
+          "fr": "princesse de Parme",
+          "aliases": [],
+          "fr_terms": ["princesse de Parme"],
+          "vols": [1, 2, 3, 4, 6, 7],
+          "bio": "出身欧洲王室的显赫贵妇，热衷施舍与礼数，却因倾慕“盖尔芒特家的机智”而甘愿屈尊附和公爵夫人。"
+        },
+        {
+          "id": "breaute",
+          "zh": "布雷奥泰伯爵（阿尼巴尔）",
+          "fr": "comte Hannibal de Bréauté-Consalvi",
+          "aliases": ["布雷奥泰先生"],
+          "fr_terms": ["Bréauté", "M. de Bréauté"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "戴单片眼镜的旧派社交家，以自诩博雅、搜罗名流奇闻为业，常驻盖尔芒特公爵夫人沙龙；死后迅速被公爵夫人轻描淡写地遗忘。"
+        },
+        {
+          "id": "argencourt",
+          "zh": "阿尔让库尔先生",
+          "fr": "M. d'Argencourt",
+          "aliases": [],
+          "fr_terms": ["Argencourt", "M. d'Argencourt"],
+          "vols": [3, 5, 7],
+          "bio": "昔日高傲刻薄的比利时使馆参赞兼圣日耳曼区名士；卷七亲王妃聚会上衰老成须发雪白、谄笑颤抖的垂暮老翁，成为时间变形之力的惊人标本。"
+        },
+        {
+          "id": "chatellerault",
+          "zh": "沙泰勒罗公爵",
+          "fr": "duc de Châtellerault",
+          "aliases": [],
+          "fr_terms": ["Châtellerault"],
+          "vols": [3, 4, 5, 6, 7],
+          "bio": "盖尔芒特家族年轻子弟，貌美而有隐秘风流韵事，曾在亲王府门前被昔日艳遇过的门房认出而窘迫不堪。"
+        },
+        {
+          "id": "saint_euverte",
+          "zh": "圣厄韦尔特夫人",
+          "fr": "marquise de Saint-Euverte",
+          "aliases": [],
+          "fr_terms": ["Saint-Euverte", "Mme de Saint-Euverte"],
+          "vols": [1, 3, 4, 5],
+          "bio": "常年举办盛大音乐晚会的贵妇，沙龙等级略逊盖尔芒特家；卷一斯万在其晚会上重闻凡特伊小乐句而彻悟爱情已死。"
+        },
+        {
+          "id": "courvoisier",
+          "zh": "库尔瓦西耶家族",
+          "fr": "les Courvoisier",
+          "aliases": ["库尔瓦西耶子爵等"],
+          "fr_terms": ["Courvoisier"],
+          "vols": [3, 4, 7],
+          "bio": "盖尔芒特家的贵族姻亲旁支，家风循规蹈矩、谨小慎微，在美学与社交姿态上处处与盖尔芒特家的张扬机智针锋相对。"
+        },
+        {
+          "id": "gallardon",
+          "zh": "加亚尔东侯爵夫人",
+          "fr": "marquise de Gallardon",
+          "aliases": [],
+          "fr_terms": ["Gallardon", "Mme de Gallardon"],
+          "vols": [1, 3, 4],
+          "bio": "盖尔芒特家远亲，出身虽高却在社交场上屡受奥丽娅娜冷遇，遂以酸溜溜地贬损斯万与公爵夫人为乐。"
+        },
+        {
+          "id": "surgis",
+          "zh": "叙尔吉侯爵夫人（叙尔吉-勒迪克）",
+          "fr": "marquise de Surgis-le-Duc",
+          "aliases": [],
+          "fr_terms": ["Surgis", "Mme de Surgis"],
+          "vols": [3, 4, 5],
+          "bio": "盖尔芒特公爵的情妇，生有阿努尔夫与维克蒂尼安二子；夏吕斯对其两子大加青眼。"
+        },
+        {
+          "id": "luxembourg",
+          "zh": "卢森堡亲王妃",
+          "fr": "princesse de Luxembourg",
+          "aliases": ["卢森堡公爵夫人"],
+          "fr_terms": ["princesse de Luxembourg"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "维尔巴里西斯侯爵夫人的世交；卷二在巴尔贝克海滨亲切赠水果予叙述者与外祖母，举止古朴而带隔世王侯气度。"
+        },
+        {
+          "id": "arpajon",
+          "zh": "阿尔帕容伯爵夫人",
+          "fr": "comtesse d'Arpajon",
+          "aliases": ["阿尔帕容子爵夫人"],
+          "fr_terms": ["Arpajon", "Mme d'Arpajon"],
+          "vols": [3, 4, 5, 7],
+          "bio": "盖尔芒特公爵旧情人，爱附庸文学名流，在盖尔芒特亲王花园晚宴上遭喷泉淋湿，出尽洋相。"
+        },
+        {
+          "id": "mole",
+          "zh": "莫莱伯爵夫人",
+          "fr": "comtesse Molé",
+          "aliases": [],
+          "fr_terms": ["Molé"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "巴黎极负盛名的沙龙女主人，连公爵夫人都隐然忌惮其社交号召力。"
+        },
+        {
+          "id": "leroi",
+          "zh": "勒鲁瓦夫人（布朗什）",
+          "fr": "Mme Leroi (Blanche)",
+          "aliases": [],
+          "fr_terms": ["Mme Leroi"],
+          "vols": [3, 6, 7],
+          "bio": "木材商之女出身的新贵沙龙女主人，手段冷峻，曾当众羞辱维尔巴里西斯侯爵夫人，却在后者回忆录中被彻底抹去姓名。"
+        },
+        {
+          "id": "agrigente",
+          "zh": "阿格里真托亲王（格里格里）",
+          "fr": "prince d'Agrigente",
+          "aliases": ["格里格里"],
+          "fr_terms": ["Agrigente", "prince d'Agrigente"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "封号饱含西西里诗意、本人却庸常局促的巴黎贵族，常在斯万家与盖尔芒特沙龙走动。"
+        }
+      ]
+    },
+    {
+      "id": "verdurin_circle",
+      "title": "四、维尔迪兰沙龙与“小圈子”",
+      "members": [
+        {
+          "id": "mme_verdurin",
+          "zh": "维尔迪兰夫人（西多妮）",
+          "fr": "Mme Verdurin (Sidonie)",
+          "aliases": ["老板娘", "迪拉斯公爵夫人", "新盖尔芒特亲王妃"],
+          "fr_terms": ["Mme Verdurin", "Patronne", "duchesse de Duras"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "资产阶级沙龙“小圈子”的专横盟主，以艺术知音自命，凡触犯其权威者皆遭逐出（卷一驱逐斯万，卷五设计离间夏吕斯与莫雷尔）。借德雷福斯派聚会、俄国芭蕾风尚与一战社交重组步步跃升，终在卷七三嫁成为新一任盖尔芒特亲王妃，完成全书最惊人的阶层逆转。"
+        },
+        {
+          "id": "m_verdurin",
+          "zh": "维尔迪兰先生（奥古斯特）",
+          "fr": "M. Verdurin",
+          "aliases": [],
+          "fr_terms": ["M. Verdurin"],
+          "vols": [1, 2, 4, 5, 7],
+          "bio": "昔日艺术批评家、维尔迪兰夫人温顺忠实的丈夫，暗中颇具慷慨古道热肠（如私下接济破产的萨尼埃特）；一战期间去世，唯埃尔斯蒂尔深感哀痛。"
+        },
+        {
+          "id": "cottard",
+          "zh": "科塔尔大夫",
+          "fr": "le docteur Cottard",
+          "aliases": ["科塔尔教授"],
+          "fr_terms": ["Cottard"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "维尔迪兰沙龙的常客，社交场上拙笨呆板、酷爱冷僻双关语，医术诊断却异常精明，官至名医教授；一战时身穿校官制服赴会，后因过劳去世。"
+        },
+        {
+          "id": "mme_cottard",
+          "zh": "科塔尔夫人（莱昂蒂娜）",
+          "fr": "Mme Cottard (Léontine)",
+          "aliases": [],
+          "fr_terms": ["Mme Cottard"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "科塔尔大夫之妻，温和世故，热心替丈夫周旋社交关系，在卷一曾真诚称赞斯万的教养。"
+        },
+        {
+          "id": "brichot",
+          "zh": "布里肖教授",
+          "fr": "Brichot",
+          "aliases": [],
+          "fr_terms": ["Brichot"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "索邦大学教授，掉书袋的学究，在卷四巴尔贝克小火车途中屡屡考据诺曼底地名词源；一战时以每日报刊政论名噪一时，却仍免不了遭维尔迪兰夫人当众奚落。"
+        },
+        {
+          "id": "saniette",
+          "zh": "萨尼埃特",
+          "fr": "Saniette",
+          "aliases": [],
+          "fr_terms": ["Saniette"],
+          "vols": [1, 3, 4, 5, 7],
+          "bio": "古文书学家、福什维尔的内兄。学识渊博却性情怯懦，长年在维尔迪兰沙龙沦为取笑欺凌的对象；晚年投机破产、中风后获维尔迪兰夫妇暗中资助而终。"
+        },
+        {
+          "id": "m_cambremer",
+          "zh": "康布勒梅尔侯爵",
+          "fr": "marquis de Cambremer",
+          "aliases": ["康布勒梅尔先生"],
+          "fr_terms": ["M. de Cambremer", "Cambremer"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "诺曼底世袭外省贵族，拉斯佩利埃城堡房东，性情实诚却谈吐乏味；迎娶工程师勒格朗丹之妹为妻。"
+        },
+        {
+          "id": "mme_cambremer",
+          "zh": "康布勒梅尔夫人（勒格朗丹）",
+          "fr": "Mme de Cambremer-Legrandin",
+          "aliases": ["康布勒梅尔侯爵夫人"],
+          "fr_terms": ["Mme de Cambremer", "Mme de Cambremer-Legrandin"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "勒格朗丹之妹，承袭了兄长的虚荣与装腔作势，以时髦“现代派”自居，轻视婆婆偏爱的肖邦而追捧德彪西，却对圣日耳曼区贵族卑躬屈膝。"
+        },
+        {
+          "id": "cambremer_dowager",
+          "zh": "康布勒梅尔侯爵太夫人",
+          "fr": "Mme de Cambremer douairière",
+          "aliases": ["老康布勒梅尔夫人"],
+          "fr_terms": ["Mme de Cambremer douairière"],
+          "vols": [1, 2, 4, 7],
+          "bio": "康布勒梅尔侯爵之母，古朴率真，深爱肖邦音乐（聆听时情不自禁地摇头打拍），与势利浅薄的儿媳形成鲜明反照。"
+        },
+        {
+          "id": "leonor_cambremer",
+          "zh": "莱奥诺尔·德·康布勒梅尔",
+          "fr": "Léonor de Cambremer",
+          "aliases": ["小康布勒梅尔侯爵"],
+          "fr_terms": ["Léonor de Cambremer", "Léonor"],
+          "vols": [4, 6, 7],
+          "bio": "康布勒梅尔侯爵夫妇之子、勒格朗丹之外甥；迎娶夏吕斯养女奥洛龙小姐（朱皮安的外甥女）。"
+        },
+        {
+          "id": "sherbatoff",
+          "zh": "谢尔巴托夫亲王妃",
+          "fr": "princesse Sherbatoff",
+          "aliases": [],
+          "fr_terms": ["Sherbatoff", "princesse Sherbatoff"],
+          "vols": [4, 5],
+          "bio": "旅法俄国贵妇，遭正统社交界排斥后沦为维尔迪兰夫人的“模范信徒”，常乘小火车往返拉斯佩利埃；卷五病逝当日维尔迪兰夫人竟照常大宴宾客。"
+        },
+        {
+          "id": "ski",
+          "zh": "斯基",
+          "fr": "Ski (Viradobetski)",
+          "aliases": [],
+          "fr_terms": ["Ski"],
+          "vols": [4, 5, 7],
+          "bio": "波兰裔雕塑家，本姓难读而自号“斯基”，才华浮泛却擅讨维尔迪兰夫人欢心，被她捧作胜过埃尔斯蒂尔的奇才。"
+        },
+        {
+          "id": "putbus",
+          "zh": "普特布斯男爵夫人",
+          "fr": "baronne Putbus",
+          "aliases": [],
+          "fr_terms": ["Putbus"],
+          "vols": [1, 4, 5, 6, 7],
+          "bio": "行踪飘忽的贵妇，其传闻风流放荡的女仆成为叙述者滞留巴尔贝克与渴望威尼斯之行的隐秘执念之一。"
+        }
+      ]
+    },
+    {
+      "id": "balbec_girls",
+      "title": "五、巴尔贝克与“花季少女”小团体",
+      "members": [
+        {
+          "id": "albertine",
+          "zh": "阿尔贝蒂娜·西蒙内",
+          "fr": "Albertine Simonet",
+          "aliases": ["西蒙内小姐"],
+          "fr_terms": ["Albertine", "Simonet"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "全书篇幅最重的核心女性，博纳唐夫人的孤女外甥女、巴尔贝克海堤“花季少女”小团体成员。青春健美而真假莫测，与叙述者在卷五巴黎共居犹如“女囚”；卷六拂晓骤然出走，旋即在图赖讷坠马身亡，令叙述者历经漫长调查、嫉妒折磨与“连续死亡”式的渐次遗忘。"
+        },
+        {
+          "id": "andree",
+          "zh": "安德蕾",
+          "fr": "Andrée",
+          "aliases": [],
+          "fr_terms": ["Andrée"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "“花季少女”小团体中最聪慧敏感的一员，阿尔贝蒂娜最亲密的女伴，卷五奉叙述者之托暗中伴随监视阿尔贝蒂娜。阿尔贝蒂娜死后，她向叙述者几度改口吐露真假难辨的隐秘过往；后嫁与昔日高尔夫浪子奥克塔夫，成为极富才情的艺术伴侣。"
+        },
+        {
+          "id": "bontemps",
+          "zh": "博纳唐夫人",
+          "fr": "Mme Bontemps",
+          "aliases": ["博纳唐先生夫妇"],
+          "fr_terms": ["Bontemps", "Mme Bontemps"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "公共工程部办公厅主任之妻，阿尔贝蒂娜的姑母与监护人。早年常出入斯万夫人沙龙，卷七一战时成为热衷时尚与战争沙龙的爱国贵妇。"
+        },
+        {
+          "id": "gisele",
+          "zh": "吉赛尔",
+          "fr": "Gisèle",
+          "aliases": [],
+          "fr_terms": ["Gisèle"],
+          "vols": [2, 3, 4, 5, 6],
+          "bio": "巴尔贝克少女小团体成员，留长发，因赴试提前离开巴尔贝克，其关于拉辛与塞维涅夫人的作文在少女间引起热烈品评。"
+        },
+        {
+          "id": "rosemonde",
+          "zh": "罗丝蒙德",
+          "fr": "Rosemonde",
+          "aliases": [],
+          "fr_terms": ["Rosemonde"],
+          "vols": [2, 4, 6],
+          "bio": "少女小团体成员，出身法国北方富家，笑声爽朗，与阿尔贝蒂娜、安德蕾情谊深厚。"
+        },
+        {
+          "id": "octave",
+          "zh": "奥克塔夫",
+          "fr": "Octave",
+          "aliases": [],
+          "fr_terms": ["Octave"],
+          "vols": [2, 3, 6, 7],
+          "bio": "巴尔贝克富家纨绔子弟，整日沉溺高尔夫与赌博，被少女们戏称为“我在白菜里”；数年后竟脱胎换骨为极具天赋的舞台艺术与剧作家，迎娶安德蕾。（注：卷一莱奥妮姑妈的亡夫亦名奥克塔夫，系同名不同人。）"
+        },
+        {
+          "id": "stermaria",
+          "zh": "斯泰尔马里亚小姐（后为夫人）",
+          "fr": "Mlle / Mme de Stermaria (Alix)",
+          "aliases": ["斯泰尔马里亚夫人"],
+          "fr_terms": ["Stermaria", "Mme de Stermaria"],
+          "vols": [2, 3, 4, 6, 7],
+          "bio": "布列塔尼古老贵族之女，在巴尔贝克大酒店引发叙述者关于布列塔尼荒原与城堡的诗意遐想；卷三离异后本已答应在布洛涅树林小岛共进晚餐，却临阵爽约，由此开启叙述者赴圣卢家宴的转折。"
+        },
+        {
+          "id": "aime",
+          "zh": "艾梅",
+          "fr": "Aimé",
+          "aliases": [],
+          "fr_terms": ["Aimé"],
+          "vols": [2, 3, 4, 5, 6],
+          "bio": "巴尔贝克海滨大酒店餐厅领班，八面玲珑、深谙宾客隐情。卷六受叙述者重金委托赴巴尔贝克与图赖讷暗访阿尔贝蒂娜生前踪迹，寄回令人心碎的调查密信。"
+        }
+      ]
+    },
+    {
+      "id": "artists_diplomats",
+      "title": "六、艺术、文学、戏剧与外交界",
+      "members": [
+        {
+          "id": "vinteuil",
+          "zh": "凡特伊",
+          "fr": "Vinteuil",
+          "aliases": ["凡特伊先生"],
+          "fr_terms": ["Vinteuil"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "隐居蒙舒凡的乡间钢琴教师、生前默默无闻的伟大作曲家，因女儿放荡行径郁郁而终。其《钢琴小提琴奏鸣曲》中的“小乐句”成为斯万爱情的国歌，遗作《七重奏》在卷五首演时则以“赤红而神秘的呼唤”向叙述者揭示艺术通往另一世界的真理。"
+        },
+        {
+          "id": "mlle_vinteuil",
+          "zh": "凡特伊小姐及其女友",
+          "fr": "Mlle Vinteuil et son amie",
+          "aliases": [],
+          "fr_terms": ["Mlle Vinteuil"],
+          "vols": [1, 4, 5, 6, 7],
+          "bio": "作曲家凡特伊之女，少年叙述者在蒙舒凡窗外目睹她与女友亵渎亡父肖像，埋下全书关于“蛾摩拉”与嫉妒的深重阴影；然而恰是这位看似冷酷的女友，耗费数年心血整理破译了凡特伊凌乱的遗稿，令伟大的《七重奏》得以问世。"
+        },
+        {
+          "id": "elstir",
+          "zh": "埃尔斯蒂尔",
+          "fr": "Elstir",
+          "aliases": ["比施先生", "蒂什先生"],
+          "fr_terms": ["Elstir", "Biche", "Monsieur Tiche"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "印象派大师级虚构画家，代表绘画艺术的最高典范。早年曾是维尔迪兰沙龙里放浪戏谑的青年“比施”；隐居巴尔贝克后以《卡尔克蒂港》等隐喻杰作（用海洋语汇画城镇、用陆地语汇画大海）启迪叙述者的审美眼光，并亲手将阿尔贝蒂娜引介给叙述者。"
+        },
+        {
+          "id": "bergotte",
+          "zh": "贝尔戈特",
+          "fr": "Bergotte",
+          "aliases": [],
+          "fr_terms": ["Bergotte"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "当代大作家、叙述者少年时代的文学偶像，其“柔和悦耳的歌唱般文风”令叙述者神往。真人容貌粗俗如蜗牛鼻长者，常出入斯万夫人客厅；卷五带病赴画展瞻仰维米尔《代尔夫特风景》中那“一小块黄色墙面”时猝然离世，其著作如成排展翼的天使彻夜守灵。"
+        },
+        {
+          "id": "berma",
+          "zh": "贝尔玛",
+          "fr": "la Berma",
+          "aliases": [],
+          "fr_terms": ["Berma", "la Berma"],
+          "vols": [1, 2, 3, 4, 6, 7],
+          "bio": "法兰西悲剧名伶，以出演拉辛《费德尔》闻名于世。叙述者初看时满怀失望，卷三再观方悟透其化身为透明艺术媒介的化境；卷七病危之际竭力重演以供女儿女婿挥霍，宾客却尽数改赴亲王妃家听拉谢尔朗诵，凄凉收场。"
+        },
+        {
+          "id": "rachel",
+          "zh": "拉谢尔",
+          "fr": "Rachel",
+          "aliases": ["“拉谢尔，当主……”"],
+          "fr_terms": ["Rachel"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "初见时在妓院供人二十法郎买欢的女子，后成为圣卢百依百顺的情妇，展现爱情投射如何将凡人化为神祇的残酷对比。卷七已崛起为红极一时的舞台名角，在盖尔芒特亲王妃聚会上登台朗诵，备受公爵夫人追捧。"
+        },
+        {
+          "id": "lea",
+          "zh": "莱娅",
+          "fr": "Léa",
+          "aliases": [],
+          "fr_terms": ["Léa"],
+          "vols": [2, 5, 6],
+          "bio": "以同性风流闻名的女演员；因在特罗卡德罗宫义演《内里娜的狡计》，且与莫雷尔及阿尔贝蒂娜皆有隐秘瓜葛，多次引爆叙述者与夏吕斯的猜疑。"
+        },
+        {
+          "id": "morel",
+          "zh": "夏尔·莫雷尔",
+          "fr": "Charles Morel",
+          "aliases": ["夏利"],
+          "fr_terms": ["Morel", "Charlie"],
+          "vols": [3, 4, 5, 6, 7],
+          "bio": "叔外祖父旧日男仆之子，音乐造诣高超而品行凉薄势利的小提琴家。先后委身并利用夏吕斯男爵与罗贝尔·德·圣卢，卷五在维尔迪兰夫人挑拨下当众羞辱恩主夏吕斯并演奏凡特伊《七重奏》；一战中沦为逃兵却靠撰文攻击夏吕斯洗白得勋，卷七竟成社交界敬重的道德楷模。"
+        },
+        {
+          "id": "norpois",
+          "zh": "诺尔普瓦侯爵",
+          "fr": "marquis de Norpois",
+          "aliases": ["诺尔普瓦先生"],
+          "fr_terms": ["Norpois", "M. de Norpois", "marquis de Norpois"],
+          "vols": [2, 3, 4, 5, 6, 7],
+          "bio": "前驻外大使、法兰西道德与政治科学院院士，叙述者父亲的顶头上司。满口滴水不漏的外交官腔与陈词滥调，曾给少年叙述者的文学志向泼冷水；与维尔巴里西斯侯爵夫人相恋数十载，一战时以空洞社论鼓吹中立国参战。"
+        },
+        {
+          "id": "vaugoubert",
+          "zh": "沃古贝尔先生",
+          "fr": "M. de Vaugoubert",
+          "aliases": ["沃古贝尔大使"],
+          "fr_terms": ["Vaugoubert", "M. de Vaugoubert"],
+          "vols": [2, 4, 5, 7],
+          "bio": "法国驻外大使、诺尔普瓦老友，也是夏吕斯昔日“所多玛”圈中同道，其独子于一战阵亡。"
+        }
+      ]
+    },
+    {
+      "id": "servants_underworld",
+      "title": "七、仆役、暗巷与边缘众生",
+      "members": [
+        {
+          "id": "jupien",
+          "zh": "朱皮安",
+          "fr": "Jupien",
+          "aliases": [],
+          "fr_terms": ["Jupien"],
+          "vols": [3, 4, 5, 6, 7],
+          "bio": "盖尔芒特府庭院里的背心裁缝，谈吐居然自带古典法语的天然雅致，与弗朗索瓦丝交好。卷四开篇与夏吕斯男爵在庭院如“熊蜂与兰花”般一见倾心，成为男爵终身最忠实的心腹；一战期间受夏吕斯出资经营暗巷旅店，卷七悉心照料中风失语的男爵。"
+        },
+        {
+          "id": "jupien_niece",
+          "zh": "朱皮安的外甥女（奥洛龙小姐）",
+          "fr": "la nièce de Jupien (Mlle d'Oléron)",
+          "aliases": ["莱奥诺尔·德·康布勒梅尔夫人"],
+          "fr_terms": ["la nièce de Jupien", "Mlle d'Oléron"],
+          "vols": [3, 4, 5, 6, 7],
+          "bio": "勤恳善良的年轻裁缝女工，曾因莫雷尔悔婚伤心；后被夏吕斯男爵收为养女并赐号“奥洛龙小姐”，风风光光嫁入康布勒梅尔侯爵家，惜婚后未几即病故。"
+        },
+        {
+          "id": "celeste_marie",
+          "zh": "塞莱斯特·阿尔巴雷 ＆ 玛丽·吉内斯特",
+          "fr": "Céleste Albaret & Marie Gineste",
+          "aliases": ["旅馆女侍姐妹"],
+          "fr_terms": ["Céleste Albaret", "Marie Gineste"],
+          "vols": [4],
+          "bio": "巴尔贝克海滨大酒店的一对年轻女侍姐妹（以普鲁斯特现实中忠心耿耿的管家塞莱斯特为原型），言语带着如溪流般天然奇崛的诗意比喻。"
+        },
+        {
+          "id": "victor",
+          "zh": "维克多（盖尔芒特府年轻男仆）",
+          "fr": "Victor",
+          "aliases": [],
+          "fr_terms": ["Victor"],
+          "vols": [1, 2, 3, 4, 5, 6, 7],
+          "bio": "盖尔芒特府的年轻男仆，爱讲俏皮话，与弗朗索瓦丝结为院中谈伴，常向她传递楼上公爵府的社交风声。"
+        }
+      ]
+    }
+  ]
+}

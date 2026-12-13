@@ -10,15 +10,11 @@ export default defineConfig({
     siteTitle: '追忆似水年华',
     nav: [
     {
-        "text": "首页",
-        "link": "/"
+        "text": "全书附录",
+        "link": "/appendix/characters"
     },
     {
-        "text": "第一卷 · 在斯万家那边",
-        "link": "/vol01/v01_u01"
-    },
-    {
-        "text": "关于译本",
+        "text": "关于",
         "link": "/about"
     }
 ],
@@ -170,6 +166,28 @@ export default defineConfig({
             {
                 "text": "第三章 盖尔芒特亲王妃家的午后聚会",
                 "link": "/vol07/v07_u03"
+            }
+        ]
+    },
+    {
+        "text": "全书附录",
+        "collapsed": false,
+        "items": [
+            {
+                "text": "附录一 · 主要人物志与称谓演变",
+                "link": "/appendix/characters"
+            },
+            {
+                "text": "附录二 · 人物关系图谱",
+                "link": "/appendix/graphs"
+            },
+            {
+                "text": "附录三 · 全书实体名称索引",
+                "link": "/appendix/entities"
+            },
+            {
+                "text": "附录四 · 叙事结构与时间线索",
+                "link": "/appendix/timeline"
             }
         ]
     }

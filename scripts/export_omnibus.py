@@ -28,6 +28,7 @@ if hasattr(sys.stdout, "reconfigure"):
 # Reuse exact typography, escaping, and unit-loading helpers from export_latex.py
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import export_latex as el  # noqa: E402
+import render_appendices as ra  # noqa: E402
 
 OMNIBUS_EXT_STY = r"""
 % --- 合订本分卷通栏标题横幅与无废白目录扩展 ---
@@ -171,6 +172,7 @@ def export_omnibus(
         + OMNIBUS_EXT_STY.lstrip(),
         encoding="utf-8",
     )
+    (el.OUT_DIR / "proust_appendix.sty").write_text(ra.APPENDIX_STY.lstrip(), encoding="utf-8")
 
     total_chars = sum(len(p["text"]) for _, units in included_vols for _, _, ps in units for p in ps)
     total_paras = sum(len(ps) for _, units in included_vols for _, _, ps in units)
@@ -188,6 +190,7 @@ def export_omnibus(
         rf"\documentclass[UTF8,fontset=none,{col_opt}openany,punct=kaiming]{{ctexbook}}",
         r"\usepackage{proust_style}",
         r"\usepackage{proust_omnibus}",
+        r"\usepackage{proust_appendix}",
         "",
         r"\hypersetup{pdftitle={追忆似水年华（全七卷合订本）},pdfauthor={马塞尔·普鲁斯特 著，Minsecrus 译}}",
         "",
@@ -258,6 +261,9 @@ def export_omnibus(
                 lines.append(el.format_inline_latex(p["text"]))
                 lines.append("")
                 i += 1
+
+    # Append full 4-part literary appendices to omnibus edition
+    lines.extend(ra.render_latex_appendices(compact=compact))
 
     lines.append(r"\end{document}")
     tex_path = el.OUT_DIR / f"{out_name}.tex"
