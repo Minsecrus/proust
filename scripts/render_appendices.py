@@ -392,34 +392,6 @@ APPENDIX_CSS = """
   max-width: 980px !important;
 }
 
-.appendix-note {
-  font-size: 0.92rem;
-  line-height: 1.75;
-  color: var(--vp-c-text-2);
-  border-left: 2px solid var(--vp-c-brand-1);
-  padding: 0.45rem 0.95rem;
-  margin: 1rem 0 1.6rem;
-  background: var(--vp-c-bg-soft);
-  border-radius: 0 4px 4px 0;
-}
-
-.appendix-toc {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.9rem;
-  padding: 0.75rem 1rem;
-  margin: 1rem 0 1.8rem;
-  background: var(--vp-c-bg-soft);
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 6px;
-  font-size: 0.92rem;
-}
-
-.appendix-toc a {
-  text-decoration: none;
-  font-weight: 500;
-}
-
 .char-card {
   padding: 0.75rem 0;
   border-bottom: 1px solid var(--vp-c-divider);
@@ -619,8 +591,6 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             "",
             f"# 附录一 · {ch['title']}",
             "",
-            f'<div class="appendix-note">{html.escape(ch["spoiler_note"])}</div>',
-            "",
             "## 称谓与爵位演变速查",
             "",
             "《追忆似水年华》中诸多核心人物的姓氏与爵位随婚姻、继承与命运浮沉屡次更迭，下表集中对照最易混淆的称谓变化：",
@@ -683,8 +653,6 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             "",
             f"# 附录二 · {gr['title']}",
             "",
-            f'<div class="appendix-note">{html.escape(gr["subtitle"])}。每幅图均聚焦独立专题，与人物志互为参照。</div>',
-            "",
             f'<div class="proust-graph-legend">{legend_html}</div>',
             "",
         ]
@@ -702,11 +670,6 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
     # 3. Entities (full empirical index)
     if "entities" in cfgs:
         en = cfgs["entities"]
-        total_entries = sum(len(cat["entries"]) for cat in en["categories"])
-        toc_links = " · ".join(
-            f'<a href="#{cat["id"]}">{html.escape(cat["title"])}（{len(cat["entries"])}）</a>'
-            for cat in en["categories"]
-        )
         out = [
             "---",
             f'title: {json.dumps("附录三 · " + en["title"], ensure_ascii=False)}',
@@ -714,10 +677,6 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             "---",
             "",
             f"# 附录三 · {en['title']}",
-            "",
-            f'<div class="appendix-note">{html.escape(en["intro"])} 本索引共实证收录 <strong>{total_entries:,}</strong> 个规范实体词条，支持页面右上角“检索全书”即时定位。</div>',
-            "",
-            f'<div class="appendix-toc">{toc_links}</div>',
             "",
         ]
         for cat in en["categories"]:
@@ -750,8 +709,6 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
     # 4. Timeline
     if "timeline" in cfgs:
         tl = cfgs["timeline"]
-        total_zh = sum(v["zh_chars"] for v in tl["volumes"])
-        total_fr = sum(v["fr_words"] for v in tl["volumes"])
         out = [
             "---",
             f'title: {json.dumps("附录四 · " + tl["title"], ensure_ascii=False)}',
@@ -759,8 +716,6 @@ def render_vitepress_appendices(docs_dir: Path) -> list[dict[str, str]]:
             "---",
             "",
             f"# 附录四 · {tl['title']}",
-            "",
-            f'<div class="appendix-note">全书七卷二十七单元，法文底本共 {total_fr:,} 词，本中文译本全稿 {total_zh:,} 字。下表统摄各卷架构、时代历史坐标与九大“不由自主的记忆”启示节点。</div>',
             "",
             "## 一、七卷叙事结构与篇幅总览",
             "",

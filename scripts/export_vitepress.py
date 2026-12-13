@@ -425,17 +425,11 @@ export default defineConfig({{
         if omnibus_pdf.exists()
         else ""
     )
-    appendix_index_line = ""
-    if appendix_items:
-        app_links = " · ".join(f"[{it['text'].split(' · ', 1)[-1]}]({it['link']})" for it in appendix_items)
-        appendix_index_line = f"\n**全书附录**：{app_links}\n"
-
     index_md = f"""---
 layout: home
 
 hero:
   name: 追忆似水年华
-  text: À la recherche du temps perdu
   tagline: 马塞尔·普鲁斯特 著
   actions:
     - theme: brand
@@ -446,7 +440,7 @@ hero:
 | 卷次 | 法文原名 | PDF |
 | :--- | :--- | :--- |
 {chr(10).join(vol_rows)}
-{appendix_index_line}"""
+"""
     (DOCS_DIR / "index.md").write_text(index_md, encoding="utf-8")
 
     # Write docs/about.md

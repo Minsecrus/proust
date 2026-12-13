@@ -3,7 +3,6 @@ layout: home
 
 hero:
   name: 追忆似水年华
-  text: À la recherche du temps perdu
   tagline: 马塞尔·普鲁斯特 著
   actions:
     - theme: brand
@@ -24,5 +23,3 @@ hero:
 | [第五卷 · 女囚](/vol05/v05_u01) | *La Prisonnière* | <a href="./pdfs/vol05.pdf" target="_blank" rel="noopener">下载</a> |
 | [第六卷 · 失踪的阿尔贝蒂娜](/vol06/v06_u01) | *Albertine disparue* | <a href="./pdfs/vol06.pdf" target="_blank" rel="noopener">下载</a> |
 | [第七卷 · 重现的时光](/vol07/v07_u01) | *Le Temps retrouvé* | <a href="./pdfs/vol07.pdf" target="_blank" rel="noopener">下载</a> |
-
-**全书附录**：[主要人物志与称谓演变](/appendix/characters) · [人物关系图谱](/appendix/graphs) · [全书实体名称索引](/appendix/entities) · [叙事结构与时间线索](/appendix/timeline)

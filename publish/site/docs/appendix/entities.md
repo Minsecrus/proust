@@ -5,13 +5,9 @@ pageClass: appendix-wide
 
 # 附录三 · 全书分类实体名称索引
 
-<div class="appendix-note">本索引基于《追忆似水年华》全七卷法文底本与 224 万字中文定稿交叉实证编纂，收录全书出现 2 次以上的全部规范虚构与现实实体，归并同体称谓变体，各目内按中文首字拼音顺序排列。 本索引共实证收录 <strong>1,339</strong> 个规范实体词条，支持页面右上角“检索全书”即时定位。</div>
-
-<div class="appendix-toc"><a href="#fictional_person">一、虚构人物与家族（246）</a> · <a href="#real_person">二、真实历史人物、作家与艺术家（449）</a> · <a href="#fictional_place">三、虚构地名与小说空间（88）</a> · <a href="#real_place">四、真实地理、城市与巴黎地标（275）</a> · <a href="#work_myth">五、艺术、文学、音乐作品与神话典故（183）</a> · <a href="#institution_motif">六、社会机构、报刊、历史事件与核心母题（98）</a></div>
-
 ## 一、虚构人物与家族 {#fictional_person}
 
-小说内全部实证出现的虚构人物、贵族世家、沙龙宾客及仆役名录（含主要称谓变体）。
+全书出现的虚构人物、贵族世家、沙龙宾客及仆役名录（含主要称谓变体）。
 
 <div class="entity-table-wrap">
 
