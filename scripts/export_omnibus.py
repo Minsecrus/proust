@@ -82,7 +82,7 @@ OMNIBUS_EXT_STY = r"""
   }%
 }
 
-% 合订本总扉页（极简无封面：总书名 + 双栏总目录 + 两行底注，次页直入第一卷）
+% 合订本总扉页（极简无封面：总书名 + 双栏总目录，次页直入第一卷）
 \newcommand{\proustomnibusfront}[1]{%
   % #1 = 副题（如“全七卷合订本”）
   \onecolumn
@@ -95,6 +95,8 @@ OMNIBUS_EXT_STY = r"""
   {\fontsize{28}{34}\selectfont\bfseries\color{InkMain}追忆似水年华\par}
   \vspace{2mm}
   {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
+  \vspace{3mm}
+  {\normalsize\color{MutedText}Minsecrus\quad 译\par}
   \vspace{5mm}
   {\color{RuleGray}\rule{44mm}{0.45pt}\par}
   \vspace{4.5mm}
@@ -110,15 +112,6 @@ OMNIBUS_EXT_STY = r"""
   \begin{multicols}{2}
     \@starttoc{toc}%
   \end{multicols}
-  \endgroup
-  \vfill
-  \begingroup
-  \centering
-  {\color{RuleGray}\rule{\textwidth}{0.35pt}\par}
-  \vspace{3pt}
-  \footnotesize\color{MutedText}\linespread{1.35}\selectfont
-  法文底本：BeQ（Gallimard 1946–47）参校七星文库勘误 \quad · \quad 致谢：\textit{QriDoki}\par
-  CC BY-NC-SA 4.0\par
   \endgroup
   \clearpage
   \ifnum\proustcompact=1\twocolumn\fi
@@ -182,10 +175,10 @@ def export_omnibus(
     total_chars = sum(len(p["text"]) for _, units in included_vols for _, _, ps in units for p in ps)
     total_paras = sum(len(ps) for _, units in included_vols for _, _, ps in units)
     if len(included_vols) == 7 and not include_partial:
-        subtitle = f"全七卷合订本 · 约 {total_chars / 10000:.1f} 万字"
+        subtitle = "全七卷合订本"
     else:
         v_nums = "、".join(f"第{v}卷" for v, _ in included_vols)
-        subtitle = f"阶段合订本（{v_nums}）· 约 {total_chars / 10000:.1f} 万字"
+        subtitle = f"阶段合订本（{v_nums}）"
 
     col_opt = "twocolumn," if compact else ""
     compact_val = "1" if compact else "0"
@@ -196,7 +189,7 @@ def export_omnibus(
         r"\usepackage{proust_style}",
         r"\usepackage{proust_omnibus}",
         "",
-        r"\hypersetup{pdftitle={追忆似水年华（全七卷合订本）},pdfauthor={马塞尔·普鲁斯特}}",
+        r"\hypersetup{pdftitle={追忆似水年华（全七卷合订本）},pdfauthor={马塞尔·普鲁斯特 著，Minsecrus 译}}",
         "",
         r"\begin{document}",
         rf"\proustomnibusfront{{{el.escape_latex(subtitle)}}}",

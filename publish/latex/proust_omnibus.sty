@@ -53,7 +53,7 @@
   }%
 }
 
-% 合订本总扉页（极简无封面：总书名 + 双栏总目录 + 两行底注，次页直入第一卷）
+% 合订本总扉页（极简无封面：总书名 + 双栏总目录，次页直入第一卷）
 \newcommand{\proustomnibusfront}[1]{%
   % #1 = 副题（如“全七卷合订本”）
   \onecolumn
@@ -66,6 +66,8 @@
   {\fontsize{28}{34}\selectfont\bfseries\color{InkMain}追忆似水年华\par}
   \vspace{2mm}
   {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
+  \vspace{3mm}
+  {\normalsize\color{MutedText}Minsecrus\quad 译\par}
   \vspace{5mm}
   {\color{RuleGray}\rule{44mm}{0.45pt}\par}
   \vspace{4.5mm}
@@ -81,15 +83,6 @@
   \begin{multicols}{2}
     \@starttoc{toc}%
   \end{multicols}
-  \endgroup
-  \vfill
-  \begingroup
-  \centering
-  {\color{RuleGray}\rule{\textwidth}{0.35pt}\par}
-  \vspace{3pt}
-  \footnotesize\color{MutedText}\linespread{1.35}\selectfont
-  法文底本：BeQ（Gallimard 1946–47）参校七星文库勘误 \quad · \quad 致谢：\textit{QriDoki}\par
-  CC BY-NC-SA 4.0\par
   \endgroup
   \clearpage
   \ifnum\proustcompact=1\twocolumn\fi

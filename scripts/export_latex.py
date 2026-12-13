@@ -229,19 +229,21 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
   \vspace{4.5pt}%
 }
 
-% --- 极简扉页（无封面，标题 + 目录 + 极简底注合一页，次页直入正文） ---
+% --- 极简扉页（无封面，标题 + 目录合一页，次页直入正文） ---
 \newcommand{\proustfrontpage}[3]{%
   % #1=第一卷, #2=在斯万家那边, #3=Du côté de chez Swann
   \onecolumn
   \thispagestyle{empty}%
   \begingroup
   \centering
-  \vspace*{14mm}
+  \vspace*{16mm}
   {\normalsize\color{MutedText}马塞尔·普鲁斯特\quad 著\par}
-  \vspace{3.5mm}
+  \vspace{4mm}
   {\fontsize{26}{32}\selectfont\bfseries\color{InkMain}追忆似水年华\par}
   \vspace{2mm}
   {\normalsize\itshape\color{MutedText}À la recherche du temps perdu\par}
+  \vspace{3.5mm}
+  {\normalsize\color{MutedText}Minsecrus\quad 译\par}
   \vspace{7mm}
   {\color{RuleGray}\rule{42mm}{0.45pt}\par}
   \vspace{7mm}
@@ -251,7 +253,7 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
   \vspace{1.5mm}
   {\normalsize\itshape\color{MutedText}#3\par}
   \endgroup
-  \vspace{12mm}
+  \vspace{14mm}
   \begin{center}
   \begin{minipage}{0.68\textwidth}
     {\centering\small\bfseries\color{PrimaryInk}目\quad 录\par}
@@ -261,15 +263,6 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
     \@starttoc{toc}%
   \end{minipage}
   \end{center}
-  \vfill
-  \begingroup
-  \centering
-  {\color{RuleGray}\rule{0.68\textwidth}{0.35pt}\par}
-  \vspace{3pt}
-  \footnotesize\color{MutedText}\linespread{1.35}\selectfont
-  法文底本：BeQ（Gallimard 1946–47）参校七星文库勘误 \quad · \quad 致谢：\textit{QriDoki}\par
-  CC BY-NC-SA 4.0\par
-  \endgroup
   \clearpage
   \ifnum\proustcompact=1\twocolumn\fi
   \pagenumbering{arabic}%
@@ -394,7 +387,7 @@ def export_volume(vol_num: int, allow_partial: bool = False, compact: bool = Tru
         rf"\documentclass[UTF8,fontset=none,{col_opt}openany,punct=kaiming]{{ctexbook}}",
         r"\usepackage{proust_style}",
         "",
-        rf"\hypersetup{{pdftitle={{追忆似水年华 · {meta['zh_num']} {meta['zh_title']}}},pdfauthor={{马塞尔·普鲁斯特}}}}",
+        rf"\hypersetup{{pdftitle={{追忆似水年华 · {meta['zh_num']} {meta['zh_title']}}},pdfauthor={{马塞尔·普鲁斯特 著，Minsecrus 译}}}}",
         rf"\renewcommand{{\proustvolheader}}{{{escape_latex(vol_header)}}}",
         "",
         r"\begin{document}",
