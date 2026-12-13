@@ -215,11 +215,18 @@ STYLE_STY = r"""\NeedsTeXFormat{LaTeX2e}
   \vspace{3.5pt}%
 }
 
-% --- 卷内小标题 ---
+% --- 卷内小标题 / 章前提要 ---
 \newcommand{\proustsubtitle}[1]{%
-  \par\vspace{5pt}%
-  {\centering\small\bfseries\color{AccentWarm}#1\par}%
-  \vspace{3pt}%
+  \par\vspace{3pt}%
+  \begingroup
+  \footnotesize\kaishu\color{MutedText}%
+  \setlength{\leftskip}{0.8\ccwd}%
+  \setlength{\rightskip}{0.6\ccwd}%
+  \setlength{\parindent}{0pt}%
+  \linespread{1.14}\selectfont
+  #1\par
+  \endgroup
+  \vspace{4.5pt}%
 }
 
 % --- 极简扉页（无封面，标题 + 目录 + 极简底注合一页，次页直入正文） ---
@@ -441,7 +448,8 @@ def export_volume(vol_num: int, allow_partial: bool = False, compact: bool = Tru
                 continue
 
             if p["kind"] == "subtitle":
-                lines.append(rf"\proustsubtitle{{{format_inline_latex(p['text'])}}}")
+                sub_txt = re.sub(r"^#+\s*", "", p["text"]).strip()
+                lines.append(rf"\proustsubtitle{{{format_inline_latex(sub_txt)}}}")
                 lines.append("")
                 i += 1
                 continue

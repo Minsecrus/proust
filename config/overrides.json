@@ -77,6 +77,8 @@
     "allée des Acacias": "金合欢道",
     "avenue des Acacias": "金合欢大道",
     "Grand-Hôtel de Balbec": "巴尔贝克海滨大酒店",
+    "grand hôtel de Balbec": "巴尔贝克海滨大酒店",
+    "Hôtel de Balbec": "巴尔贝克海滨大酒店",
     "Doville": "杜维尔",
     "Doville-Féterne": "杜维尔-费泰尔讷",
     "Mlle d'Oléron": "奥洛龙小姐",
@@ -94,7 +96,9 @@
     "Boilleau-l'Évêque": "巴约莱韦克",
     "général Townsend": "汤森德将军",
     "Mme de Luxembourg": "卢森堡亲王妃",
-    "clochers de Martinville": "马丁维尔的钟楼"
+    "clochers de Martinville": "马丁维尔的钟楼",
+    "Sodome": "所多玛",
+    "Sodome et Gomorrhe": "所多玛和蛾摩拉"
   },
   "cascade_zh": {
     "凡德伊": "凡特伊",
@@ -108,7 +112,8 @@
     "奥丽阿娜": "奥丽娅娜",
     "奥里亚娜": "奥丽娅娜",
     "萨士拉": "萨泽拉",
-    "萨士林": "萨泽林"
+    "萨士林": "萨泽林",
+    "索多玛": "所多玛"
   },
   "soft_drop_words": [
     "maman", "papa", "tante", "ma tante", "grand'mère", "grand-père",

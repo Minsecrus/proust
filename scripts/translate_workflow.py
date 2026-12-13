@@ -346,6 +346,7 @@ async def run_session(
             return cdata
         fr_full = "\n\n".join(p["text"] for p in chunk["paragraphs"])
         hits = match_glossary(fr_full)
+        errata_notes = match_errata(unit["unit_id"], fr_full)
         cmp_blocks = []
         for i, p in enumerate(chunk["paragraphs"]):
             qref = p.get("qridoki_ref", "").strip() or "（无对齐参考）"
@@ -355,9 +356,17 @@ async def run_session(
                 f"- 新译稿：{cdata['final'][i]}\n"
                 f"- QriDoki参考：{qref}"
             )
+        errata_sec = (
+            f"【底本校勘提示（已据七星/手稿校勘修正 1946–47 误印，请以此为准切勿回退）】\n"
+            + "\n".join(errata_notes)
+            + "\n\n"
+            if errata_notes
+            else ""
+        )
         check_prompt = (
             f"{PROMPTS['semantic_checker_system']}\n\n"
             f"【本段专名表】\n{format_glossary(hits)}\n\n"
+            f"{errata_sec}"
             + "\n\n".join(cmp_blocks)
         )
         chk = await agent(check_prompt, CHECK_SCHEMA, role=f"核·{cid}", model=model_tier)

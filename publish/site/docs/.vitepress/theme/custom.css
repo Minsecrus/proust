@@ -95,13 +95,14 @@
 }
 
 .novel-body .proust-subtitle {
-  text-align: center;
   text-indent: 0;
-  font-weight: 600;
-  font-size: 1.1rem;
-  color: var(--vp-c-brand-1);
-  margin: 1.8rem 0 1rem;
-  letter-spacing: 0.08em;
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--vp-c-text-2);
+  border-left: 2px solid var(--vp-c-divider);
+  padding: 0.15rem 0 0.15rem 0.95rem;
+  margin: 0.5rem 0 1.4rem;
+  font-family: "LXGW WenKai", "Kaiti SC", "STKaiti", Georgia, serif;
 }
 
 .novel-body .scene-break {

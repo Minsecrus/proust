@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -255,7 +256,8 @@ def export_omnibus(
                     continue
 
                 if p["kind"] == "subtitle":
-                    lines.append(rf"\proustsubtitle{{{el.format_inline_latex(p['text'])}}}")
+                    sub_txt = re.sub(r"^#+\s*", "", p["text"]).strip()
+                    lines.append(rf"\proustsubtitle{{{el.format_inline_latex(sub_txt)}}}")
                     lines.append("")
                     i += 1
                     continue

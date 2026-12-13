@@ -159,13 +159,14 @@ CUSTOM_CSS = """/* Literary book-reading typography for À la recherche du temps
 }
 
 .novel-body .proust-subtitle {
-  text-align: center;
   text-indent: 0;
-  font-weight: 600;
-  font-size: 1.1rem;
-  color: var(--vp-c-brand-1);
-  margin: 1.8rem 0 1rem;
-  letter-spacing: 0.08em;
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--vp-c-text-2);
+  border-left: 2px solid var(--vp-c-divider);
+  padding: 0.15rem 0 0.15rem 0.95rem;
+  margin: 0.5rem 0 1.4rem;
+  font-family: "LXGW WenKai", "Kaiti SC", "STKaiti", Georgia, serif;
 }
 
 .novel-body .scene-break {
@@ -280,7 +281,8 @@ def render_unit_page(
             out.append("")
             continue
         if p["kind"] == "subtitle":
-            out.append(f'<p class="proust-subtitle">{format_inline_html(p["text"])}</p>')
+            sub_txt = re.sub(r"^#+\s*", "", p["text"]).strip()
+            out.append(f'<p class="proust-subtitle">{format_inline_html(sub_txt)}</p>')
             out.append("")
             i += 1
             continue
@@ -432,7 +434,7 @@ export default defineConfig({{
     # Write homepage docs/index.md (ultra-clean literary book index, zero SaaS fluff)
     omnibus_pdf = DOCS_DIR / "public" / "pdfs" / "proust_complete.pdf"
     omnibus_action = (
-        "\n    - theme: alt\n      text: 全七卷 PDF\n      link: /pdfs/proust_complete.pdf\n      target: _blank"
+        "\n    - theme: alt\n      text: 全七卷 PDF\n      link: ./pdfs/proust_complete.pdf\n      target: _blank"
         if omnibus_pdf.exists()
         else ""
     )
